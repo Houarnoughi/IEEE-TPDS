@@ -1,0 +1,5 @@
+step,order,mean,lo,hi,src
+measured costs,0,2.74,2.18,3.3,RESULTS_pass2.txt:11
+exact search,1,-0.14,-0.3,0.02,RESULTS_pass2.txt:12
+Oort safeguards over naive,2,3.64,2.95,4.33,summary6.json:B|pooled|oort
+learned over Oort,3,2.47,1.87,3.07,summary6.json:B|pooled|lcval+div-oort

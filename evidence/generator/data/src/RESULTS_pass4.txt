@@ -1,0 +1,166 @@
+=== Development (seeds 100-109): see out/DEV_TABLE.txt
+ordinary         proxy  75.7 bad 0.00 | headroom +4.73 [+3.4,+6.1] | prx-rnd +0.41 | l9r -1.16 [-2.3,-0.0] b0.00 | l9r+div -0.98 [-2.3,+0.3] b0.00 | l9r_r2+div -1.26 [-2.9,+0.4] b0.00 | lc -0.87 [-2.2,+0.5] b0.00 | lc+div -0.51 [-2.0,+0.9] b0.00 | lc_r2+div -0.99 [-2.4,+0.4] b0.00 | lcval +1.26 [+0.1,+2.4] b0.00 | lcval+div +1.52 [+0.5,+2.6] b0.00 | lcval_r2 +0.49 [-0.6,+1.6] b0.00 | lcval_r2+div +0.64 [-0.3,+1.6] b0.00 | learned3 -0.65 [-2.0,+0.7] b0.00 | proxy+div +0.46 [+0.2,+0.7] b0.00 | val +0.77 [-0.3,+1.9] b0.00
+skew             proxy  64.1 bad 0.00 | headroom +7.79 [+5.8,+9.8] | prx-rnd +1.41 | l9r -2.46 [-5.0,+0.1] b0.00 | l9r+div -1.65 [-3.2,-0.1] b0.00 | l9r_r2+div -4.87 [-9.3,-0.4] b0.00 | lc +0.22 [-1.0,+1.5] b0.00 | lc+div +1.86 [+0.4,+3.3] b0.00 | lc_r2+div +0.00 [-2.5,+2.5] b0.00 | lcval -1.12 [-2.6,+0.4] b0.00 | lcval+div +0.42 [-1.1,+2.0] b0.00 | lcval_r2 -2.93 [-4.9,-1.0] b0.00 | lcval_r2+div +0.35 [-1.1,+1.8] b0.00 | learned3 -1.94 [-4.1,+0.2] b0.00 | proxy+div +1.48 [+0.9,+2.1] b0.00 | val -2.23 [-3.5,-1.0] b0.00
+quality80        proxy  67.0 bad 0.84 | headroom +12.42 [+10.4,+14.5] | prx-rnd -6.70 | l9r +6.73 [+4.4,+9.1] b0.04 | l9r+div +7.03 [+4.7,+9.3] b0.04 | l9r_r2+div +7.16 [+4.9,+9.4] b0.03 | lc +6.81 [+4.5,+9.1] b0.05 | lc+div +7.39 [+4.8,+10.0] b0.05 | lc_r2+div +7.06 [+4.4,+9.7] b0.03 | lcval +8.72 [+6.0,+11.4] b0.06 | lcval+div +9.26 [+6.6,+11.9] b0.06 | lcval_r2 +8.72 [+6.1,+11.3] b0.03 | lcval_r2+div +8.10 [+5.9,+10.3] b0.03 | learned3 +7.33 [+4.5,+10.1] b0.04 | proxy+div +0.15 [-0.1,+0.4] b0.84 | val +8.10 [+5.8,+10.4] b0.04
+skew_quality80   proxy  56.5 bad 0.84 | headroom +12.35 [+10.3,+14.4] | prx-rnd -3.78 | l9r +3.40 [+0.2,+6.6] b0.04 | l9r+div +6.06 [+1.8,+10.3] b0.03 | l9r_r2+div +4.54 [+0.5,+8.6] b0.03 | lc +4.50 [+1.2,+7.8] b0.05 | lc+div +7.00 [+4.1,+9.9] b0.04 | lc_r2+div +4.72 [+1.2,+8.2] b0.03 | lcval +4.41 [+1.5,+7.3] b0.08 | lcval+div +5.78 [+2.5,+9.1] b0.07 | lcval_r2 +3.66 [-0.0,+7.4] b0.04 | lcval_r2+div +6.28 [+2.8,+9.8] b0.04 | learned3 +2.84 [-0.9,+6.6] b0.04 | proxy+div +0.25 [-1.3,+1.8] b0.85 | val +3.90 [+0.2,+7.6] b0.05
+noise30          proxy  73.3 bad 0.82 | headroom +6.28 [+4.6,+7.9] | prx-rnd -1.52 | l9r +0.56 [-1.1,+2.2] b0.07 | l9r+div +1.29 [+0.1,+2.5] b0.07 | l9r_r2+div +0.78 [-0.7,+2.2] b0.07 | lc +0.70 [-0.7,+2.1] b0.08 | lc+div +1.25 [-0.1,+2.6] b0.09 | lc_r2+div +0.95 [+0.0,+1.9] b0.05 | lcval +3.40 [+1.9,+4.8] b0.12 | lcval+div +3.74 [+2.2,+5.3] b0.12 | lcval_r2 +2.60 [+1.0,+4.2] b0.06 | lcval_r2+div +2.41 [+1.0,+3.8] b0.06 | learned3 +1.33 [-0.2,+2.9] b0.10 | proxy+div +0.17 [-0.0,+0.4] b0.82 | val +2.71 [+1.3,+4.1] b0.10
+skew_noise30     proxy  59.1 bad 0.84 | headroom +11.61 [+9.4,+13.8] | prx-rnd -3.08 | l9r +1.32 [-2.4,+5.0] b0.05 | l9r+div +3.36 [-0.7,+7.4] b0.04 | l9r_r2+div +0.58 [-3.4,+4.5] b0.03 | lc +3.99 [+1.0,+7.0] b0.06 | lc+div +5.27 [+2.1,+8.4] b0.06 | lc_r2+div +3.46 [-0.4,+7.4] b0.04 | lcval +3.68 [-0.2,+7.6] b0.14 | lcval+div +5.14 [+2.1,+8.1] b0.12 | lcval_r2 +2.39 [-1.3,+6.1] b0.08 | lcval_r2+div +4.22 [+1.2,+7.2] b0.08 | learned3 +1.75 [-1.8,+5.3] b0.06 | proxy+div +1.05 [+0.0,+2.1] b0.84 | val +2.18 [-1.3,+5.7] b0.06
+classdep40       proxy  65.7 bad 0.75 | headroom +13.59 [+11.5,+15.7] | prx-rnd -6.54 | l9r +6.70 [+5.4,+8.0] b0.12 | l9r+div +7.38 [+6.2,+8.6] b0.12 | l9r_r2+div +7.44 [+5.7,+9.2] b0.10 | lc +7.70 [+6.2,+9.2] b0.15 | lc+div +7.90 [+6.3,+9.5] b0.14 | lc_r2+div +7.47 [+5.6,+9.3] b0.09 | lcval +9.15 [+6.9,+11.4] b0.14 | lcval+div +9.76 [+7.7,+11.8] b0.14 | lcval_r2 +8.50 [+7.4,+9.6] b0.10 | lcval_r2+div +9.33 [+7.7,+10.9] b0.08 | learned3 +6.94 [+5.3,+8.6] b0.22 | proxy+div +0.58 [-0.1,+1.2] b0.74 | val +8.74 [+7.3,+10.2] b0.16
+skew_classdep40  proxy  49.3 bad 0.82 | headroom +17.37 [+15.2,+19.5] | prx-rnd -9.30 | l9r +10.57 [+7.4,+13.7] b0.05 | l9r+div +12.99 [+10.3,+15.7] b0.05 | l9r_r2+div +11.24 [+8.0,+14.5] b0.04 | lc +12.01 [+9.7,+14.3] b0.11 | lc+div +14.20 [+12.2,+16.2] b0.08 | lc_r2+div +13.22 [+10.2,+16.2] b0.05 | lcval +10.28 [+8.0,+12.6] b0.20 | lcval+div +12.93 [+10.8,+15.1] b0.16 | lcval_r2 +10.04 [+7.5,+12.6] b0.10 | lcval_r2+div +12.24 [+9.7,+14.8] b0.12 | learned3 +8.97 [+6.8,+11.2] b0.12 | proxy+div +0.91 [+0.2,+1.6] b0.82 | val +10.32 [+6.6,+14.0] b0.09
+featperm         proxy  68.3 bad 0.53 | headroom +11.11 [+8.4,+13.8] | prx-rnd -2.65 | l9r +2.93 [+0.5,+5.4] b0.18 | l9r+div +3.26 [+0.9,+5.6] b0.20 | l9r_r2+div +3.06 [+0.6,+5.5] b0.17 | lc +2.16 [-0.9,+5.2] b0.23 | lc+div +2.51 [-0.5,+5.5] b0.23 | lc_r2+div +4.34 [+1.9,+6.7] b0.10 | lcval +5.58 [+3.7,+7.5] b0.21 | lcval+div +6.10 [+4.1,+8.1] b0.21 | lcval_r2 +5.70 [+3.3,+8.1] b0.11 | lcval_r2+div +5.26 [+3.0,+7.6] b0.09 | learned3 +2.45 [+0.4,+4.5] b0.28 | proxy+div +0.47 [-0.1,+1.0] b0.53 | val +4.53 [+2.6,+6.4] b0.18
+skew_featperm    proxy  51.8 bad 0.47 | headroom +11.87 [+8.7,+15.1] | prx-rnd -3.77 | l9r +3.69 [+0.9,+6.5] b0.21 | l9r+div +5.58 [+2.2,+9.0] b0.18 | l9r_r2+div +4.50 [+1.9,+7.1] b0.08 | lc +4.33 [+2.1,+6.6] b0.23 | lc+div +6.33 [+4.4,+8.3] b0.23 | lc_r2+div +7.19 [+3.9,+10.5] b0.11 | lcval +5.11 [+2.9,+7.3] b0.24 | lcval+div +6.03 [+4.5,+7.5] b0.21 | lcval_r2 +3.90 [+1.7,+6.1] b0.21 | lcval_r2+div +4.59 [+2.4,+6.8] b0.21 | learned3 +0.81 [-2.3,+3.9] b0.22 | proxy+div +1.50 [+0.6,+2.4] b0.47 | val +3.32 [+0.1,+6.5] b0.16
+mean gain over regimes: {'l9r': (3.23, 10, 'min -2.46'), 'l9r+div': (4.43, 10, 'min -1.65'), 'l9r_r2+div': (3.32, 10, 'min -4.87'), 'lc': (4.16, 10, 'min -0.87'), 'lc+div': (5.32, 10, 'min -0.51'), 'lc_r2+div': (4.74, 10, 'min -0.99'), 'lcval': (5.05, 10, 'min -1.12'), 'lcval+div': (6.07, 10, 'min 0.42'), 'lcval_r2': (4.31, 10, 'min -2.93'), 'lcval_r2+div': (5.34, 10, 'min 0.35'), 'learned3': (2.98, 10, 'min -1.94'), 'proxy+div': (0.7, 10, 'min 0.15'), 'val': (4.23, 10, 'min -2.23')}
+
+=== Held-out replay (20 fresh pairs; oracle on the first 10). Difference to the proxy, frozen verdict rule
+
+--- ordinary: proxy 75.44 (n 20, bad 0.00, fail 10.3) | learned3 74.69 (n 20, bad 0.00, fail 7.5) | lcval-div 76.54 (n 20, bad 0.00, fail 5.7) | lc-div 74.45 (n 20, bad 0.00, fail 5.9) | proxy-div 75.79 (n 20, bad 0.00, fail 10.0) | random_feasible 72.98 (n 20, bad 0.00, fail 27.9) | oracle_value 79.78 (n 10, bad 0.00, fail 0.0)
+  headroom oracle - proxy                  +4.10 pp [ +3.03,  +5.17] SD 1.50 pos 10/10
+  proxy - random_feasible                  +2.46 pp [ +1.90,  +3.01] SD 1.18 pos 19/20
+  lcval-div  - proxy                     +1.10 pp [ +0.47,  +1.74] SD 1.36 pos 16/20  -> HELPS | share of headroom 31%
+  learned3   - proxy                     -0.75 pp [ -1.14,  -0.36] SD 0.83 pos 3/20  -> HURTS | share of headroom -8%
+  lc-div     - proxy                     -0.99 pp [ -1.74,  -0.24] SD 1.61 pos 3/20  -> HURTS | share of headroom -16%
+  proxy-div  - proxy                     +0.35 pp [ +0.19,  +0.52] SD 0.35 pos 18/20  -> no clear effect | share of headroom 7%
+  lcval-div - learned3                     +1.85 pp [ +1.31,  +2.40] SD 1.17 pos 18/20
+
+--- skew: proxy 62.69 (n 20, bad 0.00, fail 10.4) | learned3 58.56 (n 20, bad 0.00, fail 8.8) | lcval-div 63.27 (n 20, bad 0.00, fail 5.6) | lc-div 62.88 (n 20, bad 0.00, fail 3.4) | proxy-div 64.10 (n 20, bad 0.00, fail 9.7) | random_feasible 59.15 (n 20, bad 0.00, fail 27.9) | oracle_value 71.10 (n 10, bad 0.00, fail 0.0)
+  headroom oracle - proxy                  +8.07 pp [ +5.57, +10.58] SD 3.50 pos 10/10
+  proxy - random_feasible                  +3.54 pp [ +2.37,  +4.71] SD 2.50 pos 19/20
+  lcval-div  - proxy                     +0.59 pp [ -0.70,  +1.88] SD 2.76 pos 13/20  -> no clear effect | share of headroom 6%
+  learned3   - proxy                     -4.12 pp [ -5.73,  -2.52] SD 3.43 pos 2/20  -> HURTS | share of headroom -54%
+  lc-div     - proxy                     +0.19 pp [ -1.63,  +2.02] SD 3.90 pos 11/20  -> no clear effect | share of headroom 11%
+  proxy-div  - proxy                     +1.42 pp [ +1.02,  +1.81] SD 0.85 pos 19/20  -> HELPS | share of headroom 20%
+  lcval-div - learned3                     +4.71 pp [ +3.32,  +6.10] SD 2.97 pos 20/20
+
+--- quality80: proxy 67.91 (n 20, bad 0.82, fail 9.5) | learned3 74.06 (n 20, bad 0.04, fail 5.8) | lcval-div 75.54 (n 20, bad 0.05, fail 4.5) | lc-div 73.76 (n 20, bad 0.05, fail 5.0) | proxy-div 67.95 (n 20, bad 0.82, fail 9.5) | random_feasible 71.46 (n 20, bad 0.32, fail 27.9) | oracle_value 78.48 (n 10, bad 0.04, fail 0.0)
+  headroom oracle - proxy                 +10.29 pp [ +8.29, +12.29] SD 2.79 pos 10/10
+  proxy - random_feasible                  -3.56 pp [ -4.64,  -2.48] SD 2.31 pos 1/20
+  lcval-div  - proxy                     +7.64 pp [ +6.18,  +9.10] SD 3.12 pos 20/20  -> HELPS | share of headroom 74%
+  learned3   - proxy                     +6.16 pp [ +4.74,  +7.58] SD 3.03 pos 20/20  -> HELPS | share of headroom 60%
+  lc-div     - proxy                     +5.85 pp [ +4.50,  +7.21] SD 2.89 pos 20/20  -> HELPS | share of headroom 56%
+  proxy-div  - proxy                     +0.05 pp [ -0.10,  +0.19] SD 0.31 pos 13/20  -> no clear effect | share of headroom 1%
+  lcval-div - learned3                     +1.48 pp [ +0.77,  +2.19] SD 1.52 pos 17/20
+
+--- skew_quality80: proxy 55.08 (n 20, bad 0.82, fail 8.9) | learned3 58.71 (n 20, bad 0.04, fail 7.1) | lcval-div 62.69 (n 20, bad 0.07, fail 4.8) | lc-div 62.08 (n 20, bad 0.04, fail 2.6) | proxy-div 55.20 (n 20, bad 0.82, fail 9.2) | random_feasible 56.79 (n 20, bad 0.32, fail 27.9) | oracle_value 68.40 (n 10, bad 0.19, fail 0.0)
+  headroom oracle - proxy                 +13.46 pp [+11.59, +15.33] SD 2.61 pos 10/10
+  proxy - random_feasible                  -1.71 pp [ -3.53,  +0.11] SD 3.89 pos 6/20
+  lcval-div  - proxy                     +7.61 pp [ +5.75,  +9.46] SD 3.96 pos 19/20  -> HELPS | share of headroom 58%
+  learned3   - proxy                     +3.63 pp [ +1.33,  +5.93] SD 4.91 pos 15/20  -> HELPS | share of headroom 24%
+  lc-div     - proxy                     +7.00 pp [ +5.08,  +8.92] SD 4.10 pos 19/20  -> HELPS | share of headroom 51%
+  proxy-div  - proxy                     +0.12 pp [ -0.36,  +0.60] SD 1.02 pos 12/20  -> no clear effect | share of headroom -1%
+  lcval-div - learned3                     +3.98 pp [ +2.32,  +5.63] SD 3.54 pos 19/20
+
+--- noise30: proxy 72.92 (n 20, bad 0.80, fail 9.8) | learned3 74.33 (n 20, bad 0.07, fail 5.5) | lcval-div 75.58 (n 20, bad 0.10, fail 5.8) | lc-div 74.07 (n 20, bad 0.07, fail 5.5) | proxy-div 73.01 (n 20, bad 0.79, fail 9.7) | random_feasible 72.57 (n 20, bad 0.32, fail 27.9) | oracle_value 78.96 (n 10, bad 0.13, fail 0.0)
+  headroom oracle - proxy                  +5.78 pp [ +3.75,  +7.81] SD 2.84 pos 10/10
+  proxy - random_feasible                  +0.35 pp [ -0.63,  +1.34] SD 2.10 pos 13/20
+  lcval-div  - proxy                     +2.66 pp [ +1.56,  +3.76] SD 2.35 pos 17/20  -> HELPS | share of headroom 47%
+  learned3   - proxy                     +1.41 pp [ +0.30,  +2.52] SD 2.37 pos 15/20  -> HELPS | share of headroom 30%
+  lc-div     - proxy                     +1.16 pp [ -0.12,  +2.43] SD 2.73 pos 13/20  -> no clear effect | share of headroom 22%
+  proxy-div  - proxy                     +0.09 pp [ -0.02,  +0.21] SD 0.25 pos 10/20  -> no clear effect | share of headroom 1%
+  lcval-div - learned3                     +1.25 pp [ +0.47,  +2.03] SD 1.67 pos 16/20
+
+--- skew_noise30: proxy 54.95 (n 20, bad 0.81, fail 9.2) | learned3 58.94 (n 20, bad 0.07, fail 8.4) | lcval-div 63.50 (n 20, bad 0.11, fail 6.3) | lc-div 62.53 (n 20, bad 0.06, fail 1.9) | proxy-div 55.98 (n 20, bad 0.81, fail 9.3) | random_feasible 58.47 (n 20, bad 0.32, fail 27.9) | oracle_value 70.19 (n 10, bad 0.26, fail 0.0)
+  headroom oracle - proxy                 +16.13 pp [+12.32, +19.93] SD 5.32 pos 10/10
+  proxy - random_feasible                  -3.52 pp [ -6.04,  -1.01] SD 5.37 pos 6/20
+  lcval-div  - proxy                     +8.55 pp [ +6.10, +11.01] SD 5.25 pos 20/20  -> HELPS | share of headroom 62%
+  learned3   - proxy                     +4.00 pp [ +1.24,  +6.75] SD 5.89 pos 16/20  -> HELPS | share of headroom 31%
+  lc-div     - proxy                     +7.58 pp [ +4.85, +10.31] SD 5.83 pos 18/20  -> HELPS | share of headroom 51%
+  proxy-div  - proxy                     +1.03 pp [ +0.61,  +1.46] SD 0.91 pos 19/20  -> HELPS | share of headroom 8%
+  lcval-div - learned3                     +4.56 pp [ +3.31,  +5.81] SD 2.66 pos 20/20
+
+--- classdep40: proxy 66.57 (n 20, bad 0.74, fail 9.4) | learned3 72.61 (n 20, bad 0.22, fail 6.6) | lcval-div 74.89 (n 20, bad 0.12, fail 6.3) | lc-div 72.86 (n 20, bad 0.12, fail 5.5) | proxy-div 67.10 (n 20, bad 0.73, fail 9.8) | random_feasible 70.19 (n 20, bad 0.32, fail 27.9) | oracle_value 78.30 (n 10, bad 0.12, fail 0.0)
+  headroom oracle - proxy                 +11.30 pp [ +8.81, +13.78] SD 3.48 pos 10/10
+  proxy - random_feasible                  -3.62 pp [ -4.94,  -2.30] SD 2.82 pos 1/20
+  lcval-div  - proxy                     +8.32 pp [ +6.86,  +9.78] SD 3.12 pos 20/20  -> HELPS | share of headroom 72%
+  learned3   - proxy                     +6.04 pp [ +4.35,  +7.73] SD 3.61 pos 20/20  -> HELPS | share of headroom 52%
+  lc-div     - proxy                     +6.29 pp [ +4.45,  +8.14] SD 3.94 pos 20/20  -> HELPS | share of headroom 56%
+  proxy-div  - proxy                     +0.54 pp [ +0.18,  +0.89] SD 0.77 pos 17/20  -> no clear effect | share of headroom 5%
+  lcval-div - learned3                     +2.28 pp [ +1.27,  +3.29] SD 2.16 pos 17/20
+
+--- skew_classdep40: proxy 46.18 (n 20, bad 0.80, fail 9.0) | learned3 57.28 (n 20, bad 0.12, fail 9.3) | lcval-div 60.87 (n 20, bad 0.16, fail 6.4) | lc-div 61.14 (n 20, bad 0.10, fail 4.8) | proxy-div 47.13 (n 20, bad 0.78, fail 8.9) | random_feasible 53.49 (n 20, bad 0.32, fail 27.9) | oracle_value 66.19 (n 10, bad 0.35, fail 0.0)
+  headroom oracle - proxy                 +20.38 pp [+17.63, +23.13] SD 3.84 pos 10/10
+  proxy - random_feasible                  -7.31 pp [ -9.02,  -5.60] SD 3.66 pos 1/20
+  lcval-div  - proxy                    +14.69 pp [+12.79, +16.60] SD 4.07 pos 20/20  -> HELPS | share of headroom 71%
+  learned3   - proxy                    +11.10 pp [ +8.98, +13.21] SD 4.52 pos 20/20  -> HELPS | share of headroom 57%
+  lc-div     - proxy                    +14.96 pp [+12.40, +17.53] SD 5.47 pos 20/20  -> HELPS | share of headroom 71%
+  proxy-div  - proxy                     +0.95 pp [ +0.52,  +1.38] SD 0.92 pos 18/20  -> no clear effect | share of headroom 5%
+  lcval-div - learned3                     +3.60 pp [ +2.03,  +5.16] SD 3.34 pos 18/20
+
+--- featperm: proxy 68.99 (n 20, bad 0.55, fail 11.2) | learned3 71.36 (n 20, bad 0.30, fail 6.8) | lcval-div 73.81 (n 20, bad 0.13, fail 5.0) | lc-div 71.26 (n 20, bad 0.19, fail 5.2) | proxy-div 69.43 (n 20, bad 0.54, fail 10.8) | random_feasible 69.18 (n 20, bad 0.32, fail 27.9) | oracle_value 78.34 (n 10, bad 0.07, fail 0.0)
+  headroom oracle - proxy                  +9.58 pp [ +7.36, +11.80] SD 3.10 pos 10/10
+  proxy - random_feasible                  -0.19 pp [ -1.53,  +1.14] SD 2.85 pos 10/20
+  lcval-div  - proxy                     +4.82 pp [ +3.48,  +6.16] SD 2.86 pos 20/20  -> HELPS | share of headroom 51%
+  learned3   - proxy                     +2.38 pp [ +1.42,  +3.33] SD 2.05 pos 17/20  -> HELPS | share of headroom 29%
+  lc-div     - proxy                     +2.28 pp [ +1.00,  +3.56] SD 2.73 pos 16/20  -> HELPS | share of headroom 24%
+  proxy-div  - proxy                     +0.44 pp [ +0.04,  +0.84] SD 0.85 pos 13/20  -> no clear effect | share of headroom 3%
+  lcval-div - learned3                     +2.44 pp [ +1.62,  +3.27] SD 1.76 pos 18/20
+
+--- skew_featperm: proxy 51.81 (n 20, bad 0.40, fail 10.8) | learned3 50.05 (n 20, bad 0.24, fail 9.8) | lcval-div 54.83 (n 20, bad 0.21, fail 6.5) | lc-div 55.15 (n 20, bad 0.20, fail 4.0) | proxy-div 53.31 (n 20, bad 0.40, fail 11.2) | random_feasible 51.33 (n 20, bad 0.32, fail 27.9) | oracle_value 61.75 (n 10, bad 0.57, fail 0.0)
+  headroom oracle - proxy                 +10.65 pp [ +6.13, +15.16] SD 6.31 pos 10/10
+  proxy - random_feasible                  +0.48 pp [ -1.40,  +2.37] SD 4.03 pos 11/20
+  lcval-div  - proxy                     +3.02 pp [ -2.05,  +8.08] SD 10.82 pos 17/20  -> no clear effect | share of headroom 55%
+  learned3   - proxy                     -1.76 pp [ -6.65,  +3.13] SD 10.44 pos 11/20  -> no clear effect | share of headroom 6%
+  lc-div     - proxy                     +3.34 pp [ -1.94,  +8.62] SD 11.28 pos 16/20  -> no clear effect | share of headroom 49%
+  proxy-div  - proxy                     +1.50 pp [ +0.73,  +2.27] SD 1.64 pos 18/20  -> HELPS | share of headroom 20%
+  lcval-div - learned3                     +4.78 pp [ +3.00,  +6.56] SD 3.80 pos 18/20
+
+Skew bound (frozen rule): lower bounds skew -0.70, ordinary +0.47 -> BOUNDED; not fixed
+
+=== Physical end-to-end episodes versus calibrated replay of the same episodes
+
+--- experiment signal_q80 (regime quality80, 12 preregistered episodes)
+  physical lcval+div     n 12: AUC 75.69 final 82.5 failures 1.1 successes 220 rounds 58 bad-share 0.06
+  physical learned3      n 12: AUC 73.58 final 80.6 failures 1.1 successes 221 rounds 58 bad-share 0.04
+  physical proxy         n 12: AUC 65.61 final 69.1 failures 2.3 successes 214 rounds 55 bad-share 0.85
+  replay   lcval+div     n 12: AUC 75.15 final 82.5 failures 1.8 successes 217 rounds 56 bad-share 0.06
+  replay   learned3      n 12: AUC 73.58 final 81.6 failures 1.1 successes 220 rounds 58 bad-share 0.04
+  replay   proxy         n 12: AUC 65.46 final 68.9 failures 2.8 successes 212 rounds 54 bad-share 0.85
+  physical lcval+div - proxy: AUC +10.08 pp [ +7.78, +12.38] SD 3.62 pos 12/12 | failures  -1.25  [ -2.79,  +0.29] SD 2.42 pos 2/12
+  replay   lcval+div - proxy: AUC  +9.69 pp [ +7.01, +12.38] SD 4.23 pos 12/12 | failures  -0.92  [ -2.51,  +0.67] SD 2.50 pos 2/12
+  physical learned3 - proxy: AUC  +7.97 pp [ +4.78, +11.16] SD 5.02 pos 11/12 | failures  -1.25  [ -2.88,  +0.38] SD 2.56 pos 2/12
+  replay   learned3 - proxy: AUC  +8.13 pp [ +4.51, +11.75] SD 5.70 pos 11/12 | failures  -1.67  [ -3.53,  +0.20] SD 2.93 pos 1/12
+  physical lcval+div - learned3: AUC  +2.11 pp [ +0.70,  +3.52] SD 2.22 pos 12/12 | failures  +0.00  [ -0.72,  +0.72] SD 1.13 pos 2/12
+  replay   lcval+div - learned3: AUC  +1.56 pp [ -0.27,  +3.39] SD 2.88 pos 9/12 | failures  +0.75  [ -0.55,  +2.05] SD 2.05 pos 4/12
+  physical - replay AUC, lcval+div    :  +0.54 pp [ -0.33,  +1.42] SD 1.38 pos 9/12
+  physical - replay AUC, learned3     :  -0.01 pp [ -0.68,  +0.67] SD 1.06 pos 5/12
+  physical - replay AUC, proxy        :  +0.15 pp [ -0.52,  +0.82] SD 1.06 pos 7/12
+  observed/predicted completion per attempt: {'ws_gpu': '1.85 (n 1871)', 'ws_cpu': '1.23 (n 1901)', 'pi5': '0.99 (n 1884)', 'pi4': '1.02 (n 1929)', 'pi3': '0.99 (n 277)'}
+
+--- experiment signal_n30 (regime noise30, 12 preregistered episodes)
+  physical lcval+div     n 12: AUC 75.86 final 82.7 failures 1.8 successes 212 rounds 53 bad-share 0.13
+  physical proxy         n 12: AUC 74.25 final 80.6 failures 3.4 successes 208 rounds 51 bad-share 0.78
+  replay   lcval+div     n 12: AUC 75.65 final 82.6 failures 2.2 successes 210 rounds 52 bad-share 0.10
+  replay   proxy         n 12: AUC 74.09 final 80.7 failures 3.2 successes 207 rounds 51 bad-share 0.77
+  physical lcval+div - proxy: AUC  +1.60 pp [ +0.62,  +2.58] SD 1.54 pos 11/12 | failures  -1.58  [ -3.10,  -0.06] SD 2.39 pos 1/12
+  replay   lcval+div - proxy: AUC  +1.56 pp [ +0.41,  +2.70] SD 1.81 pos 10/12 | failures  -1.00  [ -2.24,  +0.24] SD 1.95 pos 1/12
+  physical - replay AUC, lcval+div    :  +0.21 pp [ -0.85,  +1.27] SD 1.67 pos 5/12
+  physical - replay AUC, proxy        :  +0.16 pp [ -0.16,  +0.49] SD 0.51 pos 9/12
+  observed/predicted completion per attempt: {'ws_gpu': '1.68 (n 1177)', 'ws_cpu': '0.82 (n 1153)', 'pi5': '0.98 (n 1176)', 'pi4': '1.02 (n 1196)', 'pi3': '1.00 (n 340)'}
+
+--- experiment skew (regime skew, 16 preregistered episodes)
+  physical lcval+div     n 16: AUC 63.36 final 73.4 failures 2.9 successes 212 rounds 54 bad-share 0.00
+  physical learned3      n 16: AUC 59.02 final 67.6 failures 2.8 successes 212 rounds 54 bad-share 0.00
+  physical proxy         n 16: AUC 61.25 final 73.6 failures 7.2 successes 194 rounds 48 bad-share 0.00
+  replay   lcval+div     n 16: AUC 64.52 final 75.2 failures 2.0 successes 214 rounds 54 bad-share 0.00
+  replay   learned3      n 16: AUC 60.96 final 70.5 failures 2.1 successes 214 rounds 55 bad-share 0.00
+  replay   proxy         n 16: AUC 61.11 final 73.3 failures 4.5 successes 202 rounds 50 bad-share 0.00
+  physical lcval+div - proxy: AUC  +2.11 pp [ +0.43,  +3.78] SD 3.14 pos 13/16 | failures  -4.38  [ -6.83,  -1.92] SD 4.60 pos 1/16
+  replay   lcval+div - proxy: AUC  +3.42 pp [ +1.87,  +4.97] SD 2.91 pos 15/16 | failures  -2.50  [ -4.28,  -0.72] SD 3.35 pos 2/16
+  physical learned3 - proxy: AUC  -2.24 pp [ -3.84,  -0.63] SD 3.01 pos 5/16 | failures  -4.44  [ -6.84,  -2.03] SD 4.52 pos 1/16
+  replay   learned3 - proxy: AUC  -0.15 pp [ -2.13,  +1.84] SD 3.72 pos 8/16 | failures  -2.44  [ -3.83,  -1.05] SD 2.61 pos 1/16
+  physical lcval+div - learned3: AUC  +4.34 pp [ +2.34,  +6.34] SD 3.75 pos 14/16 | failures  +0.06  [ -0.24,  +0.37] SD 0.57 pos 3/16
+  replay   lcval+div - learned3: AUC  +3.56 pp [ +1.98,  +5.14] SD 2.96 pos 15/16 | failures  -0.06  [ -0.92,  +0.80] SD 1.61 pos 4/16
+  physical - replay AUC, lcval+div    :  -1.16 pp [ -2.61,  +0.28] SD 2.72 pos 6/16
+  physical - replay AUC, learned3     :  -1.94 pp [ -3.75,  -0.14] SD 3.39 pos 3/16
+  physical - replay AUC, proxy        :  +0.15 pp [ -0.82,  +1.11] SD 1.81 pos 8/16
+  observed/predicted completion per attempt: {'ws_gpu': '1.66 (n 2376)', 'ws_cpu': '0.82 (n 2347)', 'pi5': '0.99 (n 2273)', 'pi4': '1.03 (n 2352)', 'pi3': '1.02 (n 560)'}
+
+--- experiment cost (regime ordinary, 12 preregistered episodes)
+  physical proxy         n 12: AUC 75.63 final 83.6 failures 6.5 successes 201 rounds 51 bad-share 0.00
+  physical proxy_nominal n 12: AUC 73.09 final 82.0 failures 20.9 successes 154 rounds 35 bad-share 0.00
+  replay   proxy         n 12: AUC 75.61 final 82.9 failures 3.8 successes 209 rounds 53 bad-share 0.00
+  replay   proxy_nominal n 12: AUC 73.11 final 81.5 failures 18.0 successes 157 rounds 35 bad-share 0.00
+  physical proxy - proxy_nominal: AUC  +2.55 pp [ +1.39,  +3.70] SD 1.81 pos 12/12 | failures -14.42  [-18.66, -10.17] SD 6.68 pos 0/12
+  replay   proxy - proxy_nominal: AUC  +2.50 pp [ +1.40,  +3.61] SD 1.74 pos 11/12 | failures -14.17  [-17.91, -10.42] SD 5.89 pos 0/12
+  physical - replay AUC, proxy        :  +0.02 pp [ -0.36,  +0.40] SD 0.59 pos 7/12
+  physical - replay AUC, proxy_nominal:  -0.03 pp [ -0.31,  +0.25] SD 0.44 pos 7/12
+  observed/predicted completion per attempt: {'ws_gpu': '1.73 (n 967)', 'ws_cpu': '0.86 (n 1005)', 'pi5': '1.00 (n 984)', 'pi4': '1.05 (n 970)', 'pi3': '1.03 (n 354)'}

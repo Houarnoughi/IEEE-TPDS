@@ -1,0 +1,18 @@
+{
+ "setup": "prof_cifarp",
+ "extra_fixed_s": {
+  "pi3": 3.39014724420978,
+  "pi4": 7.544936730870834,
+  "pi5": 7.488513126081579,
+  "ws_cpu": 0.0,
+  "ws_gpu": 0.0
+ },
+ "train_s": {
+  "pi3": 62.81420555350087,
+  "pi4": 37.91912617045455,
+  "pi5": 7.849078635452315,
+  "ws_cpu": 2.09711447924686,
+  "ws_gpu": 0.38810907932929695
+ },
+ "note": "boards: training time at load level 0 and non-training time measured with the three boards started together (out/tight_cal.json); server-host processes: as in phys_cal_ctl_cifar.json"
+}

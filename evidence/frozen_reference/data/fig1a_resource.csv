@@ -1,0 +1,10 @@
+panel,order,label,family,fid,mean,lo,hi,split,src
+a,0,Costs: replay (24 clients),cost,1,2.74,2.18,3.3,held-out,RESULTS_pass2.txt:11
+a,1,Costs: replay (200 clients),cost,1,1.75,1.45,2.05,held-out,summary6.json:C1|n200k20_ordinary
+a,2,Costs: replay (FEMNIST),cost,1,1.94,1.57,2.32,held-out,RESULTS_pass5.txt:109
+a,3,Costs: devices (pass 4),cost,1,2.55,1.39,3.7,physical,RESULTS_pass4.txt:162
+a,4,Costs: devices (pass 6),cost,1,1.09,0.56,1.62,physical,summaryE.json:ctl_cost
+a,5,Exact one-round search,opt,2,-0.14,-0.3,0.02,held-out,RESULTS_pass2.txt:12
+a,6,Planner with true future,opt,2,0.38,-0.19,0.95,held-out,familyA.json:duty_A|oracle_planner_H6
+a,7,RL with PPO,opt,2,0.01,-0.11,0.13,held-out,familyA.json:duty_A|ppo_long
+a,8,Offline tuning (BO),opt,2,-0.18,-0.21,-0.15,held-out,RESULTS_pass3.txt:113

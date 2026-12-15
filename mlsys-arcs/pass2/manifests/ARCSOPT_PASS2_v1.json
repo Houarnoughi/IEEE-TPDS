@@ -1,0 +1,282 @@
+{
+ "id": "arcsopt_pass2_v1",
+ "frozen_at": "2026-11-23T00:49:27+0400",
+ "frozen_before_any_heldout_outcome": true,
+ "pass1": "read-only starting evidence (~/mlsys-arcs/pass1)",
+ "evidence_layers": {
+  "physical": "out/prof2_cal_*.json (calibration) and out/prof2_val_*.json (held-out repetitions): 5 endpoints unshaped; Pi 5 and Pi 3 shaped at 1, 2, 4 Mbps (token bucket). First Pi 3 shaped session is INVALID (shaper not applied) and kept as out/INVALID_*.",
+  "calibrated_replay": "all controller and optimizer comparisons: real FedAvg training with completion times replayed from out/cost_table2.json",
+  "synthetic": "bandwidth/load/availability traces and the duty-cycle/cooldown coupling"
+ },
+ "workloads": {
+  "cnn": "Fashion-MNIST CNN (2 conv + 2 fc, 105,866 parameters, 30 local steps): compute is 31-60% of completion on a Pi 5 and 65-86% on a Pi 3 at 1-4 Mbps (measured)",
+  "mlp": "pass-1 MLP reference (7-22% and 26-53%)"
+ },
+ "execution_precision_profile": "not added: no verified low-precision execution path was tested on the boards in this pass",
+ "margin": {
+  "margin": 0.05,
+  "rule": "smallest grid value with <= 5% of shaped calibration runs later than prediction*(1+m)",
+  "late_share_by_margin": {
+   "0.0": 0.37962962962962965,
+   "0.02": 0.09722222222222222,
+   "0.05": 0.037037037037037035,
+   "0.08": 0.004629629629629629,
+   "0.1": 0.004629629629629629,
+   "0.15": 0.0,
+   "0.2": 0.0,
+   "0.3": 0.0
+  },
+  "n_shaped_calibration_runs": 216,
+  "ratio_observed_over_predicted": {
+   "mean": 1.0016482402464029,
+   "p95": 1.040088757285702,
+   "max": 1.1023083718078792
+  }
+ },
+ "splits": "as pass 1: 50,000 client images, 10,000 development-evaluation images, official test set for held-out only",
+ "seeds": {
+  "dev_pilot": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ],
+  "track_b_dev_bundle": [
+   [
+    200,
+    200
+   ],
+   [
+    201,
+    201
+   ],
+   [
+    202,
+    202
+   ]
+  ],
+  "rl_training": "1000-1399",
+  "heldout": [
+   [
+    9200,
+    9200
+   ],
+   [
+    9201,
+    9201
+   ],
+   [
+    9202,
+    9202
+   ],
+   [
+    9203,
+    9203
+   ],
+   [
+    9204,
+    9204
+   ],
+   [
+    9205,
+    9205
+   ],
+   [
+    9206,
+    9206
+   ],
+   [
+    9207,
+    9207
+   ],
+   [
+    9208,
+    9208
+   ],
+   [
+    9209,
+    9209
+   ],
+   [
+    9210,
+    9210
+   ],
+   [
+    9211,
+    9211
+   ],
+   [
+    9212,
+    9212
+   ],
+   [
+    9213,
+    9213
+   ],
+   [
+    9214,
+    9214
+   ],
+   [
+    9215,
+    9215
+   ],
+   [
+    9216,
+    9216
+   ],
+   [
+    9217,
+    9217
+   ],
+   [
+    9218,
+    9218
+   ],
+   [
+    9219,
+    9219
+   ]
+  ],
+  "note": "held-out pairs are new; pass-1 held-out pairs 9000-9011 and 9100-9111 are not reused"
+ },
+ "track_a": {
+  "regimes": {
+   "cnn_ordinary": {
+    "model": "cnn",
+    "deadline_s": 4.0,
+    "time_budget_s": 120.0,
+    "byte_cap": 12000000.0,
+    "round_bytes": 1500000.0,
+    "K": 6
+   },
+   "mlp_ordinary": {
+    "model": "mlp",
+    "deadline_s": 2.0,
+    "time_budget_s": 60.0,
+    "byte_cap": 25000000.0,
+    "round_bytes": 3000000.0,
+    "K": 6
+   }
+  },
+  "common_objective": "controllers2.values with DEFAULT_W; one constraint set including the paced per-round byte budget (world2.round_budget); frozen margin for measured estimates",
+  "controllers": [
+   "static_tier",
+   "random_feasible",
+   "greedy_simple",
+   "greedy_measured",
+   "cpsat_1round"
+  ],
+  "primary_metric": "AUC = time-average held-out accuracy over the time budget under the byte cap",
+  "contrasts": [
+   "1 profiling: greedy_measured - greedy_simple",
+   "2 search (PRIMARY for pass 2): cpsat_1round - greedy_measured under the same budget-aware objective and constraints"
+  ],
+  "practical_threshold_pp": 1.0,
+  "uncertainty": "paired over 20 held-out seed/trace pairs, 95% Student-t (t_19 = 2.093)",
+  "run_count": "pass-1 paired SD was 1.5-1.7 pp; 20 pairs give a half-width of about 0.75 pp",
+  "missing_rule": "pair dropped from a contrast if either arm is missing; reported"
+ },
+ "coupling_gate": {
+  "manifest": "manifests/COUPLING_GATE_v1.json",
+  "result": "all three duty/cooldown regimes meet the coupling criterion (50-68% of counterfactual pairs) and none meets outcome materiality (forecast planner H6 +0.28/-0.82/-0.44 pp; oracle planner H6 -0.01/-0.82/-0.84 pp vs one-round, 10 dev seeds)",
+  "consequence": "planning and RL are NOT evaluated on held-out data. RL (SB3 PPO over the common decoder, gamma 0.99 and 0) is trained in duty_A and checked on development seeds 100-109 only, deterministic deployment, against its warm start (default Greedy)."
+ },
+ "rl": {
+  "library": "stable-baselines3 PPO",
+  "steps": 30000,
+  "n_envs": 4,
+  "deployment": "deterministic policy mean (frozen)",
+  "regime": "duty_A"
+ },
+ "track_b": {
+  "cfg": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 1000000000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "pacing": false,
+   "max_rounds": 60
+  },
+  "scheduler_family": "common greedy decoder; theta = (w_b, w_r, w_d, q8, q4)",
+  "dev_bundle": [
+   [
+    200,
+    200
+   ],
+   [
+    201,
+    201
+   ],
+   [
+    202,
+    202
+   ]
+  ],
+  "n_init": 12,
+  "n_max": 48,
+  "methods": {
+   "primary": [
+    "random",
+    "nsga2_pymoo",
+    "mopso",
+    "qlognehvi"
+   ],
+   "cross_checks": [
+    "nsga2_scratch",
+    "parego_scratch"
+   ]
+  },
+  "optimizer_seeds": {
+   "primary": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cross_checks": [
+    0,
+    1,
+    2
+   ]
+  },
+  "run_count": "pass-1 SD of the paired held-out difference between methods was about 0.03 in hypervolume units over 5 seeds; 8 seeds and 20 held-out pairs are what the compute allows and roughly halve the interval",
+  "normalisation": "AUC in [0.50, 0.85], bytes in [0, 40 MB]; hypervolume reference (AUC 0.50, 40 MB)",
+  "anchor": "DEFAULT_W",
+  "finalist_rule": "from development values only: F1 = highest AUC among evaluated points with bytes <= anchor development bytes; F2 = fewest bytes among points with AUC >= anchor development AUC; anchor used if none qualifies",
+  "heldout": "finalists and anchor on the 20 held-out pairs (test split). Primary: qlognehvi minus random, paired by optimizer seed, on (a) held-out AUC of F1 and (b) held-out bytes of F2; also whether F1 respects the byte budget and F2 the accuracy level on held-out data.",
+  "search_efficiency": "development hypervolume at 24, 36 and 48 evaluations, qlognehvi minus random paired by optimizer seed"
+ },
+ "code": {
+  "aopt2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "aopt2/build_table2.py": "71b877e794906f9e7ff4f27d9daa7ce4efdb1db8ced7fd969e5cca8fccd2194f",
+  "aopt2/codec.py": "f827e58df56652a387e86ceda534a76fb5b5a1db6f76f779add1fd75b3789f98",
+  "aopt2/controllers2.py": "53059b889cd93676a4c56112ee7362e713890bbe924f7605f1b294d577641035",
+  "aopt2/coupling_gate.py": "d98156063ca7611548fbd72eaa6679e774e6ddf898ab7a675779ca6e2e4daf3e",
+  "aopt2/deadline_validation2.py": "f27f8fe471bba303b158308fb9c70d4b31a541e59bc2bc402c65a14b65416f91",
+  "aopt2/devrun2.py": "345335289f9109ccceebb6186ec8302d64409bc2b24583ea2c86d882e8b91757",
+  "aopt2/prof2.py": "80e7623ecc57b1a3560d1143368c3a6ed867d6f8de7c8f7ee074f12b435af14c",
+  "aopt2/profile_hw2.py": "74bdb8a1a683b67ff8f5ceda6a3193c006453dd1956731226498c12bd601174b",
+  "aopt2/rl2.py": "8733a2a6463b9fffaf566868c64fdb4bc41616296dd7f45e321398af221fefc9",
+  "aopt2/search2.py": "06457490f4dd133da1d3a36e283c251d282dbae62418340e72f760e2e218a370",
+  "aopt2/world2.py": "72c6b351a81828842655dd1bed0fb6bf2693f6be71c3106fa85fabb2ccb92e1a"
+ },
+ "cost_table_sha256": "8c7dbbea6f37f384f29c06b6edc64fa5849aa3ad942c34a1da83f02349e761a6",
+ "gate_outputs": {
+  "out/coupling_gate_duty_A.json": "bf713ace5bf5a04e175b5e89d7815878f0045159cbb2a63a84bc24f1bd5391bf",
+  "out/coupling_gate_duty_B.json": "74c99bc59adb4c3111c890e8e92fa3f38104ac86698c80dae5052243e41c6ef4",
+  "out/coupling_gate_duty_C.json": "4095c29e74d21afbc44bfb524bcd4a877f68123ea9088e8ab43253350d6fae98"
+ }
+}

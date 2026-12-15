@@ -1,0 +1,12 @@
+{
+ "id": "arcsopt_pass1_v1_addendum_B",
+ "written_at": "2026-11-22T22:02:12+0400",
+ "written_before_any_heldout_outcome_was_read": true,
+ "token_coupling": "Matched counterfactual on dev seeds (out/counterfactual_tokens.txt): using a client now lowers its tokens next round (1.43 vs 2.00) but changes the number of feasible rounds in the next five in only 3 of 14 pairs: the frozen 'coupled' regime couples weakly. A tighter dev-only regime (1 token, regenerated every 8 rounds) also showed no planning gain (planner_H4 - cpsat -0.39 pp, H8 -0.41 pp over 8 dev seeds). Interpretation recorded before held-out: with a capped, regenerating budget and a time-average endpoint, spending a token as soon as it is useful is close to optimal, so lookahead has little room. The frozen coupled regime is kept for the held-out comparison; no further regime is added.",
+ "ppo": "Attempt 2 (lr 1e-3, entropy 0.002) and attempt 3 (executed-action log-probabilities, fewer initial proposals) did not improve over 15-25 iterations and were stopped; artifacts in out/ppo_attempt2, out/ppo_attempt3. Diagnosis: the state lacked the current global accuracy, so the value baseline could not separate the large, action-independent early accuracy gains from the effect of actions. Attempt 4 (final): current accuracy added to the observation (obs['acc'], also available to every other controller), imitation warm start from greedy_measured on 36 training-seed episodes (charged to RL training cost), then 60 PPO iterations of 12 episodes (lr 3e-4, entropy 0.001). The gamma=0 ablation uses the same warm start. No further RL changes will be made in this pass; if PPO does not improve on its warm start that is reported as such.",
+ "code_changes": {
+  "world": "observe() now also returns the current global accuracy; no change to dynamics, costs or evaluation",
+  "world_sha256": "5b021d3066d7a2976df07fd429639582db4b77230c1d00f1e209b8a00b6aa279",
+  "ppo_sha256": "ac6dea56faefb835b269e5514663b3b28bfdde1584708dd42f5a8687547acf0f"
+ }
+}

@@ -1,0 +1,8 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9808 9808 oort:c0.95:b10 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9808 9808 rule:excl:2.0+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9808 9808 fltrust 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9808 9808 lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9809 9811 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9812 9814 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9815 9817 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9818 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2

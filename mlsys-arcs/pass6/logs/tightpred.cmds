@@ -1,0 +1,10 @@
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@nominal 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@nominal 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@nominal 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@nominal 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy 4
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@nominal 4

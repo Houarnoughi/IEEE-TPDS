@@ -1,0 +1,57 @@
+{
+ "regime": "n100k20_noise30",
+ "deadline_s": 4.0,
+ "seeds": [
+  10000,
+  10019
+ ],
+ "rounds_per_seed": 40,
+ "tiers": {
+  "pi5": {
+   "slots": 20000,
+   "available": 0.74975,
+   "FP32": 0.6846,
+   "INT8": 0.7446,
+   "INT4": 0.7469,
+   "int4_completion_median_s": 0.8100247963367926,
+   "int4_completion_p10_s": 0.579909762602784
+  },
+  "pi4": {
+   "slots": 27200,
+   "available": 0.7518014705882353,
+   "FP32": 0.3952573529411765,
+   "INT8": 0.7095220588235294,
+   "INT4": 0.7362867647058824,
+   "int4_completion_median_s": 2.1816236597877596,
+   "int4_completion_p10_s": 1.6161816823605901
+  },
+  "pi3": {
+   "slots": 20000,
+   "available": 0.74975,
+   "FP32": 0.01995,
+   "INT8": 0.23525,
+   "INT4": 0.34995,
+   "int4_completion_median_s": 4.0999047465743725,
+   "int4_completion_p10_s": 3.046494503981153
+  },
+  "ws_cpu": {
+   "slots": 6400,
+   "available": 0.75765625,
+   "FP32": 0.75421875,
+   "INT8": 0.75546875,
+   "INT4": 0.75640625,
+   "int4_completion_median_s": 0.1575635329298401,
+   "int4_completion_p10_s": 0.139235129399101
+  },
+  "ws_gpu": {
+   "slots": 6400,
+   "available": 0.7425,
+   "FP32": 0.74046875,
+   "INT8": 0.7415625,
+   "INT4": 0.74171875,
+   "int4_completion_median_s": 0.1261400622362555,
+   "int4_completion_p10_s": 0.10829143755457941
+  }
+ },
+ "degenerate_tiers": []
+}

@@ -1,0 +1,116 @@
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ws_gpu completion 0.108 train 0.095 extra fixed 0.005 {'INT4': 0.001}
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ws_cpu completion 0.230 train 0.215 extra fixed 0.012 {'INT4': 0.001}
+/home/pi5/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi5 completion 0.491 train 0.396 extra fixed 0.102 {'INT4': 0.002}
+/home/pi4/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi4 completion 1.322 train 1.209 extra fixed 0.078 {'INT4': 0.005}
+ssh: connect to host pi3 port 22: Connection timed out
+Traceback (most recent call last):
+  File "~/mlsys-arcs/pass6/aopt6/posthoc_phys.py", line 12, in <module>
+    if sys.argv[1] == "calibrate": P.calibrate(sys.argv[2])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 83, in calibrate
+    L = Link(d, S, S["pinned"]); L.init(env, devs); cl = [c for c in range(env.N) if c % len(devs) == di]; profs = S["calibration_profiles"].get(d, S["calibration_profiles"]["default"]); rows = []
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 48, in __init__
+    self.p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE); assert self.p.stdout.readline() == b"READY\n", dev; self.thread = None; self.res = None
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: pi3
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/pi5/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi5 {'train_s': 8.743904451024719, 'completion_s': 20.100690229795873, 'governor': 'performance performance performance performance'}
+/home/pi4/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi4 {'train_s': 37.41617082711309, 'completion_s': 51.08854769193567, 'governor': 'performance performance performance performance'}
+ssh: connect to host pi3 port 22: Connection timed out
+Traceback (most recent call last):
+  File "~/mlsys-arcs/pass6/aopt6/posthoc_phys.py", line 17, in <module>
+    L = P.Link(d, Sx, True); L.init(env, Sx["devices"]); di = Sx["devices"].index(d); cl = [c for c in range(env.N) if c % 5 == di]; P.B.shape(d, 8.0, quiet=True); tr = []; comp = []
+        ^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 48, in __init__
+    self.p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE); assert self.p.stdout.readline() == b"READY\n", dev; self.thread = None; self.res = None
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: pi3
+pi5 ondemand ondemand ondemand ondemand
+pi4 ondemand ondemand ondemand ondemand
+pi3 
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ws_gpu completion 0.098 train 0.084 extra fixed 0.005 {'INT4': 0.001}
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ws_cpu completion 0.229 train 0.215 extra fixed 0.012 {'INT4': 0.001}
+/home/pi5/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi5 completion 0.492 train 0.400 extra fixed 0.100 {'INT4': 0.002}
+/home/pi4/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi4 completion 1.338 train 1.225 extra fixed 0.078 {'INT4': 0.005}
+ssh: connect to host pi3 port 22: Connection timed out
+Traceback (most recent call last):
+  File "~/mlsys-arcs/pass6/aopt6/posthoc_phys.py", line 12, in <module>
+    if sys.argv[1] == "calibrate": P.calibrate(sys.argv[2])
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 83, in calibrate
+    L = Link(d, S, S["pinned"]); L.init(env, devs); cl = [c for c in range(env.N) if c % len(devs) == di]; profs = S["calibration_profiles"].get(d, S["calibration_profiles"]["default"]); rows = []
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 48, in __init__
+    self.p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE); assert self.p.stdout.readline() == b"READY\n", dev; self.thread = None; self.res = None
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: pi3
+~/research/arcs-opt/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/pi5/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi5 {'train_s': 8.100534026511014, 'completion_s': 19.805855080951005, 'governor': 'ondemand ondemand ondemand ondemand'}
+/home/pi4/research/arcs-opt/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:68: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pi4 {'train_s': 37.6357784664724, 'completion_s': 50.33805882465094, 'governor': 'ondemand ondemand ondemand ondemand'}
+ssh: connect to host pi3 port 22: Connection timed out
+Traceback (most recent call last):
+  File "~/mlsys-arcs/pass6/aopt6/posthoc_phys.py", line 17, in <module>
+    L = P.Link(d, Sx, True); L.init(env, Sx["devices"]); di = Sx["devices"].index(d); cl = [c for c in range(env.N) if c % 5 == di]; P.B.shape(d, 8.0, quiet=True); tr = []; comp = []
+        ^^^^^^^^^^^^^^^^^^^
+  File "~/mlsys-arcs/pass6/aopt6/phys6.py", line 48, in __init__
+    self.p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE); assert self.p.stdout.readline() == b"READY\n", dev; self.thread = None; self.res = None
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: pi3
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+FileNotFoundError: [Errno 2] No such file or directory: '~/mlsys-arcs/pass6/out/phys_cal_gov_ond.json'
+pi5 performance performance performance performance
+pi4 performance performance performance performance
+pi3 

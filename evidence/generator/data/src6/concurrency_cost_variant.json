@@ -1,0 +1,70 @@
+{
+ "seconds_per_extra_board": 2.0259974999336587,
+ "fit_on": "episodes 0-1 (Pi 5 and Pi 4B jobs)",
+ "test_on": "episodes 2-3",
+ "devices": {
+  "pi5|fit episodes 0-1": {
+   "n": 60,
+   "ratio_before": 1.1103485833671707,
+   "ratio_after": 0.9904301448349149,
+   "mae_before": 3.3852051058863935,
+   "mae_after": 0.6274844499188184
+  },
+  "pi5|test episodes 2-3": {
+   "n": 63,
+   "ratio_before": 1.1767887941699673,
+   "ratio_after": 1.0541265707764278,
+   "mae_before": 5.0812241852786135,
+   "mae_after": 2.213444231550301
+  },
+  "pi5|all": {
+   "n": 123,
+   "ratio_before": 1.143296562548267,
+   "ratio_after": 1.021950385396052,
+   "mae_before": 4.253897805087288,
+   "mae_after": 1.439805313681285
+  },
+  "pi4|fit episodes 0-1": {
+   "n": 60,
+   "ratio_before": 1.0615909484216546,
+   "ratio_after": 1.0026851984517537,
+   "mae_before": 3.894073512660862,
+   "mae_after": 0.5935091875121281
+  },
+  "pi4|test episodes 2-3": {
+   "n": 63,
+   "ratio_before": 1.0932912628851472,
+   "ratio_after": 1.0322385697701701,
+   "mae_before": 5.275309245656961,
+   "mae_after": 2.1500541210295583
+  },
+  "pi4|all": {
+   "n": 123,
+   "ratio_before": 1.0769432586531955,
+   "ratio_after": 1.0170005279631438,
+   "mae_before": 4.601535717366181,
+   "mae_after": 1.390763909557641
+  },
+  "pi3|fit episodes 0-1": {
+   "n": 43,
+   "ratio_before": 0.9982260998039352,
+   "ratio_after": 0.9533207427089808,
+   "mae_before": 1.5333630534085794,
+   "mae_after": 4.339453290586187
+  },
+  "pi3|test episodes 2-3": {
+   "n": 25,
+   "ratio_before": 1.021463191179008,
+   "ratio_after": 0.975222888386503,
+   "mae_before": 2.0299412240239665,
+   "mae_after": 2.663000441426378
+  },
+  "pi3|all": {
+   "n": 68,
+   "ratio_before": 1.0067336323643872,
+   "ratio_after": 0.9613410361224322,
+   "mae_before": 1.7159285573112955,
+   "mae_after": 3.7231103313362564
+  }
+ }
+}

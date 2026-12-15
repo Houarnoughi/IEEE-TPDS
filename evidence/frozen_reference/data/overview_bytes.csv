@@ -1,0 +1,4 @@
+profile,order,bytes,kB,src
+FP32,0,423875,423.9,cost_table2.json:cnn.frame_bytes.FP32
+INT8,1,106456,106.5,cost_table2.json:cnn.frame_bytes.INT8
+INT4,2,53517,53.52,cost_table2.json:cnn.frame_bytes.INT4

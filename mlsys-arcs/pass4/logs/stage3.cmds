@@ -1,0 +1,10 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect quality80 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect ordinary {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew_quality80 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect noise30 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew_noise30 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect classdep40 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew_classdep40 {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect featperm {G} lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew_featperm {G} lcval+div

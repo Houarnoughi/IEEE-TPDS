@@ -1,0 +1,111 @@
+{
+ "participation|cnn|correlated|est_meas_5": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 54.45,
+  "slow_tier_on_time_per_episode_tier_total": 40.25,
+  "late_share_of_selected_slow_jobs_pct": 26.078971533516988,
+  "picked_share_of_rounds_per_slow_client_pct": 26.344378278201805,
+  "on_time_share_of_rounds_per_slow_client_pct": 19.475243100243098,
+  "slow_class_acc": 73.91721986234188,
+  "slow_clients": 6,
+  "rounds_per_episode": 34.65
+ },
+ "participation|cnn|correlated|est_meas_50": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 0.0,
+  "slow_tier_on_time_per_episode_tier_total": 0.0,
+  "late_share_of_selected_slow_jobs_pct": 0.0,
+  "picked_share_of_rounds_per_slow_client_pct": 0.0,
+  "on_time_share_of_rounds_per_slow_client_pct": 0.0,
+  "slow_class_acc": 52.63991893269122,
+  "slow_clients": 6,
+  "rounds_per_episode": 60.0
+ },
+ "participation|resnet|correlated|est_meas_5": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 0.8,
+  "slow_tier_on_time_per_episode_tier_total": 0.05,
+  "late_share_of_selected_slow_jobs_pct": 93.75,
+  "picked_share_of_rounds_per_slow_client_pct": 0.8453839869281046,
+  "on_time_share_of_rounds_per_slow_client_pct": 0.05208333333333333,
+  "slow_class_acc": 3.652698682853952,
+  "slow_clients": 6,
+  "rounds_per_episode": 16.2
+ },
+ "participation|resnet|correlated|est_meas_50": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 0.0,
+  "slow_tier_on_time_per_episode_tier_total": 0.0,
+  "late_share_of_selected_slow_jobs_pct": 0.0,
+  "picked_share_of_rounds_per_slow_client_pct": 0.0,
+  "on_time_share_of_rounds_per_slow_client_pct": 0.0,
+  "slow_class_acc": 16.92633199505508,
+  "slow_clients": 6,
+  "rounds_per_episode": 49.4
+ },
+ "participation|cnn|normal|est_meas_5": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 31.65,
+  "slow_tier_on_time_per_episode_tier_total": 22.7,
+  "late_share_of_selected_slow_jobs_pct": 28.278041074249604,
+  "picked_share_of_rounds_per_slow_client_pct": 14.064082029983826,
+  "on_time_share_of_rounds_per_slow_client_pct": 10.073979976499233,
+  "slow_class_acc": null,
+  "slow_clients": 6,
+  "rounds_per_episode": 37.75
+ },
+ "participation|resnet|normal|est_meas_5": {
+  "episodes": 20,
+  "slow_tier_picks_per_episode_tier_total": 0.5,
+  "slow_tier_on_time_per_episode_tier_total": 0.0,
+  "late_share_of_selected_slow_jobs_pct": 100.0,
+  "picked_share_of_rounds_per_slow_client_pct": 0.5247140522875816,
+  "on_time_share_of_rounds_per_slow_client_pct": 0.0,
+  "slow_class_acc": null,
+  "slow_clients": 6,
+  "rounds_per_episode": 15.95
+ },
+ "repeat": {
+  "episodes_compared": 120,
+  "episode_max_abs_diff": 0.9865007517420255,
+  "episode_sd_diff": 0.24978671406725458,
+  "arm_mean_max_abs_diff": 0.09971651108797941,
+  "arm_means": {
+   "ordinary_L0|est_meas_5": -0.09034957836766944,
+   "ordinary_L0|est_pewma_5_a0.7": -0.06357686007786412,
+   "ordinary|est_meas_5": -0.09971651108797941,
+   "ordinary|est_pewma_5_a0.7": 0.08466282612417275,
+   "ordinary_L20|est_meas_5": 0.034439426071837254,
+   "ordinary_L20|est_pewma_5_a0.7": -0.014103117845982172
+  },
+  "seed_check": {
+   "arm": "est:meas:5 (measured estimator, 5% margin)",
+   "regime": "ordinary (load 1)",
+   "seed": 9800,
+   "frozen_series_sealed_runner_v5": 76.63228632350615,
+   "re_execution_sealed_runner_v5": 76.48120732592699,
+   "re_execution_earlier_runner_v3": 76.55414328957336,
+   "est_v1_series_25_nov": 76.69118149040386
+  },
+  "note": "same seeds, regimes, arms; no setting differs; the cause of run-to-run variation was not traced further than 'separate executions' (GPU training is not bit-reproducible here)"
+ },
+ "run_e": {
+  "planned_seeds": 8,
+  "planned_episodes": 24,
+  "completed_episodes": 3,
+  "completed_episodes_per_arm": {
+   "est:bench:5": 1,
+   "est:meas:50": 1,
+   "est:pewma:50:a0.7": 1
+  },
+  "seeds_complete_in_all_arms": 1,
+  "interrupted_episodes": 1,
+  "stop_rule": "a board did not answer (RPi 4B): stop and report the pairs completed (failure rule of the addendum)",
+  "restoration": {
+   "pi5": "verified 2026-11-26",
+   "pi3": "verified 2026-11-26",
+   "pi4": "verified 2026-11-27 12:52 +04 after a power cycle: reachable; no load processes; qdisc, governor and sysctl match the saved state; power save on"
+  },
+  "restoration_verified_all_boards": true
+ }
+}

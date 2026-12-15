@@ -1,0 +1,80 @@
+
+=== Track A, cnn_ordinary, held-out (test split, 20 pairs)
+  controller        runs  AUC% (SD)    final%  acc@half-time  MB     s   rounds succ  fail  empty  repairs  t_target [unreached]  decision ms mean/max
+  static_tier        20  70.77 (2.02)   79.2    74.1        12.0   122    33   117  26.9   0.1     0.0     36.1 [0]      0.03/    0.2
+  random_feasible    20  71.36 (1.92)   79.4    77.3        11.8   122    34   130  23.9   0.9     0.0     30.3 [0]      0.10/    0.5
+  greedy_simple      20  72.15 (2.19)   80.8    77.8         8.3   122    32   150  40.5   0.0     0.0     31.1 [0]      0.42/    2.0
+  greedy_measured    20  74.89 (1.94)   81.7    79.4        11.1   122    38   206   9.0   0.0     0.0     25.4 [0]      4.22/   15.6
+  cpsat_1round       20  74.75 (1.93)   80.9    79.4        11.9   121    38   199   9.7   0.0     0.0     24.9 [0]     10.82/  409.5
+  cpsat solver: solves 756, optimal 756, feasible-only 0, fallbacks 0, max gap 0.0000
+  paired contrasts:
+  1 profiling: greedy_measured - greedy_simple (AUC)                       +2.74 pp SD  1.19 95% t [ +2.18,  +3.30] pos 20/20
+  2 search: cpsat_1round - greedy_measured (AUC)                           -0.14 pp SD  0.34 95% t [ -0.30,  +0.02] pos 6/20
+    search: cpsat_1round - greedy_measured (final accuracy)                -0.81 pp SD  4.88 95% t [ -3.10,  +1.47] pos 9/20
+    failures: greedy_measured - greedy_simple                             -31.50  SD  8.05 95% t [-35.27, -27.73] pos 0/20
+    greedy_measured - static_tier (AUC)                                    +4.12 pp SD  1.82 95% t [ +3.27,  +4.98] pos 19/20
+    greedy_measured - random_feasible (AUC)                                +3.53 pp SD  1.79 95% t [ +2.69,  +4.37] pos 19/20
+
+=== Track A, mlp_ordinary, held-out (test split, 20 pairs)
+  controller        runs  AUC% (SD)    final%  acc@half-time  MB     s   rounds succ  fail  empty  repairs  t_target [unreached]  decision ms mean/max
+  static_tier        20  71.02 (2.05)   77.4    74.5        24.9    61    32    91  46.2   0.2     0.0     14.1 [0]      0.03/    0.3
+  random_feasible    20  72.11 (1.80)   79.3    75.7        23.9    61    32   106  39.6   1.4     0.0     13.1 [0]      0.11/    2.8
+  greedy_simple      20  74.08 (1.84)   80.3    77.1        19.0    61    31   134  49.8   0.0     0.0     12.8 [0]      0.40/    4.2
+  greedy_measured    20  76.41 (1.23)   81.9    80.2        24.8    61    40   206   5.3   0.0     0.0      8.8 [0]      4.38/   13.6
+  cpsat_1round       20  76.22 (1.22)   81.3    80.2        24.9    60    40   201   5.3   0.0     0.0     10.2 [0]     10.49/  484.3
+  cpsat solver: solves 806, optimal 806, feasible-only 0, fallbacks 0, max gap 0.0000
+  paired contrasts:
+  1 profiling: greedy_measured - greedy_simple (AUC)                       +2.32 pp SD  1.36 95% t [ +1.68,  +2.96] pos 18/20
+  2 search: cpsat_1round - greedy_measured (AUC)                           -0.19 pp SD  0.30 95% t [ -0.33,  -0.05] pos 2/20
+    search: cpsat_1round - greedy_measured (final accuracy)                -0.64 pp SD  1.36 95% t [ -1.28,  -0.01] pos 6/20
+    failures: greedy_measured - greedy_simple                             -44.45  SD 10.25 95% t [-49.25, -39.65] pos 0/20
+    greedy_measured - static_tier (AUC)                                    +5.39 pp SD  1.78 95% t [ +4.55,  +6.22] pos 20/20
+    greedy_measured - random_feasible (AUC)                                +4.30 pp SD  1.43 95% t [ +3.63,  +4.97] pos 20/20
+
+=== Track B: search efficiency on the development bundle (38 optimizer runs; hypervolume, reference AUC 0.50 / 40 MB)
+  random          runs 8: n=12: 0.6512 (0.0134)  n=24: 0.6608 (0.0135)  n=36: 0.6697 (0.0091)  n=48: 0.6747 (0.0072) | wall 4.3 min, overhead 0 s, FL runs 144, duplicates 0.0
+  nsga2_pymoo     runs 8: n=12: 0.6502 (0.0115)  n=24: 0.6594 (0.0154)  n=36: 0.6685 (0.0107)  n=48: 0.6752 (0.0072) | wall 4.0 min, overhead 1 s, FL runs 144, duplicates 0.0
+  mopso           runs 8: n=12: 0.6495 (0.0130)  n=24: 0.6605 (0.0105)  n=36: 0.6674 (0.0107)  n=48: 0.6714 (0.0107) | wall 4.1 min, overhead 0 s, FL runs 144, duplicates 0.0
+  qlognehvi       runs 8: n=12: 0.6516 (0.0125)  n=24: 0.6751 (0.0072)  n=36: 0.6821 (0.0027)  n=48: 0.6847 (0.0024) | wall 5.1 min, overhead 47 s, FL runs 144, duplicates 0.0
+  nsga2_scratch   runs 3: n=12: 0.6473 (0.0221)  n=24: 0.6524 (0.0175)  n=36: 0.6543 (0.0177)  n=48: 0.6561 (0.0156) | wall 3.4 min, overhead 0 s, FL runs 134, duplicates 3.3
+  parego_scratch  runs 3: n=12: 0.6476 (0.0201)  n=24: 0.6708 (0.0026)  n=36: 0.6805 (0.0012)  n=48: 0.6835 (0.0030) | wall 3.8 min, overhead 8 s, FL runs 144, duplicates 0.0
+  HV@24: qlognehvi - random (paired by optimizer seed)                     +1.43 x0.01 SD  0.97 95% t [ +0.61,  +2.24] pos 8/8
+  HV@24: nsga2_pymoo - random (paired by optimizer seed)                   -0.15 x0.01 SD  0.91 95% t [ -0.90,  +0.61] pos 4/8
+  HV@24: mopso - random (paired by optimizer seed)                         -0.04 x0.01 SD  1.01 95% t [ -0.88,  +0.81] pos 2/8
+  HV@36: qlognehvi - random (paired by optimizer seed)                     +1.24 x0.01 SD  0.82 95% t [ +0.55,  +1.92] pos 7/8
+  HV@36: nsga2_pymoo - random (paired by optimizer seed)                   -0.13 x0.01 SD  1.07 95% t [ -1.02,  +0.77] pos 5/8
+  HV@36: mopso - random (paired by optimizer seed)                         -0.23 x0.01 SD  1.53 95% t [ -1.51,  +1.05] pos 5/8
+  HV@48: qlognehvi - random (paired by optimizer seed)                     +1.00 x0.01 SD  0.61 95% t [ +0.49,  +1.51] pos 7/8
+  HV@48: nsga2_pymoo - random (paired by optimizer seed)                   +0.06 x0.01 SD  0.75 95% t [ -0.57,  +0.68] pos 4/8
+  HV@48: mopso - random (paired by optimizer seed)                         -0.33 x0.01 SD  1.54 95% t [ -1.61,  +0.96] pos 4/8
+  HV@48: qlognehvi - parego_scratch                                        +0.10 x0.01 SD  0.29 95% t [ -0.63,  +0.82] pos 2/3
+  HV@48: nsga2_pymoo - nsga2_scratch                                       +1.59 x0.01 SD  1.15 95% t [ -1.27,  +4.45] pos 3/3
+  HV@48: qlognehvi - nsga2_pymoo                                           +0.95 x0.01 SD  0.67 95% t [ +0.39,  +1.51] pos 7/8
+  HV@48: qlognehvi - mopso                                                 +1.33 x0.01 SD  1.14 95% t [ +0.37,  +2.29] pos 8/8
+  objective ranges over 1824 evaluations: AUC 0.574-0.764, bytes 1.6-23.8 MB; corr +0.75
+
+=== Track B: held-out finalists (test split, 20 pairs). Anchor: dev AUC 75.79 / 11.32 MB; held-out AUC 74.94 / 11.57 MB
+  random          F1 best AUC within anchor bytes: held-out AUC 74.74 (SD 0.02), bytes 11.29 MB; within the anchor's held-out bytes in 8/8; anchor fallback 0/8 | F2 fewest bytes at anchor AUC: bytes 11.11 MB (SD 0.15), AUC 74.66; at or above the anchor's held-out AUC in 0/8; anchor fallback 0/8
+  nsga2_pymoo     F1 best AUC within anchor bytes: held-out AUC 74.70 (SD 0.19), bytes 11.27 MB; within the anchor's held-out bytes in 8/8; anchor fallback 0/8 | F2 fewest bytes at anchor AUC: bytes 11.07 MB (SD 0.20), AUC 74.52; at or above the anchor's held-out AUC in 0/8; anchor fallback 0/8
+  mopso           F1 best AUC within anchor bytes: held-out AUC 74.78 (SD 0.10), bytes 11.40 MB; within the anchor's held-out bytes in 8/8; anchor fallback 0/8 | F2 fewest bytes at anchor AUC: bytes 10.96 MB (SD 0.36), AUC 74.48; at or above the anchor's held-out AUC in 0/8; anchor fallback 0/8
+  qlognehvi       F1 best AUC within anchor bytes: held-out AUC 74.62 (SD 0.13), bytes 11.32 MB; within the anchor's held-out bytes in 8/8; anchor fallback 0/8 | F2 fewest bytes at anchor AUC: bytes 11.04 MB (SD 0.17), AUC 74.60; at or above the anchor's held-out AUC in 0/8; anchor fallback 0/8
+  nsga2_scratch   F1 best AUC within anchor bytes: held-out AUC 74.67 (SD 0.12), bytes 11.05 MB; within the anchor's held-out bytes in 3/3; anchor fallback 0/3 | F2 fewest bytes at anchor AUC: bytes 10.95 MB (SD 0.31), AUC 74.58; at or above the anchor's held-out AUC in 0/3; anchor fallback 0/3
+  parego_scratch  F1 best AUC within anchor bytes: held-out AUC 74.84 (SD 0.16), bytes 11.32 MB; within the anchor's held-out bytes in 2/3; anchor fallback 0/3 | F2 fewest bytes at anchor AUC: bytes 11.32 MB (SD 0.09), AUC 74.65; at or above the anchor's held-out AUC in 0/3; anchor fallback 0/3
+  random: F1 held-out AUC - anchor                                         -0.21 pp SD  0.02 95% t [ -0.23,  -0.19] pos 0/8
+  random: F2 held-out bytes - anchor (MB)                                  -0.46 MB SD  0.15 95% t [ -0.58,  -0.33] pos 0/8
+  nsga2_pymoo: F1 held-out AUC - anchor                                    -0.24 pp SD  0.19 95% t [ -0.40,  -0.09] pos 0/8
+  nsga2_pymoo: F2 held-out bytes - anchor (MB)                             -0.50 MB SD  0.20 95% t [ -0.67,  -0.33] pos 0/8
+  mopso: F1 held-out AUC - anchor                                          -0.17 pp SD  0.10 95% t [ -0.25,  -0.08] pos 0/8
+  mopso: F2 held-out bytes - anchor (MB)                                   -0.61 MB SD  0.36 95% t [ -0.91,  -0.31] pos 0/8
+  qlognehvi: F1 held-out AUC - anchor                                      -0.33 pp SD  0.13 95% t [ -0.44,  -0.22] pos 0/8
+  qlognehvi: F2 held-out bytes - anchor (MB)                               -0.52 MB SD  0.17 95% t [ -0.67,  -0.38] pos 0/8
+  nsga2_scratch: F1 held-out AUC - anchor                                  -0.27 pp SD  0.12 95% t [ -0.57,  +0.02] pos 0/3
+  nsga2_scratch: F2 held-out bytes - anchor (MB)                           -0.62 MB SD  0.31 95% t [ -1.40,  +0.16] pos 0/3
+  parego_scratch: F1 held-out AUC - anchor                                 -0.10 pp SD  0.16 95% t [ -0.51,  +0.31] pos 1/3
+  parego_scratch: F2 held-out bytes - anchor (MB)                          -0.25 MB SD  0.09 95% t [ -0.46,  -0.03] pos 0/3
+  PRIMARY qlognehvi - random: F1 held-out AUC (paired by optimizer seed)   -0.12 pp SD  0.14 95% t [ -0.24,  -0.01] pos 1/8
+  PRIMARY qlognehvi - random: F2 held-out bytes (MB; negative is better)   -0.07 MB SD  0.21 95% t [ -0.25,  +0.11] pos 3/8
+  PRIMARY nsga2_pymoo - random: F1 held-out AUC (paired by optimizer seed)   -0.04 pp SD  0.19 95% t [ -0.20,  +0.13] pos 4/8
+  PRIMARY nsga2_pymoo - random: F2 held-out bytes (MB; negative is better)   -0.04 MB SD  0.13 95% t [ -0.15,  +0.07] pos 2/8
+  PRIMARY mopso - random: F1 held-out AUC (paired by optimizer seed)       +0.04 pp SD  0.09 95% t [ -0.04,  +0.12] pos 5/8
+  PRIMARY mopso - random: F2 held-out bytes (MB; negative is better)       -0.16 MB SD  0.42 95% t [ -0.50,  +0.19] pos 3/8

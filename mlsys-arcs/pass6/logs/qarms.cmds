@@ -1,0 +1,42 @@
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} greedy_measured 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} greedy_measured 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} cpsat_1round 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} cpsat_1round 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} planner_H6 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} planner_H6 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} greedy_measured 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} greedy_measured 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} cpsat_1round 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} cpsat_1round 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} planner_H6 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} planner_H6 9210 9219
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9200 9209
+env ARCS_Q4=0.40 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} greedy_measured 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} greedy_measured 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} cpsat_1round 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} cpsat_1round 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} planner_H6 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} planner_H6 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} greedy_measured 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} greedy_measured 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} cpsat_1round 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} cpsat_1round 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} planner_H6 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} planner_H6 9210 9219
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9200 9209
+env ARCS_Q4=0.45 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9200 9209
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} greedy_measured 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} cpsat_1round 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} planner_H6 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py cnn_ordinary {G} tuned_bo 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9200 9209
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} greedy_measured 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} cpsat_1round 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} planner_H6 9210 9219
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/profiles_nongreedy.py duty_A {G} tuned_bo 9210 9219

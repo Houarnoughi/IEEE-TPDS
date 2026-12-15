@@ -1,0 +1,159 @@
+=== 1-2. Headroom on development seeds (oracle = one-round hindsight selector, scored on half B)
+  ordinary      greedy proxy 75.76  random-feasible 75.33  oracle 80.57 | headroom +4.81 pp [+3.45, +6.17] 10/10 | proxy - random +0.43 [-0.63, +1.49]
+  skew          greedy proxy 64.01  random-feasible 62.69  oracle 71.60 | headroom +7.59 pp [+5.55, +9.64] 10/10 | proxy - random +1.32 [-0.42, +3.06]
+  quality       greedy proxy 66.98  random-feasible 73.70  oracle 79.20 | headroom +12.21 pp [+10.20, +14.23] 10/10 | proxy - random -6.71 [-8.81, -4.62]
+  skew_quality  greedy proxy 56.75  random-feasible 60.41  oracle 68.51 | headroom +11.76 pp [+9.54, +13.98] 10/10 | proxy - random -3.65 [-6.08, -1.22]
+
+=== 3. Value signals with Greedy, development seeds (gain over the pass-2 proxy; share of headroom)
+  ordinary      oort: -0.20 pp [-0.77, +0.37] = -4% | agree: -1.25 pp [-2.16, -0.34] = -26% | learned: -0.71 pp [-2.07, +0.65] = -14% | bad-share proxy 0.00 learned 0.00
+  skew          oort: +0.13 pp [-0.38, +0.64] = 2% | agree: -5.78 pp [-7.43, -4.13] = -77% | learned: -3.20 pp [-4.91, -1.50] = -43% | bad-share proxy 0.00 learned 0.00
+  quality       oort: +0.08 pp [-0.78, +0.94] = 1% | agree: +5.74 pp [+3.88, +7.59] = 47% | learned: +7.41 pp [+4.78, +10.04] = 60% | bad-share proxy 0.84 learned 0.04
+  skew_quality  oort: -0.57 pp [-1.46, +0.33] = -5% | agree: -2.24 pp [-5.51, +1.02] = -19% | learned: +2.10 pp [-1.36, +5.57] = 18% | bad-share proxy 0.84 learned 0.04
+
+=== planning/RL gate with the learned signal (duty + quality regime, dev): {'planner_H6_learned': (0.69, -0.61, 1.98), 'oracle_planner_H6_learned': (0.98, -0.97, 2.94)} passes: False
+
+=== Track A held-out, regime ordinary (test half B, 20 pairs)
+  random_feasible  n 20 AUC 73.36 (SD 1.44) final 80.5 succ 176 fail 24.9 MB 9.6 bad-share 0.00 distinct 23.8 repairs 0.0 decision 0.0 ms
+  greedy_proxy     n 20 AUC 75.20 (SD 1.47) final 82.8 succ 204 fail 10.9 MB 11.1 bad-share 0.00 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_oort      n 20 AUC 74.97 (SD 1.65) final 82.5 succ 206 fail 9.9 MB 11.1 bad-share 0.00 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_agree     n 20 AUC 74.30 (SD 1.54) final 80.5 succ 206 fail 10.5 MB 11.1 bad-share 0.00 distinct 22.8 repairs 0.0 decision 0.5 ms
+  greedy_learned   n 20 AUC 74.83 (SD 1.59) final 82.0 succ 206 fail 7.8 MB 11.2 bad-share 0.00 distinct 18.6 repairs 0.0 decision 1.0 ms
+  cpsat_proxy      n 20 AUC 75.10 (SD 1.42) final 82.2 succ 196 fail 10.8 MB 12.0 bad-share 0.00 distinct 24.0 repairs 0.0 decision 7.6 ms
+  cpsat_learned    n 20 AUC 74.12 (SD 2.20) final 80.3 succ 188 fail 6.9 MB 12.0 bad-share 0.00 distinct 18.3 repairs 0.0 decision 7.4 ms
+  oracle_value     n 20 AUC 79.89 (SD 1.04) final 85.5 succ 202 fail 0.0 MB 10.8 bad-share 0.00 distinct 20.4 repairs 0.0
+  held-out headroom: oracle_value - greedy_proxy                       +4.69 pp SD  0.95 95% t [ +4.24,  +5.13] pos 20/20
+  greedy_oort - greedy_proxy                                           -0.23 pp SD  0.75 95% t [ -0.58,  +0.12] pos 8/20
+      = -5% of the held-out headroom
+  greedy_agree - greedy_proxy                                          -0.90 pp SD  0.69 95% t [ -1.23,  -0.58] pos 1/20
+      = -19% of the held-out headroom
+  greedy_learned - greedy_proxy                                        -0.37 pp SD  1.22 95% t [ -0.94,  +0.20] pos 7/20
+      = -8% of the held-out headroom
+  search with the proxy signal: cpsat_proxy - greedy_proxy             -0.10 pp SD  0.28 95% t [ -0.23,  +0.03] pos 7/20
+  search with the learned signal: cpsat_learned - greedy_learned       -0.71 pp SD  1.20 95% t [ -1.27,  -0.15] pos 6/20
+  greedy_proxy - random_feasible                                       +1.84 pp SD  1.50 95% t [ +1.14,  +2.55] pos 18/20
+  greedy_learned - random_feasible                                     +1.47 pp SD  1.76 95% t [ +0.65,  +2.30] pos 16/20
+
+=== Track A held-out, regime skew (test half B, 20 pairs)
+  random_feasible  n 20 AUC 60.61 (SD 2.45) final 73.9 succ 176 fail 24.9 MB 9.6 bad-share 0.00 distinct 23.8 repairs 0.0 decision 0.0 ms
+  greedy_proxy     n 20 AUC 62.78 (SD 2.04) final 74.4 succ 196 fail 11.5 MB 10.6 bad-share 0.00 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_oort      n 20 AUC 62.82 (SD 1.95) final 75.6 succ 198 fail 10.2 MB 10.7 bad-share 0.00 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_agree     n 20 AUC 57.41 (SD 4.67) final 57.9 succ 220 fail 4.5 MB 11.9 bad-share 0.00 distinct 19.7 repairs 0.0 decision 0.5 ms
+  greedy_learned   n 20 AUC 60.90 (SD 2.38) final 73.3 succ 195 fail 8.8 MB 10.5 bad-share 0.00 distinct 23.1 repairs 0.0 decision 1.0 ms
+  cpsat_proxy      n 20 AUC 62.08 (SD 2.39) final 75.2 succ 184 fail 11.6 MB 11.9 bad-share 0.00 distinct 24.0 repairs 0.0 decision 7.5 ms
+  cpsat_learned    n 20 AUC 61.05 (SD 2.43) final 72.6 succ 196 fail 8.2 MB 11.9 bad-share 0.00 distinct 23.2 repairs 0.0 decision 7.6 ms
+  oracle_value     n 20 AUC 71.31 (SD 1.78) final 79.4 succ 206 fail 0.0 MB 11.0 bad-share 0.00 distinct 22.8 repairs 0.0
+  held-out headroom: oracle_value - greedy_proxy                       +8.53 pp SD  2.02 95% t [ +7.58,  +9.48] pos 20/20
+  greedy_oort - greedy_proxy                                           +0.05 pp SD  1.10 95% t [ -0.47,  +0.56] pos 10/20
+      = 1% of the held-out headroom
+  greedy_agree - greedy_proxy                                          -5.37 pp SD  4.68 95% t [ -7.56,  -3.18] pos 2/20
+      = -63% of the held-out headroom
+  greedy_learned - greedy_proxy                                        -1.88 pp SD  3.16 95% t [ -3.36,  -0.40] pos 6/20
+      = -22% of the held-out headroom
+  search with the proxy signal: cpsat_proxy - greedy_proxy             -0.70 pp SD  1.20 95% t [ -1.26,  -0.14] pos 6/20
+  search with the learned signal: cpsat_learned - greedy_learned       +0.15 pp SD  2.52 95% t [ -1.03,  +1.33] pos 11/20
+  greedy_proxy - random_feasible                                       +2.17 pp SD  2.70 95% t [ +0.90,  +3.43] pos 16/20
+  greedy_learned - random_feasible                                     +0.28 pp SD  3.02 95% t [ -1.13,  +1.70] pos 11/20
+
+=== Track A held-out, regime quality (test half B, 20 pairs)
+  random_feasible  n 20 AUC 71.64 (SD 1.16) final 79.6 succ 176 fail 24.9 MB 9.6 bad-share 0.33 distinct 23.8 repairs 0.0 decision 0.0 ms
+  greedy_proxy     n 20 AUC 67.35 (SD 2.66) final 73.3 succ 208 fail 9.1 MB 11.2 bad-share 0.82 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_oort      n 20 AUC 67.56 (SD 2.61) final 74.1 succ 209 fail 8.2 MB 11.3 bad-share 0.79 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_agree     n 20 AUC 72.09 (SD 2.32) final 75.8 succ 213 fail 8.6 MB 11.5 bad-share 0.21 distinct 21.6 repairs 0.0 decision 0.5 ms
+  greedy_learned   n 20 AUC 73.56 (SD 1.81) final 81.4 succ 212 fail 6.2 MB 11.4 bad-share 0.04 distinct 21.5 repairs 0.0 decision 1.0 ms
+  cpsat_proxy      n 20 AUC 66.62 (SD 2.77) final 71.8 succ 198 fail 9.1 MB 12.0 bad-share 0.84 distinct 24.0 repairs 0.0 decision 7.3 ms
+  cpsat_learned    n 20 AUC 73.53 (SD 1.66) final 81.3 succ 206 fail 6.5 MB 12.0 bad-share 0.04 distinct 21.7 repairs 0.0 decision 7.1 ms
+  oracle_value     n 20 AUC 79.11 (SD 1.46) final 84.8 succ 202 fail 0.0 MB 10.8 bad-share 0.05 distinct 17.4 repairs 0.0
+  held-out headroom: oracle_value - greedy_proxy                      +11.76 pp SD  2.49 95% t [+10.60, +12.93] pos 20/20
+  greedy_oort - greedy_proxy                                           +0.21 pp SD  0.80 95% t [ -0.16,  +0.59] pos 14/20
+      = 2% of the held-out headroom
+  greedy_agree - greedy_proxy                                          +4.74 pp SD  2.78 95% t [ +3.44,  +6.04] pos 18/20
+      = 40% of the held-out headroom
+  PRIMARY greedy_learned - greedy_proxy                                +6.21 pp SD  2.28 95% t [ +5.15,  +7.28] pos 20/20
+      = 53% of the held-out headroom
+  search with the proxy signal: cpsat_proxy - greedy_proxy             -0.73 pp SD  0.65 95% t [ -1.03,  -0.42] pos 1/20
+  search with the learned signal: cpsat_learned - greedy_learned       -0.03 pp SD  0.65 95% t [ -0.34,  +0.27] pos 9/20
+  greedy_proxy - random_feasible                                       -4.30 pp SD  2.34 95% t [ -5.39,  -3.20] pos 0/20
+  greedy_learned - random_feasible                                     +1.92 pp SD  1.68 95% t [ +1.13,  +2.70] pos 17/20
+
+=== Track A held-out, regime skew_quality (test half B, 20 pairs)
+  random_feasible  n 20 AUC 57.33 (SD 3.18) final 71.2 succ 176 fail 24.9 MB 9.6 bad-share 0.33 distinct 23.8 repairs 0.0 decision 0.0 ms
+  greedy_proxy     n 20 AUC 56.19 (SD 2.04) final 62.0 succ 204 fail 9.3 MB 11.0 bad-share 0.82 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_oort      n 20 AUC 56.03 (SD 2.25) final 60.9 succ 205 fail 8.7 MB 11.1 bad-share 0.82 distinct 24.0 repairs 0.0 decision 0.4 ms
+  greedy_agree     n 20 AUC 53.32 (SD 5.57) final 58.8 succ 223 fail 2.0 MB 12.0 bad-share 0.32 distinct 17.9 repairs 0.0 decision 0.4 ms
+  greedy_learned   n 20 AUC 59.36 (SD 2.64) final 70.0 succ 201 fail 8.2 MB 10.8 bad-share 0.04 distinct 23.6 repairs 0.0 decision 0.9 ms
+  cpsat_proxy      n 20 AUC 54.79 (SD 2.67) final 57.8 succ 194 fail 8.7 MB 12.0 bad-share 0.87 distinct 24.0 repairs 0.0 decision 6.8 ms
+  cpsat_learned    n 20 AUC 59.17 (SD 3.02) final 69.0 succ 200 fail 8.0 MB 12.0 bad-share 0.04 distinct 23.6 repairs 0.0 decision 6.7 ms
+  oracle_value     n 20 AUC 69.21 (SD 1.91) final 77.6 succ 212 fail 0.0 MB 11.3 bad-share 0.18 distinct 21.6 repairs 0.0
+  held-out headroom: oracle_value - greedy_proxy                      +13.03 pp SD  2.44 95% t [+11.89, +14.17] pos 20/20
+  greedy_oort - greedy_proxy                                           -0.15 pp SD  1.06 95% t [ -0.65,  +0.34] pos 10/20
+      = -1% of the held-out headroom
+  greedy_agree - greedy_proxy                                          -2.87 pp SD  6.08 95% t [ -5.71,  -0.02] pos 7/20
+      = -22% of the held-out headroom
+  greedy_learned - greedy_proxy                                        +3.17 pp SD  2.66 95% t [ +1.93,  +4.42] pos 19/20
+      = 24% of the held-out headroom
+  search with the proxy signal: cpsat_proxy - greedy_proxy             -1.40 pp SD  1.63 95% t [ -2.16,  -0.64] pos 3/20
+  search with the learned signal: cpsat_learned - greedy_learned       -0.19 pp SD  3.20 95% t [ -1.69,  +1.31] pos 8/20
+  greedy_proxy - random_feasible                                       -1.14 pp SD  2.85 95% t [ -2.48,  +0.20] pos 6/20
+  greedy_learned - random_feasible                                     +2.03 pp SD  3.51 95% t [ +0.39,  +3.67] pos 15/20
+
+=== 4. Track B, noise-aware selection (32 optimizer runs)
+  random       runs 8: dev hypervolume n=24 0.6609 n=36 0.6697 (SD 0.0085) | candidates 8.6, FL runs 186, wall 5.5 min | anchor fallback F1 0/8, F2 0/8
+  qlognehvi    runs 8: dev hypervolume n=24 0.6762 n=36 0.6823 (SD 0.0027) | candidates 8.8, FL runs 187, wall 6.3 min | anchor fallback F1 0/8, F2 0/8
+  nsga2_pymoo  runs 8: dev hypervolume n=24 0.6666 n=36 0.6737 (SD 0.0091) | candidates 7.6, FL runs 177, wall 5.3 min | anchor fallback F1 0/8, F2 0/8
+  mopso        runs 8: dev hypervolume n=24 0.6604 n=36 0.6672 (SD 0.0097) | candidates 7.6, FL runs 177, wall 5.5 min | anchor fallback F1 0/8, F2 0/8
+  dev hypervolume @36: qlognehvi - random                              +1.25 x0.01 SD  0.79 95% t [ +0.59,  +1.91] pos 7/8
+  dev hypervolume @36: nsga2_pymoo - random                            +0.40 x0.01 SD  1.13 95% t [ -0.54,  +1.34] pos 5/8
+  dev hypervolume @36: mopso - random                                  -0.25 x0.01 SD  1.38 95% t [ -1.40,  +0.90] pos 3/8
+  held-out (20 pairs): anchor AUC 75.51, 11.81 MB
+  random: noise-aware F1 held-out AUC - anchor                         -0.15 pp SD  0.10 95% t [ -0.24,  -0.06] pos 0/8
+  random: noise-aware F2 held-out bytes - anchor                       -0.34 MB SD  0.12 95% t [ -0.45,  -0.24] pos 0/8
+  random:   F2 held-out AUC - anchor                                   -0.12 pp SD  0.07 95% t [ -0.18,  -0.06] pos 0/8
+  random: pass-2 rule (3-run values) F1 held-out AUC - anchor          -0.23 pp SD  0.14 95% t [ -0.35,  -0.11] pos 0/8
+      F1 within anchor bytes on held-out 8/8; F2 at or above anchor AUC 0/8; F1 beats anchor AUC 0/8
+  qlognehvi: noise-aware F1 held-out AUC - anchor                      -0.18 pp SD  0.03 95% t [ -0.21,  -0.15] pos 0/8
+  qlognehvi: noise-aware F2 held-out bytes - anchor                    -0.49 MB SD  0.18 95% t [ -0.64,  -0.34] pos 0/8
+  qlognehvi:   F2 held-out AUC - anchor                                -0.19 pp SD  0.06 95% t [ -0.23,  -0.14] pos 0/8
+  qlognehvi: pass-2 rule (3-run values) F1 held-out AUC - anchor       -0.17 pp SD  0.04 95% t [ -0.20,  -0.14] pos 0/8
+      F1 within anchor bytes on held-out 8/8; F2 at or above anchor AUC 0/8; F1 beats anchor AUC 0/8
+  nsga2_pymoo: noise-aware F1 held-out AUC - anchor                    -0.15 pp SD  0.07 95% t [ -0.21,  -0.10] pos 0/8
+  nsga2_pymoo: noise-aware F2 held-out bytes - anchor                  -0.41 MB SD  0.09 95% t [ -0.48,  -0.33] pos 0/8
+  nsga2_pymoo:   F2 held-out AUC - anchor                              -0.17 pp SD  0.06 95% t [ -0.22,  -0.13] pos 0/8
+  nsga2_pymoo: pass-2 rule (3-run values) F1 held-out AUC - anchor     -0.23 pp SD  0.10 95% t [ -0.31,  -0.15] pos 0/8
+      F1 within anchor bytes on held-out 8/8; F2 at or above anchor AUC 0/8; F1 beats anchor AUC 0/8
+  mopso: noise-aware F1 held-out AUC - anchor                          -0.18 pp SD  0.10 95% t [ -0.27,  -0.10] pos 0/8
+  mopso: noise-aware F2 held-out bytes - anchor                        -0.33 MB SD  0.10 95% t [ -0.42,  -0.25] pos 0/8
+  mopso:   F2 held-out AUC - anchor                                    -0.12 pp SD  0.06 95% t [ -0.17,  -0.06] pos 0/8
+  mopso: pass-2 rule (3-run values) F1 held-out AUC - anchor           -0.31 pp SD  0.19 95% t [ -0.46,  -0.15] pos 0/8
+      F1 within anchor bytes on held-out 8/8; F2 at or above anchor AUC 0/8; F1 beats anchor AUC 0/8
+  qlognehvi - random: F1 held-out AUC                                  -0.03 pp SD  0.11 95% t [ -0.12,  +0.06] pos 1/8
+  qlognehvi - random: F2 held-out bytes                                -0.14 MB SD  0.23 95% t [ -0.33,  +0.05] pos 2/8
+  nsga2_pymoo - random: F1 held-out AUC                                -0.00 pp SD  0.11 95% t [ -0.10,  +0.09] pos 3/8
+  nsga2_pymoo - random: F2 held-out bytes                              -0.06 MB SD  0.16 95% t [ -0.20,  +0.07] pos 2/8
+  mopso - random: F1 held-out AUC                                      -0.04 pp SD  0.09 95% t [ -0.11,  +0.04] pos 3/8
+  mopso - random: F2 held-out bytes                                    +0.01 MB SD  0.13 95% t [ -0.09,  +0.12] pos 3/8
+
+=== 5. Physical end-to-end episodes versus calibrated replay
+ experiment 'cost' (dir03): greedy_measured vs greedy_nominal
+  physical greedy_measured  episodes 6: AUC 75.03 final 83.0 failures 12.0 successes 179 rounds 42 MB 10.2 bad-share 0.00
+  physical greedy_nominal   episodes 6: AUC 74.21 final 81.0 failures 22.2 successes 150 rounds 34 MB 9.2 bad-share 0.00
+  physical: greedy_measured - greedy_nominal (AUC)                     +0.82 pp SD  0.68 95% t [ +0.10,  +1.54] pos 6/6
+  physical: greedy_measured - greedy_nominal (failures)               -10.17  SD 10.15 95% t [-20.82,  +0.48] pos 1/6
+  replay   greedy_measured  episodes 6: AUC 74.84 final 81.6 failures 5.3 successes 195 rounds 44 MB 10.7 bad-share 0.00
+  replay   greedy_nominal   episodes 6: AUC 73.94 final 80.3 failures 16.0 successes 161 rounds 35 MB 9.2 bad-share 0.00
+  replay: greedy_measured - greedy_nominal (AUC)                       +0.90 pp SD  1.04 95% t [ -0.19,  +1.99] pos 5/6
+  replay: greedy_measured - greedy_nominal (failures)                 -10.67  SD  9.63 95% t [-20.77,  -0.56] pos 0/6
+  physical - replay AUC, greedy_measured                               +0.18 pp SD  0.97 95% t [ -0.83,  +1.20] pos 4/6
+  physical - replay AUC, greedy_nominal                                +0.26 pp SD  0.94 95% t [ -0.73,  +1.25] pos 3/6
+  per-attempt observed / predicted completion by device: {'ws_gpu': 'n 461 mean ratio 2.51 (obs 0.17s pred 0.07s)', 'ws_cpu': 'n 457 mean ratio 1.19 (obs 0.27s pred 0.22s)', 'pi5': 'n 456 mean ratio 1.01 (obs 1.03s pred 1.03s)', 'pi3': 'n 186 mean ratio 1.05 (obs 2.83s pred 2.69s)', 'pi4': 'n 426 mean ratio 1.04 (obs 1.44s pred 1.39s)'}
+ experiment 'signal' (quality): greedy_learned vs greedy_measured
+  physical greedy_learned   episodes 4: AUC 74.06 final 83.6 failures 12.5 successes 167 rounds 37 MB 9.6 bad-share 0.04
+  physical greedy_measured  episodes 4: AUC 65.50 final 67.6 failures 5.5 successes 204 rounds 48 MB 11.2 bad-share 0.88
+  physical: greedy_learned - greedy_measured (AUC)                     +8.56 pp SD  2.95 95% t [ +3.87, +13.24] pos 4/4
+  physical: greedy_learned - greedy_measured (failures)                +7.00  SD  2.94 95% t [ +2.32, +11.68] pos 4/4
+  replay   greedy_learned   episodes 4: AUC 74.27 final 83.2 failures 6.8 successes 179 rounds 39 MB 9.9 bad-share 0.03
+  replay   greedy_measured  episodes 4: AUC 65.29 final 64.9 failures 2.0 successes 216 rounds 53 MB 11.7 bad-share 0.89
+  replay: greedy_learned - greedy_measured (AUC)                       +8.98 pp SD  3.18 95% t [ +3.91, +14.04] pos 4/4
+  replay: greedy_learned - greedy_measured (failures)                  +4.75  SD  0.96 95% t [ +3.23,  +6.27] pos 4/4
+  physical - replay AUC, greedy_learned                                -0.21 pp SD  0.35 95% t [ -0.77,  +0.35] pos 1/4
+  physical - replay AUC, greedy_measured                               +0.21 pp SD  1.53 95% t [ -2.23,  +2.65] pos 1/4
+  per-attempt observed / predicted completion by device: {'pi3': 'n 150 mean ratio 1.05 (obs 2.82s pred 2.68s)', 'ws_gpu': 'n 341 mean ratio 2.43 (obs 0.17s pred 0.07s)', 'ws_cpu': 'n 331 mean ratio 1.23 (obs 0.27s pred 0.22s)', 'pi4': 'n 329 mean ratio 1.02 (obs 1.41s pred 1.39s)', 'pi5': 'n 340 mean ratio 1.01 (obs 0.94s pred 0.94s)'}

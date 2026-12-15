@@ -1,0 +1,7 @@
+panel,order,label,family,fid,mean,lo,hi,split,src
+b,0,Random selection,rand,3,3.56,2.48,4.64,held-out,RESULTS_pass4.txt:36 (sign flipped)
+b,1,Oort (with safeguards),oort,8,6.29,5.28,7.3,held-out,summary6.json:B|quality80
+b,2,Loss rule,check,4,5.25,3.91,6.6,held-out,RESULTS_pass5.txt:4
+b,3,FLTrust score,check,4,6.34,5.32,7.36,held-out,RESULTS_pass5.txt:82
+b,4,Learned signal,learn,5,7.39,6.16,8.63,held-out,RESULTS_pass5.txt:4
+b,9,Hindsight headroom,head,6,10.91,9.58,12.24,held-out,summary6.json:head20|p4|quality80 (20 pairs)

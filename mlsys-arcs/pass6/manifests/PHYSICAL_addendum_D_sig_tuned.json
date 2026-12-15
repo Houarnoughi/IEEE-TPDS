@@ -1,0 +1,149 @@
+{
+ "id": "PHYSICAL_addendum_D_sig_tuned",
+ "title": "Oort against the learned signal and the loss rule on the devices, at the constrained margin (addendum to PHYSICAL_v1)",
+ "requested_by": "user, 2026-11-26",
+ "design": "Small model (Fashion-MNIST CNN), setup ctl_fm of PHYSICAL_v1 unchanged (five devices, one client per device per round, all three uplinks shaped, governor performance, server-host clients pinned, no background load), regime quality80 (one third of the clients with 80% random labels), 12 new seeds, three arms per seed in rotating order.",
+ "arms": {
+  "oort": "the Oort port with its safeguards, setting chosen on development seeds in pass 6 (cut-off 0.95, participation cap 10)",
+  "learned": "the pass-4 learned signal with the coverage step (lcval+div)",
+  "rule": "the loss rule with the coverage step (rule:excl:2.0+div)"
+ },
+ "margin_FROM_FREEZE": {
+  "margin_pct": 10,
+  "source": "manifests/SELECT_v1_cnn.json: selected.margin_meas.constrained = est:meas:10",
+  "select_sha256": "5c7aa3b715e16443bed899249556dae888d131873e9971723d2fe489678e71c4",
+  "how": "every arm runs with the measured estimator's deadline scaled by (1 - margin): arm prefix M<pct>-"
+ },
+ "endpoints": {
+  "primary": [
+   "TAA difference learned minus Oort, paired over the 12 seeds, 95% Student-t interval",
+   "TAA difference loss rule minus Oort, same analysis"
+  ],
+  "holm": "Holm over the two primary tests",
+  "verdict": "a signal HELPS beyond Oort if the mean difference is at least 1.0 pp and the interval is above zero (the paper's rule)",
+  "secondary": [
+   "learned minus loss rule",
+   "miss rates, share of defective clients among accepted updates, final accuracy, mean of the 3 worst classes",
+   "agreement with replay for each contrast: same sign and replay mean inside the device interval"
+  ]
+ },
+ "context": "In replay (held-out, 5% margin) the learned signal gained +2.47 pp and the loss rule +1.64 pp over Oort pooled over ten regimes, and +1.1 / -1.0 pp in this regime; pass-6 devices (5% margin, 12 pairs): learned minus naive +8.16 pp, rule minus naive +5.06 pp. Oort has not been run on the devices before.",
+ "experiments": {
+  "sig_tuned": {
+   "setup": "ctl_fm",
+   "regime": "quality80",
+   "arms": [
+    "M10-oort:c0.95:b10",
+    "M10-lcval+div",
+    "M10-rule:excl:2.0+div"
+   ],
+   "episode_seeds": [
+    20501,
+    20502,
+    20503,
+    20504,
+    20505,
+    20506,
+    20507,
+    20508,
+    20509,
+    20510,
+    20511,
+    20512
+   ],
+   "primary": "see endpoints"
+  }
+ },
+ "order": "per pair the three arms in rotating order: pair k starts with arm (k mod 3)",
+ "conditions": "replay jobs confined to cores 0,1,4,5 and GPU 1; governor performance; power_save on; runner aopt6_v6/phys6.py with per-round records and telemetry",
+ "failure_rule": "partial records kept; at most one retry in the run, only if all boards answer; otherwise stop and report the pairs completed",
+ "after": "background loads stopped and checked (run E), tc and governor restored from board_state_orig and verified, power_save read; logged in board_changes.log",
+ "primary_endpoint_power": {
+  "method": "two-sided paired t test with the planned number of pairs; effect and standard deviation of the paired difference taken from the replay prediction on the same seeds (noncentral t). The devices may have a different standard deviation than replay, so this is a planning value, not a guarantee.",
+  "values": {
+   "frozen_replay|learned-oort|taa": {
+    "predicted_mean": 1.594033368340097,
+    "predicted_sd_of_paired_difference": 2.1691072601505095,
+    "pairs": 12,
+    "power_alpha_0_05": 0.6405681858055172,
+    "power_alpha_0_025_holm_first_step": 0.505437316927182
+   },
+   "frozen_replay|rule-oort|taa": {
+    "predicted_mean": 0.2712219347954263,
+    "predicted_sd_of_paired_difference": 2.4363228482184525,
+    "pairs": 12,
+    "power_alpha_0_05": 0.05407484177103217,
+    "power_alpha_0_025_holm_first_step": 0.02891207549634056
+   }
+  },
+  "below_0_6": [
+   "frozen_replay|rule-oort|taa"
+  ],
+  "statement": "Power is below 0.6 for: frozen_replay|rule-oort|taa. By the user's decision (2026-11-26) the plan is NOT changed: the run keeps its number of pairs, and a non-significant result on such an endpoint is reported as inconclusive, not as evidence of no effect."
+ },
+ "frozen_predictions": {
+  "frozen_replay": {
+   "taa": {
+    "oort": 74.37921041306608,
+    "learned": 75.97324378140617,
+    "rule": 74.65043234786151
+   },
+   "miss_pct": {
+    "oort": 0.0,
+    "learned": 0.361076937576025,
+    "rule": 0.4096971949935082
+   },
+   "learned-oort|taa": {
+    "mean": 1.594033368340097,
+    "lo": 0.21584836667164709,
+    "hi": 2.9722183700085467,
+    "sd": 2.1691072601505095,
+    "power": 0.6405681858055172
+   },
+   "learned-oort|miss": {
+    "mean": 0.361076937576025,
+    "lo": 0.13056208742728959,
+    "hi": 0.5915917877247604,
+    "sd": 0.3628042929104642,
+    "power": 0.8799429387063232
+   },
+   "rule-oort|taa": {
+    "mean": 0.2712219347954263,
+    "lo": -1.2767437515136253,
+    "hi": 1.819187621104478,
+    "sd": 2.4363228482184525,
+    "power": 0.05407484177103217
+   },
+   "rule-oort|miss": {
+    "mean": 0.4096971949935082,
+    "lo": 0.1862382731579385,
+    "hi": 0.6331561168290779,
+    "sd": 0.35169906007694707,
+    "power": 0.9557794261357002
+   },
+   "learned-rule|taa": {
+    "mean": 1.3228114335446708,
+    "lo": 0.11888924864002481,
+    "hi": 2.5267336184493168,
+    "sd": 1.8948373032441153,
+    "power": 0.5966280008312249
+   },
+   "learned-rule|miss": {
+    "mean": -0.048620257417483194,
+    "lo": -0.13978259247225955,
+    "hi": 0.04254207763729317,
+    "sd": 0.14347920096373193,
+    "power": 0.18769611938899633
+   }
+  }
+ },
+ "frozen_at": "2026-11-26T18:08:01+04:00",
+ "code_sha256": {
+  "aopt6_v6/phys6.py": "d3d5459269ccb5fad1c5fd8562e95730a2be51c4e721fd922ddada8e7f3b749a",
+  "aopt6_v6/controllers6.py": "780b32463e515b376baa805db81d0c0d1ff46b1158dc3cc56dc0c1011687434c",
+  "aopt6_v6/world6.py": "66ce1784a51e7e3c562993a0dccc60437c7c9734a1436f7304f82d5f4cb510d3",
+  "aopt6_v6/estimators6.py": "e26bbc7e7c94b50b447e75c92a96f5fbd7e1800d29d55eb5ff8b0bd821790580",
+  "aopt6_v6/board.py": "be90ed618ac60b521d9f72ee3cb4983cd245fa21bb704872a49131df38267eb0",
+  "out/phys_cal_ctl_fm.json": "2f382f6ba680d40219da2731a06f6c0f459ea00077ae96d93b8e9aaebb53c510"
+ }
+}

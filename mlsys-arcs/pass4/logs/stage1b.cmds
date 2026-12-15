@@ -1,0 +1,6 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect featperm 1
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect skew_featperm 1
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom featperm {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms featperm 1 learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew_featperm {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew_featperm 1 learned3

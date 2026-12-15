@@ -1,0 +1,2 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/diag_skew.py 0 1 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/diag_skew.py 0 5 8

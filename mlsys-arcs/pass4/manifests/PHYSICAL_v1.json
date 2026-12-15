@@ -1,0 +1,144 @@
+{
+ "id": "pass4_physical_v1",
+ "preregistered_before_any_physical_episode": true,
+ "testbed": "workstation GPU process, workstation CPU process, Pi 5, Pi 4, Pi 3; 20 logical clients, 4 per device, at most one client per device per round; real local training (CNN, 30 steps) and real encoded uploads; the server rejects any frame not complete within the deadline on its own clock",
+ "shaping": "egress token bucket on the Pi 5 and Pi 3, changed every round from a preregistered log-AR(1) schedule seeded by the episode seed; the Pi 4 is UNSHAPED (no passwordless sudo) and the workstation processes are local",
+ "cfg": {
+  "model": "cnn",
+  "deadline_s": 3.0,
+  "time_budget_s": 100.0,
+  "byte_cap": 12000000.0,
+  "round_bytes": 1500000.0,
+  "max_rounds": 60,
+  "pacing": true,
+  "bw_rho": 0.8,
+  "bw_sigma": 0.6,
+  "telemetry_noise": 0.0,
+  "bw_median": {
+   "ws_gpu": 30.0,
+   "ws_cpu": 30.0,
+   "pi5": 1.0,
+   "pi4": 30.0,
+   "pi3": 0.8
+  }
+ },
+ "shaped_median_mbps": {
+  "pi5": 1.0,
+  "pi3": 0.8
+ },
+ "shape_sigma": 0.6,
+ "shape_rho": 0.8,
+ "unshaped_mbps": 30.0,
+ "smoke_seed": 9799,
+ "difference_from_pass3": "same runtime settings as pass-3 PHYSICAL_v2; the data partition, the defective-client set and the model initialisation now all change with the episode seed (pass 3 used one fixed partition), and clients receive their sample indices and labels at the start of each episode",
+ "experiments": {
+  "signal_q80": {
+   "regime": "quality80",
+   "arms": [
+    "lcval+div",
+    "learned3",
+    "proxy"
+   ],
+   "episode_seeds": [
+    9701,
+    9702,
+    9703,
+    9704,
+    9705,
+    9706,
+    9707,
+    9708,
+    9709,
+    9710,
+    9711,
+    9712
+   ],
+   "primary": "lcval+div minus proxy",
+   "secondary": [
+    "learned3 minus proxy",
+    "lcval+div minus learned3"
+   ]
+  },
+  "signal_n30": {
+   "regime": "noise30",
+   "arms": [
+    "lcval+div",
+    "proxy"
+   ],
+   "episode_seeds": [
+    9721,
+    9722,
+    9723,
+    9724,
+    9725,
+    9726,
+    9727,
+    9728,
+    9729,
+    9730,
+    9731,
+    9732
+   ],
+   "primary": "lcval+div minus proxy"
+  },
+  "skew": {
+   "regime": "skew",
+   "arms": [
+    "lcval+div",
+    "learned3",
+    "proxy"
+   ],
+   "episode_seeds": [
+    9741,
+    9742,
+    9743,
+    9744,
+    9745,
+    9746,
+    9747,
+    9748,
+    9749,
+    9750,
+    9751,
+    9752,
+    9753,
+    9754,
+    9755,
+    9756
+   ],
+   "primary": "lcval+div minus proxy (non-inferiority margin -1.0 pp)",
+   "secondary": [
+    "learned3 minus proxy",
+    "lcval+div minus learned3"
+   ]
+  },
+  "cost": {
+   "regime": "ordinary",
+   "arms": [
+    "proxy",
+    "proxy_nominal"
+   ],
+   "episode_seeds": [
+    9761,
+    9762,
+    9763,
+    9764,
+    9765,
+    9766,
+    9767,
+    9768,
+    9769,
+    9770,
+    9771,
+    9772
+   ],
+   "primary": "proxy with measured cost estimates minus proxy with nominal estimates"
+  }
+ },
+ "metric": "time-average accuracy on evaluation half B of the official test set over the 100 s budget of measured round time (round time = slowest accepted completion, or the deadline if any selected client is late), under the 12 MB byte cap; also deadline failures per episode",
+ "analysis": "paired difference over episodes, 95% Student-t interval; every episode is also run in calibrated replay with the same seed, schedule and cost table; agreement = same sign of the mean difference, replay mean difference inside the physical interval, and per-attempt predicted versus observed completion",
+ "order": "within an experiment the arms of one episode seed run back to back, with the arm order rotated by episode index; experiments run in the order signal_q80, cost, skew, signal_n30",
+ "calibration": "8 unshaped INT4 jobs per device before any episode (first 2 discarded) give this runtime's extra fixed overhead and train time; not part of any episode",
+ "episode_count_justification": "pass-3 physical paired SDs were 2.95 pp (signal, 4 episodes) and 0.68 pp (cost, 6 episodes). 12 paired episodes give expected 95% half-widths of about 1.9 pp for a signal effect of about 8 pp and about 0.45 pp for a cost effect of about 0.8 pp. The skew contrast had a held-out replay SD of 3-5 pp in pass 3, so it gets 16 paired episodes (expected half-width about 2 pp). Partitions now vary per episode, so SDs may be larger than in pass 3. Crashed episodes are rerun once with the same seed and reported; otherwise missing episodes are reported and not replaced.",
+ "server_validation_set": "the lcval signal uses 200 labelled images held by the server (official test set positions 4800-4999; disjoint from the scored half B = positions 5000-9999)"
+}

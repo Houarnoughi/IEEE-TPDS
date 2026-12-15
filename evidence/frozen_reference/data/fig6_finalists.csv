@@ -1,0 +1,9 @@
+method,order,pass,pnum,xpos,mean,lo,hi,src
+random,0,pass2,2,-0.12,-0.21,-0.23,-0.19,RESULTS_pass2.txt:63
+random,0,pass3,3,0.12,-0.15,-0.24,-0.06,RESULTS_pass3.txt:108
+nsga2_pymoo,1,pass2,2,0.88,-0.24,-0.4,-0.09,RESULTS_pass2.txt:65
+nsga2_pymoo,1,pass3,3,1.12,-0.15,-0.21,-0.1,RESULTS_pass3.txt:118
+mopso,2,pass2,2,1.88,-0.17,-0.25,-0.08,RESULTS_pass2.txt:67
+mopso,2,pass3,3,2.12,-0.18,-0.27,-0.1,RESULTS_pass3.txt:123
+qlognehvi,3,pass2,2,2.88,-0.33,-0.44,-0.22,RESULTS_pass2.txt:69
+qlognehvi,3,pass3,3,3.12,-0.18,-0.21,-0.15,RESULTS_pass3.txt:113

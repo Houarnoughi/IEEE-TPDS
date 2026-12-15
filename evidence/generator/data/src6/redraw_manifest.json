@@ -1,0 +1,46 @@
+{
+ "source": "directory listings of ~/mlsys-arcs/pass6/out/runs/heldout_redraw{1..4}, heldoutA_redraw{1..4}, out/phys/replay_*_r{1..4}.json and logs/redraw2fill.log, read on export; expected set = union of the run names over the four redraws (every name must exist in every redraw)",
+ "heldout": {
+  "runs_per_redraw_expected": 1080,
+  "redraws": 4,
+  "planned": 4320,
+  "done": 4319,
+  "done_per_redraw": {
+   "1": 1080,
+   "2": 1079,
+   "3": 1080,
+   "4": 1080
+  },
+  "regimes": 12,
+  "missing": [
+   {
+    "redraw": 2,
+    "file": "skew__oort_c0.95_b10__s9808.json",
+    "regime": "skew",
+    "arm": "oort_c0.95_b10",
+    "seed": 9808
+   }
+  ]
+ },
+ "heldout_solver_layer": {
+  "runs_per_redraw_expected": 40,
+  "planned": 160,
+  "done": 160,
+  "missing": []
+ },
+ "pass6_replays": {
+  "per_redraw_expected": 124,
+  "planned": 496,
+  "done": 496,
+  "missing": []
+ },
+ "failure": {
+  "dedicated_single_episode_command_in_fill_list": true,
+  "errors_in_fill_log": [
+   "ValueError: Probabilities do not sum to 1. See Notes section of docstring for more information."
+  ],
+  "traceback_in_controller_sampling_step": true,
+  "attempts": "the episode failed in the original redraw-2 stage, in three catch-up passes and in a dedicated single-episode command (logs/redraw2fill.log): same error each time",
+  "repaired": false
+ }
+}

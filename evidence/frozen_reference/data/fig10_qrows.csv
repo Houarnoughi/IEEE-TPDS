@@ -1,0 +1,11 @@
+label,row
+N=100 K=10 noise 30\%,0
+N=100 K=20 noise 30\%,1
+N=200 K=10 noise 30\%,2
+N=200 K=20 noise 30\%,3
+N=100 K=10 class-dep.,4
+N=100 K=20 class-dep.,5
+N=200 K=10 class-dep.,6
+N=200 K=20 class-dep.,7
+R18 noise 30\%,8
+R18 noise 80\%,9

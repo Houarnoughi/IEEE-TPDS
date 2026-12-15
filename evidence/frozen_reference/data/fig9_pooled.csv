@@ -1,0 +1,8 @@
+label,order,fid,mean,lo,hi,src
+Oort (public defaults),0,8,2.14,1.23,3.05,B|pooled|oort_defaults
+Oort (tuned on dev.),1,8,3.64,2.95,4.33,B|pooled|oort
+Loss rule (no coverage),2,4,3.54,2.8,4.27,F|pooled
+Loss rule + coverage,3,4,5.28,4.62,5.94,RESULTS_pass5.txt:16
+FLTrust score,4,4,5.45,4.8,6.09,RESULTS_pass5.txt:105
+Learned signal,5,5,6.11,5.3,6.93,RESULTS_pass5.txt:16
+Learned (scoring charged),6,5,5.71,4.91,6.52,G|lcval+div

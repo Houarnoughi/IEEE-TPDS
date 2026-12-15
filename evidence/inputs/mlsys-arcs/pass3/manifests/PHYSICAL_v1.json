@@ -1,0 +1,12 @@
+{"id": "pass3_physical_v1", "preregistered_before_any_physical_episode": true,
+ "testbed": "workstation GPU process, workstation CPU process, Pi 5, Pi 4, Pi 3; 20 logical clients, 4 per device, at most one client per device per round; real local training (CNN, 30 steps) and real encoded uploads; the server rejects any frame not complete within the deadline on its own clock",
+ "shaping": "egress token bucket on the Pi 5 and Pi 3, changed every round from a preregistered log-AR(1) schedule; the Pi 4 is UNSHAPED (no passwordless sudo) and the workstation processes are local",
+ "cfg": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 100.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "max_rounds": 60, "pacing": true, "bw_rho": 0.8, "bw_sigma": 0.6, "telemetry_noise": 0.0,
+         "bw_median": {"ws_gpu": 30.0, "ws_cpu": 30.0, "pi5": 1.0, "pi4": 30.0, "pi3": 0.6}},
+ "shaped_median_mbps": {"pi5": 1.0, "pi3": 0.6}, "shape_sigma": 0.6, "shape_rho": 0.8, "unshaped_mbps": 30.0, "partition_seed": 9400, "smoke_seed": 9499,
+ "experiments": {"cost": {"data_regime": "dir03", "controllers": ["greedy_measured", "greedy_nominal"], "episode_seeds": [9401, 9402, 9403, 9404, 9405, 9406], "primary": "greedy_measured minus greedy_nominal"},
+                 "signal": {"data_regime": "quality", "controllers": ["greedy_learned", "greedy_measured"], "episode_seeds": [9411, 9412, 9413, 9414], "primary": "greedy_learned minus greedy_measured (proxy signal); secondary, 4 paired episodes"}},
+ "metric": "time-average accuracy on evaluation half B of the official test set over the 100 s budget of measured round time (round time = slowest accepted completion, or the deadline if any selected client is late), under the 12 MB byte cap; also deadline failures per episode",
+ "analysis": "paired difference over episodes with a 95% Student-t interval; the same episodes are run in calibrated replay with the same schedules and cost table; agreement = same sign of the mean difference, replay difference inside the physical interval, and per-attempt predicted versus observed completion",
+ "calibration": "8 unshaped INT4 jobs per device before any episode (first 2 discarded) give this runtime's extra fixed overhead and train time; these jobs are not part of any episode",
+ "episode_count_justification": "replay paired SD of the cost contrast was about 1.2 pp for an effect of about 2.7 pp; 6 paired episodes give a half-width of about 1.3 pp, enough to check sign and rough size. Missing or crashed episodes are reported and not replaced."}

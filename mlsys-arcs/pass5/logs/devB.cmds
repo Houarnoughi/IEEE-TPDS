@@ -1,0 +1,3 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt5/run5.py arms dev fem_natural 1 100 109 m:fem+div,m:fem,lcval
+$HOME/research/arcs-opt/.venv/bin/python aopt5/run5.py arms dev fem_noise30 1 100 109 m:fem+div,m:fem,lcval
+$HOME/research/arcs-opt/.venv/bin/python aopt5/run5.py arms dev fem_classdep40 1 100 109 m:fem+div,m:fem,lcval

@@ -1,0 +1,76 @@
+{
+ "id": "PHYSICAL_addendum_A_tight_bench",
+ "title": "Deadline-tight hardware check, benchmark-scaled arm (addendum to PHYSICAL_tight_v1)",
+ "frozen_at": "2026-11-25T20:17:00+04:00",
+ "parent": {
+  "file": "manifests/PHYSICAL_tight_v1.json",
+  "sha256": "ee39af8f262d8c8ddbb0795f91c3ccd67848581b6c88b1e9efbdfae3076e56f5"
+ },
+ "requested_by": "user, 2026-11-25: benchmark + 20% arm under the same injected load, 5 pairs against measured",
+ "experiments": {
+  "tight_bench": {
+   "setup": "tight_d105_s2",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy@bench20"
+   ],
+   "episode_seeds": [
+    20301,
+    20302,
+    20303,
+    20304,
+    20305
+   ],
+   "partner_experiment": "tight_cost",
+   "partner_arm": "proxy",
+   "primary": "see endpoints"
+  }
+ },
+ "design": "Five new device episodes with the benchmark-scaled estimator and a 20% deadline margin (one-time CNN benchmark per device scaled by the operation count of the ResNet-18 job, median bandwidth; no load or bandwidth observation), with the same seeds, load schedules, shaping schedules, setup and runner as the measured-cost episodes of tight_cost. Each is paired by seed with the measured-cost episode ALREADY RUN in the parent check (about 4 hours earlier, same day); those five results are known at this freeze. No measured-cost episode is rerun.",
+ "known_at_freeze": {
+  "parent_result": "measured 3.5% misses (11/313), nominal 10.7% (33/307); miss reduction -7.22 points [-13.66, -0.78]; TAA gain +3.21 pp [0.95, 5.47]; endpoint 2 of the parent failed for the nominal arm (replay 17.4%, devices 10.7% [7.2, 14.3])",
+  "replay_bias": "Replay over-predicted the misses of the arm that keeps selecting the Pi 3B+: on the devices a late job keeps the board busy in the next round, so there are fewer attempts (40 Pi 3B+ jobs against 61 in replay). The same bias is expected for the benchmark arm; the frozen prediction below is NOT corrected for it."
+ },
+ "frozen_predictions": {
+  "benchmark_miss_pct": 17.48717948717949,
+  "measured_miss_pct_replay": 3.634448850598325,
+  "measured_miss_pct_devices_already_observed": 3.5231212174628355,
+  "pi3_jobs_benchmark": [
+   61,
+   51
+  ],
+  "miss_difference_measured_minus_benchmark": {
+   "mean": -13.852730636581162,
+   "lo": -22.208511363680028,
+   "hi": -5.4969499094822964
+  },
+  "taa_difference_pp": {
+   "mean": 2.954960182912609,
+   "lo": -4.509585820341298,
+   "hi": 10.419506186166515
+  },
+  "power_miss_difference_5_pairs": 0.9227056874308909
+ },
+ "endpoints": {
+  "primary_1": "Miss-rate difference on devices, measured minus benchmark + 20% (paired by seed, per-episode miss rates, 95% t interval). Measured costs reduce misses relative to the benchmark estimator if the interval is below zero.",
+  "primary_2": "Agreement with replay for the benchmark arm: replay miss rate of the same five episodes inside the 95% t interval of the five device miss rates.",
+  "secondary": "TAA difference measured minus benchmark + 20% (paired, 95% t interval); underpowered, no claim.",
+  "also": "per-device misses; temperature, ARM clock, throttle flags per round (rounds kept)"
+ },
+ "conditions": "as PHYSICAL_tight_v1 (governor performance, all three uplinks shaped, per-round background load at the calibrated levels, replay confined to cores 0,1,4,5 and GPU 1, power_save on, no cooling added)",
+ "failure_rule": "as PHYSICAL_tight_v1: partial records kept; at most one retry in the run, only if all boards answer",
+ "code_changes_since_parent": [
+  "phys6.py: loads frozen addenda (PHYSICAL_addendum_*.json); ARCS_SERVER_DEV for replay-only runs",
+  "controllers6.py / estimators6.py / world6.py: post hoc estimator arms and options, default off"
+ ],
+ "code_sha256": {
+  "aopt6/phys6.py": "95d85c3aaac5943230359b0e820d39a69d5cfb98d658ac533ad29cca9d55b8c2",
+  "aopt6/controllers6.py": "e1eca5ae8e50e670c44583cf11b2433bbbbe0b0f335282ec3399872112751128",
+  "aopt6/world6.py": "69017eeb3d79b73722485172d605160ac129609efa890ca03ee68bd4950887d1",
+  "aopt6/estimators6.py": "54ba71ce37a16c14068afa12786846e398da5f7f30acbeb484133af0bf18c7b9",
+  "aopt6/board.py": "be90ed618ac60b521d9f72ee3cb4983cd245fa21bb704872a49131df38267eb0",
+  "aopt6/arcsopt_hog.py": "e1e9ec9bbde706d87a842caeca539f114e32057d6e413cdb0d3de3df57c1af3b",
+  "out/phys_cal_tight_d105_s2.json": "8d2b3d7dceef7be7f71ae554df51720b889281fd7f8a264db2f71b682215c2e5",
+  "out/tight_cal.json": "009439c9c46ebd6d8421c2ba0d15c738b0c3a1a0a2c4e373f01fa004434672f0"
+ }
+}

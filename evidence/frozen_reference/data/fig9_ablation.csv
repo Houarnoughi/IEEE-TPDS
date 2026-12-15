@@ -1,0 +1,7 @@
+label,order,mean,lo,hi,sig,src
+participation cap,0,-1.32,-1.92,-0.72,1,summary6.json:B|ablation|no blacklist
+duration penalty + pacer,1,-1.46,-1.9,-1.03,1,summary6.json:B|ablation|no duration penalty / pacer
+exploration,2,-0.84,-1.37,-0.31,1,summary6.json:B|ablation|no exploration
+probabilistic sampling,3,-0.28,-0.56,-0.0,0,summary6.json:B|ablation|no probabilistic sampling
+utility clipping,4,-0.15,-0.3,0.0,0,summary6.json:B|ablation|no clipping
+all of the above,5,-2.91,-4.1,-1.71,1,summary6.json:B|ablation|none of the safeguards

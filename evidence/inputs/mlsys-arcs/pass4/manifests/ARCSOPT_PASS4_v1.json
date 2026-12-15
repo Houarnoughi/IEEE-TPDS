@@ -1,0 +1,171 @@
+{
+ "id": "arcsopt_pass4_v1",
+ "frozen_at": "2026-11-23T16:06:40+0400",
+ "frozen_before_any_heldout_replay_run_and_any_physical_episode": true,
+ "passes_1_3": "read-only; the pass-3 environment, controllers and value model are imported unchanged",
+ "evidence_layers": {
+  "physical": "out/phys/physical_*.json (preregistered in manifests/PHYSICAL_v1.json)",
+  "calibrated_replay": "out/dev, out/heldout, out/phys/replay_*",
+  "synthetic": "traces, partitions and every client defect"
+ },
+ "regimes": "manifests/REGIMES_v2.json (v1 superseded on development fitting seeds: additive feature noise made training diverge)",
+ "server_validation_set": "signals with 'val' use 200 labelled images held by the server, assumed clean and from the evaluation distribution: pool positions 4800-4999 (dev pool for development, official test set for held-out). Scored half B = positions 5000-9999 as in pass 3; the oracle and value-model targets use positions 0-4799.",
+ "signals": {
+  "proxy": "pass-2 proxy",
+  "learned3": "pass-3 value model, file unchanged (sha256 08c5a033ef8453540ccad5205c082c14c4f96657129ad469fd56ce319275b9e9)",
+  "candidates_on_dev": [
+   "l9r",
+   "lc",
+   "val",
+   "lcval",
+   "proxy+div",
+   "l9r+div",
+   "lc+div",
+   "lcval+div",
+   "lcval_r2",
+   "l9r_r2+div",
+   "lc_r2+div",
+   "lcval_r2+div"
+  ],
+  "fitting": "development episodes only: seeds 300-303 (random selection) for training, 304-305 (oracle selection) for validation; '_r2' models add seeds 306-309 selected by greedy lcval+div. Dev evaluation seeds 100-109.",
+  "selection_rule": "largest mean development gain over the proxy across all ten regimes",
+  "selected": "lcval+div (mean +6.07 pp, worst regime +0.42 pp); second-round '_r2' models were not better (lcval_r2+div +5.34) and are not carried forward"
+ },
+ "dev_table": "out/DEV_TABLE.txt (sha256 507894f908e0b0b1b0faaf3c1d7ae684f402868b4e02a57c57e01d239367be7c)",
+ "gates": {
+  "minimum_headroom": "as pass 3: development headroom >= 5.0 pp with a paired 95% interval above 3.0 pp marks a participant-choice regime. Result on dev: every regime except 'ordinary' (4.73 pp).",
+  "classification": "per arm and regime on held-out pairs, difference to the proxy: HELPS if mean >= +1.0 pp and the 95% interval is above zero; HURTS if the interval is below zero; otherwise NO CLEAR EFFECT",
+  "skew_bound": "the skew failure counts as BOUNDED if lcval+div minus proxy has a 95% lower bound above -1.0 pp in both 'skew' and 'ordinary', and as FIXED only if it also HELPS in 'skew'"
+ },
+ "heldout": {
+  "pairs": [
+   [
+    9600,
+    9600
+   ],
+   [
+    9601,
+    9601
+   ],
+   [
+    9602,
+    9602
+   ],
+   [
+    9603,
+    9603
+   ],
+   [
+    9604,
+    9604
+   ],
+   [
+    9605,
+    9605
+   ],
+   [
+    9606,
+    9606
+   ],
+   [
+    9607,
+    9607
+   ],
+   [
+    9608,
+    9608
+   ],
+   [
+    9609,
+    9609
+   ],
+   [
+    9610,
+    9610
+   ],
+   [
+    9611,
+    9611
+   ],
+   [
+    9612,
+    9612
+   ],
+   [
+    9613,
+    9613
+   ],
+   [
+    9614,
+    9614
+   ],
+   [
+    9615,
+    9615
+   ],
+   [
+    9616,
+    9616
+   ],
+   [
+    9617,
+    9617
+   ],
+   [
+    9618,
+    9618
+   ],
+   [
+    9619,
+    9619
+   ]
+  ],
+  "note": "fresh pairs, not used in passes 1-3 or in any pass-4 development step",
+  "arms": [
+   "greedy_proxy",
+   "greedy_learned3",
+   "greedy_lcval+div",
+   "greedy_lc+div",
+   "greedy_proxy+div",
+   "random_feasible",
+   "oracle_value"
+  ],
+  "oracle_pairs": "first 10 pairs only (cost)",
+  "primary": [
+   "P1 subtler defects: lcval+div minus proxy in noise30, classdep40, featperm and their skew versions",
+   "P2 skew bound: lcval+div minus proxy in skew and ordinary",
+   "P3 lcval+div minus learned3 in every regime"
+  ],
+  "secondary": [
+   "learned3 minus proxy in every regime (replication of pass 3 in quality80, skew_quality80, skew, ordinary)",
+   "lc+div minus proxy (no validation set)",
+   "proxy+div minus proxy (coverage decode alone)",
+   "share of held-out headroom recovered = (arm - proxy)/(oracle - proxy) on the oracle pairs"
+  ],
+  "uncertainty": "paired over held-out pairs, 95% Student-t; no multiplicity correction, so per-regime verdicts are read together"
+ },
+ "physical": "manifests/PHYSICAL_v1.json (sha256 7d7e93646366d6cdaeeedfe4f103e5d7c8e8eb7fbf7d00cf7d0e4a32a34163aa)",
+ "known_limit": "episodes are not bitwise reproducible on GPU (run-to-run AUC differences of about 0.5 pp were seen for identical seeds); all contrasts are paired means over seeds",
+ "code": {
+  "aopt4/codec.py": "f827e58df56652a387e86ceda534a76fb5b5a1db6f76f779add1fd75b3789f98",
+  "aopt4/controllers4.py": "f16cf056d36cd19350307c5659037e7b53ea514455ac29b90cbb684e93f50803",
+  "aopt4/dev4.py": "0394519e619c16eea3e4796ca8479532f867dc3422f1b01f4d4d57f36ea120c9",
+  "aopt4/fit4.py": "1f83a324bef92b1e28a6879c852faa5496df12dbb8bacf2491f890a2a652c75f",
+  "aopt4/phys4.py": "58ae368f0eaa363cec1c6d9ea421c2b16efdc5d2fbafabd64dffe9236dbeec04",
+  "aopt4/phys_client4.py": "9388c48d214deb0380ebe837de675efbac59e875d65e0a6c1489fbd9d706a5eb",
+  "aopt4/table4.py": "bd606c4228b57046271727161bc62d8c97ebf096f42d6985c929895649de5f81",
+  "aopt4/world4.py": "0a181e8ee69c0a1d19e6bfc166cf34a6d400225fccc9064a9843d92efb757ed5"
+ },
+ "models": {
+  "out/value_model_l9r.pt": "cf87e6289ecd4207299b7cd7d24b90a0c1fb3642b83d03ee0171ca53888b6ccb",
+  "out/value_model_l9r_r2.pt": "0bcf35851f2842a9ef56efc2018690a673e4700ff6cccb75cd5487f0ea59ba6b",
+  "out/value_model_lc.pt": "50ab496b4aff29c1dfa94f1ce581b6c4a6928a7de3de2a4ac1363228e555a06c",
+  "out/value_model_lc_r2.pt": "eda9ce858206b5d4bee57cd94bbc084fc48c5ee335cc2a6268c7a16dcaeb0303",
+  "out/value_model_lcval.pt": "d171e9f193b5c6262f4ae80230fbafb18c99b789f9d102293d9d3a659f4e7251",
+  "out/value_model_lcval_r2.pt": "da8afd780f5003d8ad4dd25e1201279559902662936799d9f2cd578a9891f4de",
+  "out/value_model_val.pt": "27d55e0b2e4c29bc6941231264ecba23b5eea409506b63965e0bfee15e5a13a1",
+  "out/value_model_val_r2.pt": "f8bbc97c31bb5b609249f74d45ef47827c25bc37d4d8f45b269a25f052670ff7"
+ },
+ "regimes_sha256": "7d7b2d2052f0937717cbca17370e22b8a52ef90355df8b3b730880a83ebfeb74",
+ "cost_table_sha256": "8c7dbbea6f37f384f29c06b6edc64fa5849aa3ad942c34a1da83f02349e761a6"
+}

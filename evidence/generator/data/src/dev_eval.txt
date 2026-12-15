@@ -1,0 +1,8 @@
+ppo_long: training 30000 env steps, 592 FL episodes, 31.4 min, repairs during training 0; training-seed AUC first 50 episodes 73.19 -> last 50 72.76
+ppo_myopic: training 30000 env steps, 592 FL episodes, 28.9 min, repairs during training 0; training-seed AUC first 50 episodes 73.12 -> last 50 72.70
+  greedy_default (warm start)  dev AUC 72.86 (SD 2.84) repairs 0.0 decision 1.07 ms (max 3.7) succ 127 fail 5.0
+  ppo_long                     dev AUC 72.86 (SD 2.80) repairs 0.0 decision 2.41 ms (max 6.5) succ 127 fail 4.9
+  ppo_myopic                   dev AUC 72.89 (SD 2.72) repairs 0.0 decision 2.40 ms (max 6.9) succ 126 fail 5.1
+  ppo_long - greedy_default (warm start): +0.00 pp SD 0.13 95% t [-0.09, +0.10] pos 5/10
+  ppo_myopic - greedy_default (warm start): +0.03 pp SD 0.26 95% t [-0.15, +0.22] pos 4/10
+  ppo_long - ppo_myopic: -0.03 pp SD 0.14 95% t [-0.14, +0.07] pos 5/10

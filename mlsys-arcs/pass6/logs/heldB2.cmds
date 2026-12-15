@@ -1,0 +1,8 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10219 proxy,proxy@nominal,cpsat:proxy,random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_noise30 {G} 10200 10219 proxy,random,rule:excl:2.0+div,fltrust,lcval+div,oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_quality80 {G} 10200 10219 proxy,random,rule:excl:2.0+div,fltrust,lcval+div,oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_noise30 {G} 10200 10219 cpsat:lcval,lcval
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_noise30 {G} 10200 10209 oracle
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_noise30 {G} 10210 10219 oracle
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_quality80 {G} 10200 10209 oracle
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_quality80 {G} 10210 10219 oracle

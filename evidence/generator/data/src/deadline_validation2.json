@@ -1,0 +1,537 @@
+{
+ "margin": 0.05,
+ "n_shaped": 432,
+ "n_unshaped": 360,
+ "near_deadline": {
+  "0.9": {
+   "no_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 0
+   }
+  },
+  "0.95": {
+   "no_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 1
+   },
+   "frozen_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 1
+   }
+  },
+  "1.0": {
+   "no_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 134,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 298
+   }
+  },
+  "1.02": {
+   "no_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 22,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 0,
+    "false_feasible": 0,
+    "predicted_infeasible": 432,
+    "false_infeasible": 410
+   }
+  },
+  "1.05": {
+   "no_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 3,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 3,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   }
+  },
+  "1.1": {
+   "no_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 0,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 0,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   }
+  },
+  "1.2": {
+   "no_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 0,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "predicted_feasible": 432,
+    "false_feasible": 0,
+    "predicted_infeasible": 0,
+    "false_infeasible": 0
+   }
+  }
+ },
+ "regime_deadline": {
+  "cnn": {
+   "no_margin": {
+    "n": 216,
+    "predicted_feasible": 192,
+    "false_feasible": 0,
+    "predicted_infeasible": 24,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "n": 216,
+    "predicted_feasible": 180,
+    "false_feasible": 0,
+    "predicted_infeasible": 36,
+    "false_infeasible": 12
+   }
+  },
+  "mlp": {
+   "no_margin": {
+    "n": 216,
+    "predicted_feasible": 120,
+    "false_feasible": 0,
+    "predicted_infeasible": 96,
+    "false_infeasible": 0
+   },
+   "frozen_margin": {
+    "n": 216,
+    "predicted_feasible": 120,
+    "false_feasible": 0,
+    "predicted_infeasible": 96,
+    "false_infeasible": 0
+   }
+  }
+ },
+ "per_config": [
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 3.9549534584111825,
+   "observed_mean_s": 3.963129886852888,
+   "observed_max_s": 3.9764538519084454,
+   "train_share": 0.10788229057620241
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 2.182755957840609,
+   "observed_mean_s": 2.185293810131649,
+   "observed_max_s": 2.207854370586574,
+   "train_share": 0.19236107416102066
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 1.2966634789264495,
+   "observed_mean_s": 1.2959297009898971,
+   "observed_max_s": 1.3177343211136758,
+   "train_share": 0.3237803421534566
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 1.3012890856164798,
+   "observed_mean_s": 1.301541568012908,
+   "observed_max_s": 1.320931067224592,
+   "train_share": 0.3262061994749095
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 0.8561973339432574,
+   "observed_mean_s": 0.8596228961832821,
+   "observed_max_s": 0.8787115612067282,
+   "train_share": 0.4931197922352483
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 0.6336640008489016,
+   "observed_mean_s": 0.6354422818791742,
+   "observed_max_s": 0.6538449749350548,
+   "train_share": 0.6664530688352277
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 0.8590310009407947,
+   "observed_mean_s": 0.8583366724196821,
+   "observed_max_s": 0.873083250131458,
+   "train_share": 0.4943910322655809
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 0.6352810218476701,
+   "observed_mean_s": 0.638077656699655,
+   "observed_max_s": 0.6896396381780505,
+   "train_share": 0.6571573261056816
+  },
+  {
+   "endpoint": "pi5",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 0.5233976704729377,
+   "observed_mean_s": 0.5229929311899468,
+   "observed_max_s": 0.5373213090933859,
+   "train_share": 0.8059010821461386
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 8.0124976373944,
+   "observed_mean_s": 8.017243501381017,
+   "observed_max_s": 8.042504033073783,
+   "train_share": 0.018591766179239175
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 4.072936361686716,
+   "observed_mean_s": 4.074944695729452,
+   "observed_max_s": 4.091256877873093,
+   "train_share": 0.035275804342166726
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 2.103155723832873,
+   "observed_mean_s": 2.112037688648949,
+   "observed_max_s": 2.1619803607463837,
+   "train_share": 0.06931534718790308
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 2.107383225189239,
+   "observed_mean_s": 2.106028629040035,
+   "observed_max_s": 2.1231211950071156,
+   "train_share": 0.06923325864160094
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 1.1207595930841348,
+   "observed_mean_s": 1.125675131062356,
+   "observed_max_s": 1.1476346896961331,
+   "train_share": 0.13048600406015393
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 0.6274456836581791,
+   "observed_mean_s": 0.6297820801458632,
+   "observed_max_s": 0.6416570572182536,
+   "train_share": 0.2295578148336632
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 1.123492048314685,
+   "observed_mean_s": 1.122168946118715,
+   "observed_max_s": 1.1414006459526718,
+   "train_share": 0.12977987474908356
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 0.6291335455603317,
+   "observed_mean_s": 0.6371642976688842,
+   "observed_max_s": 0.6677556443028152,
+   "train_share": 0.2346819650045413
+  },
+  {
+   "endpoint": "pi5",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 0.3819459206895407,
+   "observed_mean_s": 0.383914879639633,
+   "observed_max_s": 0.4028604640625417,
+   "train_share": 0.3761028168250318
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 5.982417078277482,
+   "observed_mean_s": 5.9199755625644075,
+   "observed_max_s": 5.968001534231007,
+   "train_share": 0.39897322948186736
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 4.20920769205215,
+   "observed_mean_s": 4.18422839359846,
+   "observed_max_s": 4.215691432822496,
+   "train_share": 0.5728028335928462
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "FP32",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 3.322596723957935,
+   "observed_mean_s": 3.283503624649408,
+   "observed_max_s": 3.3641757629811764,
+   "train_share": 0.7204750684525001
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 3.327280786909854,
+   "observed_mean_s": 3.273900240116442,
+   "observed_max_s": 3.3532131160609424,
+   "train_share": 0.7218547113856654
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 2.8819244297262703,
+   "observed_mean_s": 2.8624178588700793,
+   "observed_max_s": 2.9562913537956774,
+   "train_share": 0.8368449091943156
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT8",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 2.6592546177765444,
+   "observed_mean_s": 2.6059394989473126,
+   "observed_max_s": 2.6485232110135257,
+   "train_share": 0.9046206633409581
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 2.8858373558516655,
+   "observed_mean_s": 2.822511230284969,
+   "observed_max_s": 2.8765626763924956,
+   "train_share": 0.8340990424515157
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 2.66192509755511,
+   "observed_mean_s": 2.614592973375693,
+   "observed_max_s": 2.671580513007939,
+   "train_share": 0.9102089936624966
+  },
+  {
+   "endpoint": "pi3",
+   "model": "cnn",
+   "profile": "INT4",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 2.5499836100304476,
+   "observed_mean_s": 2.502090194107344,
+   "observed_max_s": 2.58873252896592,
+   "train_share": 0.9436694049043065
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 8.659944827439338,
+   "observed_mean_s": 8.65819823446994,
+   "observed_max_s": 8.693271553143859,
+   "train_share": 0.08745638643518472
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 4.730771651556301,
+   "observed_mean_s": 4.7229202662128955,
+   "observed_max_s": 4.755650011822581,
+   "train_share": 0.1608146771563273
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "FP32",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 2.7661850636147833,
+   "observed_mean_s": 2.749777327136447,
+   "observed_max_s": 2.759629194624722,
+   "train_share": 0.27551980112263813
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 2.7680036782937463,
+   "observed_mean_s": 2.7479720154466727,
+   "observed_max_s": 2.784911910071969,
+   "train_share": 0.2744329728497796
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 1.7839659846143647,
+   "observed_mean_s": 1.7706552230520174,
+   "observed_max_s": 1.7967348513193429,
+   "train_share": 0.4307293796665445
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT8",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 1.291949225625911,
+   "observed_mean_s": 1.2731594435560207,
+   "observed_max_s": 1.3019919991493225,
+   "train_share": 0.5969323573562008
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 1.0,
+   "n": 12,
+   "predicted_s": 1.7880585386613923,
+   "observed_mean_s": 1.7622123784385622,
+   "observed_max_s": 1.800321090966463,
+   "train_share": 0.42720973213379626
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 2.0,
+   "n": 12,
+   "predicted_s": 1.294991590500662,
+   "observed_mean_s": 1.2863632487909247,
+   "observed_max_s": 1.3519298802129924,
+   "train_share": 0.5935772539655596
+  },
+  {
+   "endpoint": "pi3",
+   "model": "mlp",
+   "profile": "INT4",
+   "rate_mbps": 4.0,
+   "n": 12,
+   "predicted_s": 1.0484539407178224,
+   "observed_mean_s": 1.0411711914930493,
+   "observed_max_s": 1.0781890419311821,
+   "train_share": 0.7311380888290248
+  }
+ ]
+}

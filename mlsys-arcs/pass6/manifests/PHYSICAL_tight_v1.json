@@ -1,0 +1,248 @@
+{
+ "id": "PHYSICAL_tight_v1",
+ "title": "Deadline-tight hardware check (mechanism check), ResNet-18 on CIFAR-10",
+ "frozen_at": "2026-11-25T16:20:52+04:00",
+ "decided_by": "user decision of 2026-11-25: deadline 105 s, full load, 5 pairs",
+ "not_a_replication": "This is NOT a replication of the +14.80 pp held-out replay result. Differences from the held-out replay regime: 5 devices with one client per device per round (not 24 clients, 6 per round); background load produced on the boards by busy-loop processes at 4 calibrated levels (not a continuous load factor); all three uplinks shaped around a median of 4 Mbit/s (replay medians 8/4/4); deadline 105 s (replay 90 s); no availability churn; cost table re-profiled with the three boards started together.",
+ "setups": {
+  "tight_d105_s2": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 105.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0,
+   "load": {
+    "boards": [
+     "pi5",
+     "pi4",
+     "pi3"
+    ],
+    "levels": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "sigma": 0.35,
+    "rho": 0.8,
+    "scale": 2.0
+   }
+  }
+ },
+ "experiments": {
+  "tight_cost": {
+   "setup": "tight_d105_s2",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    20301,
+    20302,
+    20303,
+    20304,
+    20305
+   ],
+   "primary": "see endpoints"
+  }
+ },
+ "load": {
+  "mechanism": "aopt6/arcsopt_hog.py: user-level busy-loop processes on each board (no sudo, nothing installed); number per round from the replay load process 1 + 2|z| (z: AR(1), sigma 0.35, rho 0.8, seed 950000 + episode seed), mapped to the nearest calibrated level",
+  "levels": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "calibrated_factors": {
+   "pi5": {
+    "0": 1.0,
+    "1": 1.5369134134354698,
+    "2": 2.0823051063873472,
+    "4": 3.085322583753856,
+    "6": 3.1674847128679677
+   },
+   "pi4": {
+    "0": 1.0,
+    "1": 1.2483103123406247,
+    "2": 1.4941972211121228,
+    "4": 1.877219360316775,
+    "6": 1.9487697702163276
+   },
+   "pi3": {
+    "0": 1.0,
+    "1": 1.3650885073594725,
+    "2": 1.7013834004391655,
+    "4": 2.1489721366694226,
+    "6": 2.1958194397049446
+   }
+  },
+  "calibration": "out/tight_cal.json (boards started together, unshaped, governor performance); cost-table entries in out/phys_cal_tight_d105_s2.json",
+  "both_arms": "the load is applied identically in both arms; only the measured arm sees the load factor and the profiled costs"
+ },
+ "development": {
+  "what": "4 candidate settings x 6 development seeds (20201-20206) in replay only; this setting was chosen by the user after the power analysis (out/tight_power_dev.json)",
+  "predicted_nominal_miss_pct": 16.11111111111111,
+  "predicted_measured_miss_pct": 4.958677685950414,
+  "predicted_taa_gain_pp": {
+   "mean": 1.6425852459282002,
+   "lo": -1.8737849176083732,
+   "hi": 5.158955409464774
+  },
+  "power_taa_gain": {
+   "4": 0.108901821389497,
+   "5": 0.1369761664185504,
+   "6": 0.16596620657750255
+  },
+  "power_miss_reduction": {
+   "4": 0.8422371647557046,
+   "5": 0.9590303357542672,
+   "6": 0.9911659359156924
+  }
+ },
+ "frozen_predictions_for_these_pairs": {
+  "source": "replay of the five episodes below, run before this freeze (out/phys/replay_tight_cost_*.json)",
+  "nominal": {
+   "miss_pooled": 17.37704918032787,
+   "miss_per_episode": [
+    20.0,
+    16.666666666666668,
+    18.333333333333332,
+    21.666666666666668,
+    10.76923076923077
+   ],
+   "per_device": {
+    "ws_gpu": "0/61",
+    "ws_cpu": "0/61",
+    "pi5": "0/61",
+    "pi4": "2/61",
+    "pi3": "51/61"
+   },
+   "taa": [
+    28.98973823918507,
+    34.140307773281215,
+    29.02558713126588,
+    31.70247568986464,
+    33.25248150005107
+   ],
+   "rounds": [
+    12,
+    12,
+    12,
+    12,
+    13
+   ]
+  },
+  "measured": {
+   "miss_pooled": 3.678929765886288,
+   "miss_per_episode": [
+    0.0,
+    3.4482758620689653,
+    3.508771929824561,
+    3.278688524590164,
+    7.936507936507937
+   ],
+   "per_device": {
+    "ws_gpu": "0/71",
+    "ws_cpu": "0/73",
+    "pi5": "0/73",
+    "pi4": "1/70",
+    "pi3": "10/12"
+   },
+   "taa": [
+    34.70035780217929,
+    35.885284558239924,
+    28.275406022882503,
+    44.20428758065688,
+    33.05821521484434
+   ],
+   "rounds": [
+    15,
+    14,
+    14,
+    16,
+    14
+   ]
+  },
+  "miss_reduction_points": {
+   "mean": -13.852730636581162,
+   "lo": -22.208511363680028,
+   "hi": -5.4969499094822964
+  },
+  "taa_gain_pp": {
+   "mean": 3.802592169031013,
+   "lo": -3.0054583095925222,
+   "hi": 10.610642647654547
+  }
+ },
+ "endpoints": {
+  "primary_1": "Miss-rate reduction on devices: per episode, miss rate = late uploads / attempted uploads; paired difference measured minus nominal over the 5 pairs, 95% Student-t interval. CONFIRMED if the interval is below zero.",
+  "primary_2": "Agreement of device miss rates with replay: for each arm, the replay miss rate of the same five episodes (frozen above) lies inside the 95% Student-t interval of the five device per-episode miss rates. Reported next to the development prediction (16.1% nominal, 5.0% measured). AGREE only if both arms agree.",
+  "secondary": "TAA gain measured minus nominal (paired, 95% t interval). Underpowered: power 0.14 at 5 pairs from the development seeds. No claim about the accuracy gain will be made from it, whatever its sign.",
+  "also_reported": "per-device miss rates, observed/predicted completion per board and load level, temperature, ARM clock and throttle flags per round; rounds with an active throttle flag are counted and kept"
+ },
+ "order": "pair k: arms in the order (proxy, proxy@nominal) for even k, reversed for odd k",
+ "conditions": {
+  "governor": "performance on all boards",
+  "shaping": "all three uplinks, per-round token bucket from the schedule (seed 940000 + episode seed)",
+  "pinning": "as in PHYSICAL_v1 (server-host clients on dedicated cores)",
+  "concurrent_replay": "post hoc replay jobs confined to cores 0,1,4,5 and GPU 1",
+  "wifi_power_save": "on",
+  "cooling": "none added (the boards have no fan)",
+  "runner": "aopt6/phys6.py with per-round records (out/phys_partial) and board telemetry read at the start of each round"
+ },
+ "failure_rule": "If a board stops answering: keep the partial records, stop the episode, retry it at most once and only if every board answers; no more than one retry in the whole run; otherwise stop and report with the pairs completed.",
+ "after": "background loads stopped and checked (no hog process left), tc and governor restored from board_state_orig and verified, power_save read; all logged in board_changes.log",
+ "paper_wording": "'a deadline-tight hardware check confirms the mechanism (fewer misses) but is not powered to confirm the accuracy gain' -- only if primary endpoint 1 is confirmed",
+ "code_sha256": {
+  "aopt6/phys6.py": "af8dedd03fea9a3f8e56ceeda5aeaefdc64ddd585f22cdabb1dd7b2e7f7f14bd",
+  "aopt6/phys_client6.py": "2ffea036ac626a02476b692ac9350b11d39157c75330f495a833d9ba12672a79",
+  "aopt6/world6.py": "6b59d5c3b81ef4e4ccae85d05ced48f9963ebf139e0620352afc23c0ce91bace",
+  "aopt6/controllers6.py": "4f529a3a91de21ca04b2da099b79d67bc24afa3021d6441c6814b376836390b9",
+  "aopt6/nets6.py": "d37067307934be0451f6d3b64088088da6b5db0579854e9f4e02dc553a16e879",
+  "aopt6/board.py": "be90ed618ac60b521d9f72ee3cb4983cd245fa21bb704872a49131df38267eb0",
+  "aopt6/arcsopt_hog.py": "e1e9ec9bbde706d87a842caeca539f114e32057d6e413cdb0d3de3df57c1af3b",
+  "out/cost_table6.json": "47358753913eebe566ce78d7c290ba3432451da5e6084819819304aa962d46a1",
+  "out/phys_cal_tight_d105_s2.json": "8d2b3d7dceef7be7f71ae554df51720b889281fd7f8a264db2f71b682215c2e5",
+  "out/tight_cal.json": "009439c9c46ebd6d8421c2ba0d15c738b0c3a1a0a2c4e373f01fa004434672f0"
+ }
+}

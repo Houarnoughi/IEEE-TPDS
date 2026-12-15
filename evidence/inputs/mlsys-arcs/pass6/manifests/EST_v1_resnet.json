@@ -1,0 +1,336 @@
+{
+ "id": "EST_v1_resnet",
+ "frozen_at": "2026-11-26T01:05:13+04:00",
+ "post_hoc": true,
+ "what": "estimator study requested by the user on 2026-11-25: every estimator gets the deadline margin that maximises mean TAA on development seeds; frozen here before any held-out run of these arms",
+ "development": {
+  "seeds": [
+   501,
+   502,
+   503
+  ],
+  "regimes": [
+   "cifarp_ordinary"
+  ],
+  "margins": [
+   0,
+   5,
+   10,
+   20,
+   30,
+   50
+  ],
+  "online_options": {
+   "ewma": {
+    "options": "a0.7",
+    "dev_taa": 75.289752976926
+   },
+   "pewma": {
+    "options": "a0.7",
+    "dev_taa": 75.33362224828747
+   },
+   "pp90": {
+    "options": "q0.75",
+    "dev_taa": 75.31772150177753
+   }
+  },
+  "online_options_tuned_on": "CNN, regime ordinary, development seeds 600-605, margins 5 and 20",
+  "table": {
+   "nom": {
+    "0": {
+     "per_load": [
+      27.298379809897952
+     ],
+     "mean": 27.298379809897952
+    },
+    "5": {
+     "per_load": [
+      28.249814610276207
+     ],
+     "mean": 28.249814610276207
+    },
+    "10": {
+     "per_load": [
+      28.901506900300785
+     ],
+     "mean": 28.901506900300785
+    },
+    "20": {
+     "per_load": [
+      26.02250791330478
+     ],
+     "mean": 26.02250791330478
+    },
+    "30": {
+     "per_load": [
+      25.000344552323934
+     ],
+     "mean": 25.000344552323934
+    },
+    "50": {
+     "per_load": [
+      27.608428542746946
+     ],
+     "mean": 27.608428542746946
+    }
+   },
+   "bench": {
+    "0": {
+     "per_load": [
+      26.15635844718655
+     ],
+     "mean": 26.15635844718655
+    },
+    "5": {
+     "per_load": [
+      28.82866054149494
+     ],
+     "mean": 28.82866054149494
+    },
+    "10": {
+     "per_load": [
+      25.756002336401306
+     ],
+     "mean": 25.756002336401306
+    },
+    "20": {
+     "per_load": [
+      25.56396182182608
+     ],
+     "mean": 25.56396182182608
+    },
+    "30": {
+     "per_load": [
+      37.84659752319669
+     ],
+     "mean": 37.84659752319669
+    },
+    "50": {
+     "per_load": [
+      38.38211319633417
+     ],
+     "mean": 38.38211319633417
+    }
+   },
+   "prof": {
+    "0": {
+     "per_load": [
+      27.291665713067232
+     ],
+     "mean": 27.291665713067232
+    },
+    "5": {
+     "per_load": [
+      35.748810940472346
+     ],
+     "mean": 35.748810940472346
+    },
+    "10": {
+     "per_load": [
+      38.44425729940747
+     ],
+     "mean": 38.44425729940747
+    },
+    "20": {
+     "per_load": [
+      34.79020603955728
+     ],
+     "mean": 34.79020603955728
+    },
+    "30": {
+     "per_load": [
+      35.961922869497464
+     ],
+     "mean": 35.961922869497464
+    },
+    "50": {
+     "per_load": [
+      48.223376613501046
+     ],
+     "mean": 48.223376613501046
+    }
+   },
+   "meas": {
+    "0": {
+     "per_load": [
+      41.99441402974267
+     ],
+     "mean": 41.99441402974267
+    },
+    "5": {
+     "per_load": [
+      42.68464990033588
+     ],
+     "mean": 42.68464990033588
+    },
+    "10": {
+     "per_load": [
+      43.75643550607572
+     ],
+     "mean": 43.75643550607572
+    },
+    "20": {
+     "per_load": [
+      45.73278924450375
+     ],
+     "mean": 45.73278924450375
+    },
+    "30": {
+     "per_load": [
+      46.469254306855085
+     ],
+     "mean": 46.469254306855085
+    },
+    "50": {
+     "per_load": [
+      50.73723336545248
+     ],
+     "mean": 50.73723336545248
+    }
+   },
+   "ewma": {
+    "0": {
+     "per_load": [
+      39.45373097213627
+     ],
+     "mean": 39.45373097213627
+    },
+    "5": {
+     "per_load": [
+      37.577001784951364
+     ],
+     "mean": 37.577001784951364
+    },
+    "10": {
+     "per_load": [
+      38.394676391333014
+     ],
+     "mean": 38.394676391333014
+    },
+    "20": {
+     "per_load": [
+      38.14702672776574
+     ],
+     "mean": 38.14702672776574
+    },
+    "30": {
+     "per_load": [
+      40.671457303451994
+     ],
+     "mean": 40.671457303451994
+    },
+    "50": {
+     "per_load": [
+      40.16753622636986
+     ],
+     "mean": 40.16753622636986
+    }
+   },
+   "pewma": {
+    "0": {
+     "per_load": [
+      37.06980530452147
+     ],
+     "mean": 37.06980530452147
+    },
+    "5": {
+     "per_load": [
+      40.696857855652375
+     ],
+     "mean": 40.696857855652375
+    },
+    "10": {
+     "per_load": [
+      40.12350015359124
+     ],
+     "mean": 40.12350015359124
+    },
+    "20": {
+     "per_load": [
+      41.35489663682483
+     ],
+     "mean": 41.35489663682483
+    },
+    "30": {
+     "per_load": [
+      42.33927822807427
+     ],
+     "mean": 42.33927822807427
+    },
+    "50": {
+     "per_load": [
+      48.91898680321194
+     ],
+     "mean": 48.91898680321194
+    }
+   },
+   "pp90": {
+    "0": {
+     "per_load": [
+      38.88717992954273
+     ],
+     "mean": 38.88717992954273
+    },
+    "5": {
+     "per_load": [
+      40.75468065633246
+     ],
+     "mean": 40.75468065633246
+    },
+    "10": {
+     "per_load": [
+      41.63636616094963
+     ],
+     "mean": 41.63636616094963
+    },
+    "20": {
+     "per_load": [
+      40.050340769978725
+     ],
+     "mean": 40.050340769978725
+    },
+    "30": {
+     "per_load": [
+      41.281463714258955
+     ],
+     "mean": 41.281463714258955
+    },
+    "50": {
+     "per_load": [
+      50.566619298471856
+     ],
+     "mean": 50.566619298471856
+    }
+   }
+  }
+ },
+ "tuned_margin": {
+  "nom": 10,
+  "bench": 50,
+  "prof": 50,
+  "meas": 50,
+  "ewma": 30,
+  "pewma": 50,
+  "pp90": 50
+ },
+ "heldout": {
+  "regimes": [
+   "cifarp_ordinary",
+   "cifarp_ordinary_L0",
+   "cifarp_ordinary_L20"
+  ],
+  "pairs": [
+   10200,
+   10219
+  ],
+  "arms": "per estimator: fixed 5% margin and tuned margin; measured-estimator observation variants at the tuned margin: lag1, noise0.1, noise0.2, noise0.4, @mid",
+  "contrasts": "each estimator against the best online baseline (chosen on development TAA) and against the measured estimator; paired 95% t intervals over 20 pairs, Holm over the estimators per load level",
+  "deviation_resnet": "ResNet-18: margins tuned at load 1 only on 3 development seeds; online options taken from the CNN; loads 0 and 2 on held-out only for the tuned margins (compute)"
+ },
+ "code_sha256": {
+  "aopt6/estimators6.py": "690d521c383a9b184eddec1d34379c66040875e3f5a26a2c12e1a8d9d370a939",
+  "aopt6/controllers6.py": "e1eca5ae8e50e670c44583cf11b2433bbbbe0b0f335282ec3399872112751128",
+  "aopt6/world6.py": "66ce1784a51e7e3c562993a0dccc60437c7c9734a1436f7304f82d5f4cb510d3",
+  "aopt6/run6.py": "5a3883ad8d76b240dedab6f6e95d7832b56b97121f3751a544005aeafde3fcaf"
+ }
+}

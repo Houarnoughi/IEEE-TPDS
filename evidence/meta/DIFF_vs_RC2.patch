@@ -1,0 +1,57 @@
+# Diff of the RC3 proposal against RC2-EVIDENCE (generator scripts and release inputs)
+diff -ru '--exclude=__pycache__' arcs-opt-rc2-evidence/generator/data/make_numbers_lit.py arcs-opt-rc3-proposed-public/generator/data/make_numbers_lit.py
+--- arcs-opt-rc2-evidence/generator/data/make_numbers_lit.py	2026-11-30 11:57:19.387117084 +0400
++++ arcs-opt-rc3-proposed-public/generator/data/make_numbers_lit.py	2026-11-30 13:05:26.270905096 +0400
+@@ -91,7 +91,7 @@
+     # ---- testbed confounds
+     o = E["AB|contention|obs"]; P("ContentionCpuBefore", f2(o["ws_cpu"]["b"]), "src6/summaryE.json:AB|contention|obs", "CPU-process completion, controlled (s)", "0.25", 0.005); P("ContentionCpuAfter", f2(o["ws_cpu"]["a"]), "same", "contended (s)", "0.67", 0.005); P("ContentionGpuBefore", f2(o["ws_gpu"]["b"]), "same", "GPU-process completion, controlled (s)", "0.08", 0.005); P("ContentionGpuAfter", f2(o["ws_gpu"]["a"]), "same", "contended (s)", "0.63", 0.005)
+     P("PhysControlledCostSameSeeds", sg(E["AB|contention|contrast"]["b"]), "src6/summaryE.json:AB|contention|contrast.b", "controlled cost contrast on the 8 seeds shared with the contended run", "+1.33", 0.005)
+-    lg = open(f"{HOME}/pass6/logs/postphys.log").read(); gv = {}
++    lg = __import__("release_inputs").log_text("pass6/logs/postphys.log"); gv = {}
+     for m in re.finditer(r"(pi[45]) completion [0-9.]+ train ([0-9.]+)", lg): gv.setdefault(m.group(1), []).append(float(m.group(2)))
+     if all(len(v) >= 2 for v in gv.values()) and gv:
+         for d, nm in (("pi5", "PiFive"), ("pi4", "PiFour")): P("GovernorCnnPct" + nm, f2(100 * (gv[d][1] / gv[d][0] - 1), 1), "pass6/logs/postphys.log (calibrations gov_perf, gov_ond)", f"CNN job time under ondemand relative to performance, {d} (%)", "1.0" if d == "pi5" else None, 0.05)
+diff -ru '--exclude=__pycache__' arcs-opt-rc2-evidence/generator/data/release_inputs.py arcs-opt-rc3-proposed-public/generator/data/release_inputs.py
+--- arcs-opt-rc2-evidence/generator/data/release_inputs.py	2026-11-30 11:57:19.386927005 +0400
++++ arcs-opt-rc3-proposed-public/generator/data/release_inputs.py	2026-11-30 13:05:39.780151884 +0400
+@@ -1,15 +1,29 @@
+-"""Release-local evidence inputs (packaging file of the RC2-EVIDENCE candidate; not part of experiments@a9600d7).
+-The original generator read (a) result records and manifests under ~/mlsys-arcs and (b) a few constants out of experiment code files.
+-In this candidate both come from inside the archive: (a) from the directory named by the environment variable ARCS_EVIDENCE_INPUTS,
+-(b) from release_inputs/code_constants.json next to it. There is no fallback: a missing variable, directory or entry is an error."""
++"""Release-local evidence inputs (packaging file; not part of experiments@a9600d7).
++The original generator read (a) records and manifests under ~/mlsys-arcs, (b) constants out of six experiment code files and (c) four
++numbers out of one calibration log. Here (a) comes from the directory named by ARCS_EVIDENCE_INPUTS and (b), (c) from the VALUES in
++release_inputs/evidence_constants.json. No source line and no log line is stored: the functions below build the shortest text on which
++the generator's unchanged regular expressions capture exactly the recorded values. There is no fallback: a missing variable,
++directory or entry is an error."""
+ import json, os
+ def inputs_root():
+     r = os.environ.get("ARCS_EVIDENCE_INPUTS")
+     if not r or not os.path.isdir(r): raise RuntimeError("ARCS_EVIDENCE_INPUTS must name the archive's inputs/mlsys-arcs directory (run regenerate.sh)")
+     return r.rstrip("/")
+ _C = None
+-def code_text(rel):
+-    """Text handed to the generator's regular expressions in place of the content of the experiment code file `rel`."""
++def _e(rel):
+     global _C
+-    if _C is None: _C = json.load(open(os.path.join(os.path.dirname(inputs_root()), "..", "release_inputs", "code_constants.json")))["files"]
+-    return _C[rel]["regex_input"]
++    if _C is None: _C = json.load(open(os.path.join(os.path.dirname(inputs_root()), "..", "release_inputs", "evidence_constants.json")))["entries"]
++    return _C[rel]
++_kv = lambda pairs: ", ".join(f"{k}={v}" for k, v in pairs)
++def code_text(rel):
++    e = _e(rel)
++    if rel == "pass2/aopt2/controllers2.py": return f"DEFAULT_W = dict({_kv(e['pairs'])})\n"
++    if rel == "pass1/aopt/world.py": return f"load_sigma={e['load_sigma_first']} load_rho={e['load_rho_first']}\nnp.abs(lz) * {e['load_scale_edge']}, np.abs(lz) * {e['load_scale_server']}\nDEFAULT = dict({_kv(e['pairs'])})\n"
++    if rel == "pass2/aopt2/world2.py": return f"dirichlet={e['dirichlet_first']}\nDEFAULT = dict({_kv(e['pairs'])})\n"
++    if rel == "pass1/run_ppo.sh": return f'ppo.py "$COU" {e["ppo_gamma"]} \n'
++    if rel == "pass5/aopt5/controllers5.py": return f"np.where(z > t, {e['rule_multiplier']})\n"
++    if rel == "pass6/aopt6/controllers6.py": return f"overcommit={e['overcommit']}\n"
++    raise KeyError(rel)
++def log_text(rel):
++    e = _e(rel); assert rel == "pass6/logs/postphys.log"
++    return "".join(f"{d} completion 0 train {e['first_two_train_s'][d][i]}\n" for i in (0, 1) for d in e["order_of_first_match"] if len(e["first_two_train_s"][d]) > i)
+Only in arcs-opt-rc2-evidence/inputs/mlsys-arcs/pass6: logs
+Only in arcs-opt-rc2-evidence/release_inputs: code_constants.json
+Only in arcs-opt-rc3-proposed-public/release_inputs: evidence_constants.json

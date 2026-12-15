@@ -1,0 +1,30 @@
+{
+ "id": "arcsopt_pass1_v1_addendum_A",
+ "written_at": "2026-11-22T21:51:35+0400",
+ "written_before_any_heldout_outcome": true,
+ "parent_sha256": "30b9e9b9e051ec80422e2af54f97d8330804424eb2c18603b1009630425445e8",
+ "strongest_non_rl": {
+  "rule": "highest mean development AUC over dev seeds 100-109",
+  "ordinary": "greedy_measured (77.37; cpsat 76.38; planner_H4 76.48)",
+  "coupled": "greedy_measured (75.65; cpsat 75.48; planner_H4 74.84)"
+ },
+ "dev_observation": "On development seeds the one-round solver does not beat Greedy although it maximises the same immediate objective (ordinary -0.99 pp, coupled -0.16 pp). Explanation to test: the immediate objective does not price the episode byte cap, while Greedy's value-per-byte ranking does so implicitly.",
+ "extra_regime": {
+  "name": "nocap",
+  "cfg": {
+   "deadline_s": 2.0,
+   "time_budget_s": 60.0,
+   "byte_cap": 1000000000000.0,
+   "max_rounds": 60
+  },
+  "prediction": "without the byte cap the per-byte ranking loses its advantage: cpsat_1round - greedy_measured should be >= 0",
+  "controllers": [
+   "greedy_measured",
+   "cpsat_1round",
+   "planner_H4"
+  ],
+  "status": "prespecified secondary test on the same 12 held-out pairs"
+ },
+ "ppo_note": "First PPO attempt (lr 3e-4, entropy 0.01, 4 epochs) did not improve in 30 iterations (development AUC 0.708 -> 0.697) and was stopped; artifacts kept in out/ppo_attempt1. Second attempt: lr 1e-3, entropy 0.002, 8 epochs, otherwise unchanged; no further tuning rounds are planned. Changed code hash for aopt/ppo.py is recorded here.",
+ "ppo_sha256": "ae7b6394dfc5e498d2b259bb1cda412c6d4694cf09a34f84171c685fe24851fd"
+}

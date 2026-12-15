@@ -1,0 +1,223 @@
+{
+ "id": "PHYSICAL_addendum_E_tight3",
+ "title": "Upgraded loaded ResNet-18 hardware check: measured, benchmark-scaled and profile + EWMA estimators at their constrained margins (addendum to PHYSICAL_tight_v1)",
+ "requested_by": "user, 2026-11-25/26",
+ "lower_confidence": "the margins come from three ResNet-18 development seeds (SELECT_v1_resnet.json marks the constrained choice as lower confidence)",
+ "design": "ResNet-18 on CIFAR-10, setup tight_d105_s2 of PHYSICAL_tight_v1 unchanged (deadline 105 s, all three uplinks shaped around 4 Mbit/s, background load on the boards from the replay's load process at the calibrated levels 0/1/2/4 busy-loop processes), 8 new seeds, three arms per seed in rotating order.",
+ "arms": {
+  "measured": "profiled cost table with per-round load and bandwidth observation and forecast",
+  "benchmark": "one-time per-device benchmark scaled by the operation count, median bandwidth, no observation",
+  "profile_ewma": "profiled estimate times an exponential average (weight 0.7) of the client's observed/predicted ratio; a late upload is observed as 1.5 x deadline; no load observation"
+ },
+ "margins_FROM_FREEZE": {
+  "measured": 50,
+  "benchmark": 5,
+  "profile_ewma": 50,
+  "source": {
+   "measured": "est:meas:50",
+   "benchmark": null,
+   "profile_ewma": "est:pewma:50:a0.7"
+  },
+  "select_sha256": "5713e32558c6388fbff853e2ca1526522857397f74a0f14665c38a2e51edd1c0",
+  "note": "a source of None means that no setting satisfied the constraints and the 5% margin is used"
+ },
+ "load": "aopt6/arcsopt_hog.py busy-loop processes (100% duty cycle, no memory), as in PHYSICAL_tight_v1. stress-ng was requested, but it is installed on the RPi 3B+ only and cannot be installed on the other boards without root rights; one mechanism is used on all three boards.",
+ "logging": "per round and board: CPU temperature, ARM clock, throttle flags, cpu0 frequency, 1- and 5-minute load average, available memory, swap in use (read at the start of the round); rounds are never discarded; no cooling is added",
+ "endpoints": {
+  "primary": [
+   "miss-rate difference measured minus benchmark (paired by seed, per-episode miss rates, 95% Student-t interval)",
+   "miss-rate difference measured minus profile + EWMA, same analysis"
+  ],
+  "holm": "Holm over the two primary tests",
+  "secondary": [
+   "TAA differences for the same two contrasts (95% t intervals)",
+   "profile + EWMA minus benchmark",
+   "final accuracy and mean of the 3 worst classes per arm",
+   "agreement with replay per arm: replay miss rate (with busy carry-over, see predictions) inside the 95% t interval of the device per-episode miss rates"
+  ]
+ },
+ "known": "PHYSICAL_tight_v1 and addendum A (5 pairs each, 5% margin for measured, 20% for the benchmark): measured 3.5% misses, benchmark 11.1%, nominal 10.7%. The frozen replay over-predicted the misses of arms that keep selecting the RPi 3B+ because it frees a late client at the deadline; replay with busy carry-over (post hoc option) matched. Both predictions are frozen below; the one WITH busy carry-over is the reference for the agreement endpoint.",
+ "experiments": {
+  "tight3": {
+   "setup": "tight_d105_s2",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "est:meas:50",
+    "est:bench:5",
+    "est:pewma:50:a0.7"
+   ],
+   "episode_seeds": [
+    20601,
+    20602,
+    20603,
+    20604,
+    20605,
+    20606,
+    20607,
+    20608
+   ],
+   "primary": "see endpoints"
+  }
+ },
+ "order": "per pair the three arms in rotating order: pair k starts with arm (k mod 3)",
+ "conditions": "replay jobs confined to cores 0,1,4,5 and GPU 1; governor performance; power_save on; runner aopt6_v6/phys6.py with per-round records and telemetry",
+ "failure_rule": "partial records kept; at most one retry in the run, only if all boards answer; otherwise stop and report the pairs completed",
+ "after": "background loads stopped and checked (run E), tc and governor restored from board_state_orig and verified, power_save read; logged in board_changes.log",
+ "primary_endpoint_power": {
+  "method": "two-sided paired t test with the planned number of pairs; effect and standard deviation of the paired difference taken from the replay prediction on the same seeds (noncentral t). The devices may have a different standard deviation than replay, so this is a planning value, not a guarantee.",
+  "values": {
+   "frozen_replay|measured-benchmark|miss": {
+    "predicted_mean": -18.044871794871796,
+    "predicted_sd_of_paired_difference": 5.8933534205329,
+    "pairs": 8,
+    "power_alpha_0_05": 0.9999999236454457,
+    "power_alpha_0_025_holm_first_step": 0.9999974566169825
+   },
+   "frozen_replay|measured-profile_ewma|miss": {
+    "predicted_mean": 0.0,
+    "predicted_sd_of_paired_difference": 0.0,
+    "pairs": 8,
+    "power_alpha_0_05": null,
+    "power_alpha_0_025_holm_first_step": null
+   },
+   "with_busy_carry_over|measured-benchmark|miss": {
+    "predicted_mean": -10.8379270221053,
+    "predicted_sd_of_paired_difference": 3.323498063111961,
+    "pairs": 8,
+    "power_alpha_0_05": 0.9999999939665238,
+    "power_alpha_0_025_holm_first_step": 0.9999996802953537
+   },
+   "with_busy_carry_over|measured-profile_ewma|miss": {
+    "predicted_mean": 0.0,
+    "predicted_sd_of_paired_difference": 0.0,
+    "pairs": 8,
+    "power_alpha_0_05": null,
+    "power_alpha_0_025_holm_first_step": null
+   }
+  },
+  "below_0_6": [
+   "frozen_replay|measured-profile_ewma|miss",
+   "with_busy_carry_over|measured-profile_ewma|miss"
+  ],
+  "statement": "Power is below 0.6 for: frozen_replay|measured-profile_ewma|miss; with_busy_carry_over|measured-profile_ewma|miss. By the user's decision (2026-11-26) the plan is NOT changed: the run keeps its number of pairs, and a non-significant result on such an endpoint is reported as inconclusive, not as evidence of no effect."
+ },
+ "frozen_predictions": {
+  "frozen_replay": {
+   "taa": {
+    "measured": 46.86198528549396,
+    "benchmark": 32.614136223403094,
+    "profile_ewma": 48.25667473670978
+   },
+   "miss_pct": {
+    "measured": 0.0,
+    "benchmark": 18.044871794871796,
+    "profile_ewma": 0.0
+   },
+   "measured-benchmark|taa": {
+    "mean": 14.247849062090854,
+    "lo": 10.803245756315707,
+    "hi": 17.692452367866,
+    "sd": 4.120235770009621,
+    "power": 0.9999999995927554
+   },
+   "measured-benchmark|miss": {
+    "mean": -18.044871794871796,
+    "lo": -22.971838552995322,
+    "hi": -13.117905036748269,
+    "sd": 5.8933534205329,
+    "power": 0.9999999236454457
+   },
+   "measured-profile_ewma|taa": {
+    "mean": -1.3946894512158305,
+    "lo": -4.15923977550985,
+    "hi": 1.3698608730781885,
+    "sd": 3.3067956228952946,
+    "power": 0.17759391463061436
+   },
+   "measured-profile_ewma|miss": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "power": null
+   },
+   "profile_ewma-benchmark|taa": {
+    "mean": 15.642538513306684,
+    "lo": 11.898935018324218,
+    "hi": 19.386142008289152,
+    "sd": 4.477882548303709,
+    "power": 0.9999999997534563
+   },
+   "profile_ewma-benchmark|miss": {
+    "mean": -18.044871794871796,
+    "lo": -22.971838552995322,
+    "hi": -13.117905036748269,
+    "sd": 5.8933534205329,
+    "power": 0.9999999236454457
+   }
+  },
+  "with_busy_carry_over": {
+   "taa": {
+    "measured": 47.05947039766312,
+    "benchmark": 33.98838512320393,
+    "profile_ewma": 47.70621742859307
+   },
+   "miss_pct": {
+    "measured": 0.0,
+    "benchmark": 10.8379270221053,
+    "profile_ewma": 0.0
+   },
+   "measured-benchmark|taa": {
+    "mean": 13.071085274459191,
+    "lo": 9.044515452429692,
+    "hi": 17.09765509648869,
+    "sd": 4.816350545606249,
+    "power": 0.9999958921990627
+   },
+   "measured-benchmark|miss": {
+    "mean": -10.8379270221053,
+    "lo": -13.616440935862721,
+    "hi": -8.059413108347877,
+    "sd": 3.323498063111961,
+    "power": 0.9999999939665238
+   },
+   "measured-profile_ewma|taa": {
+    "mean": -0.6467470309299479,
+    "lo": -3.480323349923648,
+    "hi": 2.1868292880637523,
+    "sd": 3.3893605359421173,
+    "power": 0.06816476815272132
+   },
+   "measured-profile_ewma|miss": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "power": null
+   },
+   "profile_ewma-benchmark|taa": {
+    "mean": 13.71783230538914,
+    "lo": 9.375814878637547,
+    "hi": 18.059849732140734,
+    "sd": 5.193670773558405,
+    "power": 0.9999912232255008
+   },
+   "profile_ewma-benchmark|miss": {
+    "mean": -10.8379270221053,
+    "lo": -13.616440935862721,
+    "hi": -8.059413108347877,
+    "sd": 3.323498063111961,
+    "power": 0.9999999939665238
+   }
+  }
+ },
+ "frozen_at": "2026-11-26T20:41:41+04:00",
+ "code_sha256": {
+  "aopt6_v6/phys6.py": "d3d5459269ccb5fad1c5fd8562e95730a2be51c4e721fd922ddada8e7f3b749a",
+  "aopt6_v6/controllers6.py": "780b32463e515b376baa805db81d0c0d1ff46b1158dc3cc56dc0c1011687434c",
+  "aopt6_v6/world6.py": "66ce1784a51e7e3c562993a0dccc60437c7c9734a1436f7304f82d5f4cb510d3",
+  "aopt6_v6/estimators6.py": "e26bbc7e7c94b50b447e75c92a96f5fbd7e1800d29d55eb5ff8b0bd821790580",
+  "aopt6_v6/board.py": "be90ed618ac60b521d9f72ee3cb4983cd245fa21bb704872a49131df38267eb0",
+  "out/phys_cal_tight_d105_s2.json": "8d2b3d7dceef7be7f71ae554df51720b889281fd7f8a264db2f71b682215c2e5"
+ }
+}

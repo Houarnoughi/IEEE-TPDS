@@ -1,0 +1,8 @@
+{
+ "id": "arcsopt_pass1_v1_addendum_C",
+ "written_at": "2026-11-22T23:26:38+0400",
+ "written_after_heldout_outcomes": true,
+ "reason": "The frozen deployment rule for PPO (argmax of each client's categorical) produced near-empty early rounds on the held-out pairs (about 30 no-contributor rounds, AUC about 39%), although the same policies reached about 76% AUC when sampled during training. The frozen result is kept and reported as is.",
+ "revised_confirmation": "Deployment by sampling from the trained stochastic policy (as during training), evaluated on FRESH held-out pairs 9100-9111 (never used before), together with greedy_measured on the same fresh pairs, both regimes. Contrasts: ppo_long_sampled - greedy_measured; ppo_long_sampled - ppo_myopic_sampled. No retraining, no other change.",
+ "status": "revised confirmation on fresh evaluation conditions; decided after seeing the frozen held-out result, so the choice of deployment rule itself is post hoc"
+}

@@ -1,0 +1,17 @@
+method,mid,evals,hv,sd,src
+random,0,12,0.6512,0.0134,RESULTS_pass2.txt:35
+random,0,24,0.6608,0.0135,RESULTS_pass2.txt:35
+random,0,36,0.6697,0.0091,RESULTS_pass2.txt:35
+random,0,48,0.6747,0.0072,RESULTS_pass2.txt:35
+nsga2_pymoo,1,12,0.6502,0.0115,RESULTS_pass2.txt:36
+nsga2_pymoo,1,24,0.6594,0.0154,RESULTS_pass2.txt:36
+nsga2_pymoo,1,36,0.6685,0.0107,RESULTS_pass2.txt:36
+nsga2_pymoo,1,48,0.6752,0.0072,RESULTS_pass2.txt:36
+mopso,2,12,0.6495,0.013,RESULTS_pass2.txt:37
+mopso,2,24,0.6605,0.0105,RESULTS_pass2.txt:37
+mopso,2,36,0.6674,0.0107,RESULTS_pass2.txt:37
+mopso,2,48,0.6714,0.0107,RESULTS_pass2.txt:37
+qlognehvi,3,12,0.6516,0.0125,RESULTS_pass2.txt:38
+qlognehvi,3,24,0.6751,0.0072,RESULTS_pass2.txt:38
+qlognehvi,3,36,0.6821,0.0027,RESULTS_pass2.txt:38
+qlognehvi,3,48,0.6847,0.0024,RESULTS_pass2.txt:38

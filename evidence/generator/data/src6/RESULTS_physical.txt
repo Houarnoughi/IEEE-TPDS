@@ -1,0 +1,109 @@
+=== Pass-6 physical contrasts (TAA pp) and replay of the same episodes
+--- ctl_cost (regime ordinary; episodes done {'proxy': 12, 'proxy@nominal': 12})
+   physical proxy              n 12: TAA 74.38 final 81.9 failures 7.3 successes 179 rounds 40.8 bad 0.00
+   physical proxy@nominal      n 12: TAA 73.29 final 81.3 failures 15.9 successes 158 rounds 34.8 bad 0.00
+   replay   proxy              n 12: TAA 73.98 final 81.8 failures 4.6 successes 182 rounds 40.6 bad 0.00
+   replay   proxy@nominal      n 12: TAA 73.37 final 81.2 failures 12.6 successes 163 rounds 35.2 bad 0.00
+   proxy - proxy@nominal: physical  +1.09 [ +0.56, +1.62] n12 pos 12/12 | replay  +0.61 [ +0.10, +1.13] n12 | agree: True | failures physical  -8.58 [-11.06, -6.11] n12
+   physical - replay TAA, proxy             :  +0.40 [ -0.04, +0.84] n12
+   physical - replay TAA, proxy@nominal     :  -0.08 [ -0.41, +0.25] n12
+   observed/predicted completion: {'ws_cpu': '0.96 (obs 0.25s, n 897)', 'pi3': '1.02 (obs 2.83s, n 470)', 'ws_gpu': '0.74 (obs 0.08s, n 905)', 'pi4': '0.98 (obs 1.85s, n 901)', 'pi5': '1.00 (obs 1.07s, n 895)'}
+   host: {'load': 2.81, 'pinned_cpu_util': 0.07, 'other_cpu_util': 0.61}
+   server aggregation+scoring per round: median 9 ms, p95 13 ms (n 407)
+--- cont_cost (regime ordinary; episodes done {'proxy': 8, 'proxy@nominal': 8})
+   physical proxy              n  8: TAA 75.10 final 82.8 failures 1.4 successes 197 rounds 47.1 bad 0.00
+   physical proxy@nominal      n  8: TAA 73.09 final 80.7 failures 20.1 successes 152 rounds 34.5 bad 0.00
+   replay   proxy              n  8: TAA 75.03 final 82.2 failures 2.5 successes 192 rounds 46.6 bad 0.00
+   replay   proxy@nominal      n  8: TAA 72.77 final 81.3 failures 20.6 successes 151 rounds 34.2 bad 0.00
+   proxy - proxy@nominal: physical  +2.00 [ +1.17, +2.84] n8 pos 8/8 | replay  +2.26 [ +1.08, +3.43] n8 | agree: True | failures physical -18.75 [-24.79,-12.71] n8
+   physical - replay TAA, proxy             :  +0.07 [ -0.53, +0.66] n8
+   physical - replay TAA, proxy@nominal     :  +0.32 [ -0.27, +0.92] n8
+   observed/predicted completion: {'ws_cpu': '1.07 (obs 0.67s, n 641)', 'ws_gpu': '1.06 (obs 0.63s, n 648)', 'pi4': '1.02 (obs 1.86s, n 646)', 'pi5': '0.87 (obs 1.13s, n 637)', 'pi3': '0.98 (obs 2.91s, n 322)'}
+   host: {'load': 7.27, 'pinned_cpu_util': 0.77, 'other_cpu_util': 0.88}
+   server aggregation+scoring per round: median 178 ms, p95 458 ms (n 653)
+--- nopi4_cost (regime ordinary; episodes done {'proxy': 8, 'proxy@nominal': 8})
+   physical proxy              n  8: TAA 75.26 final 81.2 failures 7.0 successes 159 rounds 46.2 bad 0.00
+   physical proxy@nominal      n  8: TAA 72.32 final 79.0 failures 15.8 successes 124 rounds 34.9 bad 0.00
+   replay   proxy              n  8: TAA 75.31 final 81.5 failures 3.9 successes 164 rounds 46.8 bad 0.00
+   replay   proxy@nominal      n  8: TAA 72.71 final 79.5 failures 12.9 successes 128 rounds 35.1 bad 0.00
+   proxy - proxy@nominal: physical  +2.94 [ +1.51, +4.38] n8 pos 8/8 | replay  +2.60 [ +1.11, +4.09] n8 | agree: True | failures physical  -8.75 [-13.12, -4.38] n8
+   physical - replay TAA, proxy             :  -0.05 [ -0.58, +0.49] n8
+   physical - replay TAA, proxy@nominal     :  -0.40 [ -0.92, +0.12] n8
+   observed/predicted completion: {'ws_gpu': '0.70 (obs 0.07s, n 644)', 'pi5': '0.99 (obs 1.10s, n 641)', 'ws_cpu': '0.92 (obs 0.24s, n 641)', 'pi3': '1.03 (obs 2.85s, n 345)'}
+   host: {'load': 2.38, 'pinned_cpu_util': 0.06, 'other_cpu_util': 0.53}
+   server aggregation+scoring per round: median 8 ms, p95 10 ms (n 649)
+--- ctl_signal (regime quality80; episodes done {'lcval+div': 12, 'rule:excl:2.0+div': 12, 'proxy': 12})
+   physical lcval+div          n 12: TAA 74.50 final 82.1 failures 3.2 successes 194 rounds 45.0 bad 0.05
+   physical rule:excl:2.0+div  n 12: TAA 71.40 final 80.3 failures 3.8 successes 188 rounds 42.9 bad 0.19
+   physical proxy              n 12: TAA 66.34 final 72.1 failures 3.7 successes 191 rounds 44.0 bad 0.82
+   replay   lcval+div          n 12: TAA 74.02 final 82.7 failures 4.4 successes 184 rounds 42.2 bad 0.05
+   replay   rule:excl:2.0+div  n 12: TAA 71.28 final 80.4 failures 4.6 successes 183 rounds 41.7 bad 0.14
+   replay   proxy              n 12: TAA 66.49 final 71.7 failures 4.7 successes 184 rounds 42.3 bad 0.81
+   lcval+div - proxy: physical  +8.16 [ +5.23,+11.09] n12 pos 12/12 | replay  +7.54 [ +4.82,+10.25] n12 | agree: True | failures physical  -0.42 [ -1.98, +1.15] n12
+   rule:excl:2.0+div - proxy: physical  +5.06 [ +2.30, +7.82] n12 pos 12/12 | replay  +4.79 [ +2.09, +7.50] n12 | agree: True | failures physical  +0.17 [ -1.01, +1.34] n12
+   lcval+div - rule:excl:2.0+div: physical  +3.10 [ +0.97, +5.23] n12 pos 10/12 | replay  +2.74 [ +0.32, +5.16] n12 | agree: True | failures physical  -0.58 [ -1.72, +0.55] n12
+   physical - replay TAA, lcval+div         :  +0.47 [ +0.01, +0.94] n12
+   physical - replay TAA, rule:excl:2.0+div :  +0.11 [ -0.85, +1.08] n12
+   physical - replay TAA, proxy             :  -0.15 [ -0.99, +0.69] n12
+   observed/predicted completion: {'ws_cpu': '1.00 (obs 0.26s, n 1559)', 'pi5': '0.99 (obs 1.01s, n 1577)', 'pi4': '0.96 (obs 1.82s, n 1512)', 'ws_gpu': '0.79 (obs 0.08s, n 1542)', 'pi3': '0.99 (obs 2.77s, n 704)'}
+   host: {'load': 4.92, 'pinned_cpu_util': 0.06, 'other_cpu_util': 0.89}
+   server aggregation+scoring per round: median 9 ms, p95 14 ms (n 1583)
+--- ctl_skew (regime skew; episodes done {'learned3': 16, 'proxy': 16})
+   physical learned3           n 16: TAA 59.12 final 70.5 failures 1.6 successes 195 rounds 46.4 bad 0.00
+   physical proxy              n 16: TAA 60.51 final 72.5 failures 2.4 successes 188 rounds 43.0 bad 0.00
+   replay   learned3           n 16: TAA 57.50 final 67.7 failures 1.9 successes 190 rounds 44.4 bad 0.00
+   replay   proxy              n 16: TAA 59.77 final 70.5 failures 3.9 successes 182 rounds 41.3 bad 0.00
+   learned3 - proxy: physical  -1.39 [ -3.94, +1.16] n16 pos 6/16 | replay  -2.27 [ -4.47, -0.06] n16 | agree: True | failures physical  -0.81 [ -2.00, +0.37] n16
+   physical - replay TAA, learned3          :  +1.62 [ -0.76, +4.00] n16
+   physical - replay TAA, proxy             :  +0.74 [ -0.08, +1.56] n16
+   observed/predicted completion: {'ws_gpu': '0.79 (obs 0.08s, n 1373)', 'ws_cpu': '0.99 (obs 0.26s, n 1386)', 'pi5': '0.99 (obs 0.96s, n 1376)', 'pi4': '0.96 (obs 1.81s, n 1367)', 'pi3': '0.98 (obs 2.74s, n 638)'}
+   host: {'load': 5.19, 'pinned_cpu_util': 0.06, 'other_cpu_util': 1.0}
+   server aggregation+scoring per round: median 9 ms, p95 12 ms (n 1431)
+--- cifar_cost (regime cifarp_ordinary; episodes done {'proxy': 4, 'proxy@nominal': 4})
+   physical proxy              n  4: TAA 36.34 final 48.8 failures 3.0 successes 71 rounds 16.0 bad 0.00
+   physical proxy@nominal      n  4: TAA 36.50 final 54.2 failures 4.2 successes 68 rounds 14.8 bad 0.00
+   replay   proxy              n  4: TAA 38.29 final 53.6 failures 1.5 successes 73 rounds 16.0 bad 0.00
+   replay   proxy@nominal      n  4: TAA 38.23 final 52.3 failures 3.5 successes 68 rounds 14.2 bad 0.00
+   proxy - proxy@nominal: physical  -0.17 [-10.97,+10.63] n4 pos 3/4 | replay  +0.07 [ -2.24, +2.37] n4 | agree: False | failures physical  -1.25 [ -5.43, +2.93] n4
+   physical - replay TAA, proxy             :  -1.95 [-10.63, +6.72] n4
+   physical - replay TAA, proxy@nominal     :  -1.72 [ -7.70, +4.26] n4
+   observed/predicted completion: {'ws_cpu': '0.97 (obs 3.19s, n 123)', 'pi5': '1.16 (obs 33.94s, n 123)', 'pi4': '1.08 (obs 64.41s, n 123)', 'ws_gpu': '1.27 (obs 1.65s, n 123)', 'pi3': '1.01 (obs 86.39s, n 68)'}
+   host: {'load': 4.83, 'pinned_cpu_util': 0.04, 'other_cpu_util': 1.0}
+   server aggregation+scoring per round: median 370 ms, p95 659 ms (n 123)
+--- np3_quiet_cost (regime ordinary; episodes done {'proxy': 8, 'proxy@nominal': 8})
+   physical proxy              n  8: TAA 76.17 final 82.4 failures 1.1 successes 212 rounds 55.5 bad 0.00
+   physical proxy@nominal      n  8: TAA 76.33 final 82.1 failures 1.0 successes 211 rounds 55.4 bad 0.00
+   replay   proxy              n  8: TAA 76.12 final 83.3 failures 1.0 successes 209 rounds 54.4 bad 0.00
+   replay   proxy@nominal      n  8: TAA 76.11 final 82.3 failures 1.1 successes 209 rounds 54.4 bad 0.00
+   proxy - proxy@nominal: physical  -0.16 [ -0.54, +0.23] n8 pos 4/8 | replay  +0.01 [ -0.21, +0.23] n8 | agree: False | failures physical  +0.12 [ -0.17, +0.42] n8
+   physical - replay TAA, proxy             :  +0.05 [ -0.38, +0.47] n8
+   physical - replay TAA, proxy@nominal     :  +0.21 [ -0.27, +0.70] n8
+   observed/predicted completion: {'ws_gpu': '0.65 (obs 0.08s, n 855)', 'pi5': '1.00 (obs 1.13s, n 859)', 'pi4': '1.00 (obs 1.82s, n 835)', 'ws_cpu': '1.11 (obs 0.26s, n 841)'}
+   host: {'load': 0.96, 'pinned_cpu_util': 0.08, 'other_cpu_util': 0.05}
+   server aggregation+scoring per round: median 15 ms, p95 16 ms (n 887)
+--- np3_load_cost (regime ordinary; episodes done {'proxy': 8, 'proxy@nominal': 8})
+   physical proxy              n  8: TAA 76.25 final 82.9 failures 0.8 successes 211 rounds 55.8 bad 0.00
+   physical proxy@nominal      n  8: TAA 76.31 final 82.0 failures 0.9 successes 211 rounds 55.6 bad 0.00
+   replay   proxy              n  8: TAA 76.07 final 82.9 failures 1.0 successes 209 rounds 54.5 bad 0.00
+   replay   proxy@nominal      n  8: TAA 76.12 final 83.0 failures 1.1 successes 208 rounds 54.2 bad 0.00
+   proxy - proxy@nominal: physical  -0.06 [ -0.23, +0.10] n8 pos 2/8 | replay  -0.05 [ -0.28, +0.18] n8 | agree: True | failures physical  -0.12 [ -0.42, +0.17] n8
+   physical - replay TAA, proxy             :  +0.18 [ -0.22, +0.58] n8
+   physical - replay TAA, proxy@nominal     :  +0.19 [ -0.25, +0.63] n8
+   observed/predicted completion: {'ws_gpu': '0.72 (obs 0.08s, n 843)', 'pi5': '1.00 (obs 1.13s, n 857)', 'pi4': '1.00 (obs 1.81s, n 835)', 'ws_cpu': '1.02 (obs 0.26s, n 838)'}
+   host: {'load': 5.26, 'pinned_cpu_util': 0.08, 'other_cpu_util': 1.0}
+   server aggregation+scoring per round: median 8 ms, p95 10 ms (n 891)
+=== contention: cont_cost versus ctl_cost on the same seeds (physical)
+   contrast proxy-proxy@nominal: cont_cost  +2.00 [ +1.17, +2.84] n8 | ctl_cost  +1.33 [ +0.56, +2.09] n8 | difference  +0.67 [ +0.01, +1.34] n8
+   level proxy: TAA  +0.56 [ -0.22, +1.33] n8 | failures  -5.88 [ -9.14, -2.61] n8
+   level proxy@nominal: TAA  -0.12 [ -0.37, +0.13] n8 | failures  +4.88 [ +2.49, +7.26] n8
+   observed completion (s) per device: {'ws_cpu': '0.669 vs 0.251 (+166%)', 'ws_gpu': '0.633 vs 0.079 (+703%)', 'pi4': '1.860 vs 1.849 (+1%)', 'pi5': '1.129 vs 1.069 (+6%)', 'pi3': '2.913 vs 2.834 (+3%)'}
+=== without Pi 4: nopi4_cost versus ctl_cost on the same seeds (physical)
+   contrast proxy-proxy@nominal: nopi4_cost  +2.94 [ +1.51, +4.38] n8 | ctl_cost  +1.33 [ +0.56, +2.09] n8 | difference  +1.62 [ +0.57, +2.67] n8
+   level proxy: TAA  +0.73 [ -1.09, +2.54] n8 | failures  -0.25 [ -3.76, +3.26] n8
+   level proxy@nominal: TAA  -0.89 [ -2.24, +0.46] n8 | failures  +0.50 [ -2.43, +3.43] n8
+   observed completion (s) per device: {'ws_gpu': '0.074 vs 0.079 (-6%)', 'pi5': '1.100 vs 1.069 (+3%)', 'ws_cpu': '0.240 vs 0.251 (-5%)', 'pi3': '2.850 vs 2.834 (+1%)'}
+=== replay load: np3_load_cost versus np3_quiet_cost on the same seeds (physical)
+   contrast proxy-proxy@nominal: np3_load_cost  -0.06 [ -0.23, +0.10] n8 | np3_quiet_cost  -0.16 [ -0.54, +0.23] n8 | difference  +0.09 [ -0.39, +0.57] n8
+   level proxy: TAA  +0.08 [ -0.10, +0.25] n8 | failures  -0.38 [ -0.81, +0.06] n8
+   level proxy@nominal: TAA  -0.01 [ -0.39, +0.36] n8 | failures  -0.12 [ -0.42, +0.17] n8
+   observed completion (s) per device: {'ws_gpu': '0.082 vs 0.083 (-0%)', 'pi5': '1.127 vs 1.133 (-0%)', 'pi4': '1.813 vs 1.823 (-1%)', 'ws_cpu': '0.263 vs 0.255 (+3%)'}

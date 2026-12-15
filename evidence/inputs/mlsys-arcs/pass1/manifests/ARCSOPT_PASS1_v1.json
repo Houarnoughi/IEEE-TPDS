@@ -1,0 +1,198 @@
+{
+ "id": "arcsopt_pass1_v1",
+ "frozen_at": "2026-11-22T21:44:43+0400",
+ "frozen_before_any_heldout_outcome": true,
+ "evidence_layers": {
+  "physical": "profiling and deadline validation on 5 endpoints (workstation GPU, workstation CPU, Pi 5, Pi 4, Pi 3) over the unshaped LAN: out/prof_cal_*.json (calibration), out/prof_val_*.json (validation)",
+  "calibrated_replay": "all controller comparisons: real FedAvg training (Fashion-MNIST, MLP 784-256-128-10, 50 local steps) with completion times replayed from the measured table (out/cost_table.json) under exogenous traces; link overhead ratio 1.044 from the earlier shaped-link probe study",
+  "synthetic": "bandwidth/load/availability traces are synthetic AR(1)/Markov processes; the token (session-budget) coupling exists only in this replay"
+ },
+ "workload": "Fashion-MNIST; 24 clients (2 ws_gpu, 2 ws_cpu, 6 pi5, 8 pi4, 6 pi3), Dirichlet(0.3) label skew; K=6; profiles FP32/INT8/INT4 are wire encodings of the same FP32-trained update",
+ "splits": "clients: 50,000 training images; development evaluation: 10,000 held-out training images; held-out evaluation: official 10,000 test images, never used in development, calibration, search or RL training",
+ "seeds": {
+  "dev_pilot": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ],
+  "track_b_dev_bundle": [
+   [
+    200,
+    200
+   ],
+   [
+    201,
+    201
+   ],
+   [
+    202,
+    202
+   ]
+  ],
+  "rl_training": "1000-1399",
+  "heldout": [
+   [
+    9000,
+    9000
+   ],
+   [
+    9001,
+    9001
+   ],
+   [
+    9002,
+    9002
+   ],
+   [
+    9003,
+    9003
+   ],
+   [
+    9004,
+    9004
+   ],
+   [
+    9005,
+    9005
+   ],
+   [
+    9006,
+    9006
+   ],
+   [
+    9007,
+    9007
+   ],
+   [
+    9008,
+    9008
+   ],
+   [
+    9009,
+    9009
+   ],
+   [
+    9010,
+    9010
+   ],
+   [
+    9011,
+    9011
+   ]
+  ]
+ },
+ "track_a": {
+  "cfg_ordinary": {
+   "deadline_s": 2.0,
+   "time_budget_s": 60.0,
+   "byte_cap": 25000000.0,
+   "max_rounds": 60
+  },
+  "cfg_coupled": {
+   "deadline_s": 2.0,
+   "time_budget_s": 60.0,
+   "byte_cap": 25000000.0,
+   "max_rounds": 60,
+   "tokens": true,
+   "token_cap": 2,
+   "token_regen": 5
+  },
+  "controllers": [
+   "static_tier",
+   "random_feasible",
+   "greedy_simple",
+   "greedy_measured",
+   "cpsat_1round",
+   "planner_H4",
+   "ppo_long",
+   "ppo_myopic"
+  ],
+  "primary_metric": "AUC = time-average held-out accuracy over the 60 s elapsed-time budget under the 25 MB byte cap",
+  "contrasts": [
+   "1 profiling: greedy_measured - greedy_simple",
+   "2 one-round search: cpsat_1round - greedy_measured (same objective and constraints)",
+   "3 planning: planner_H4 - cpsat_1round (same value model and information), primary in the coupled regime",
+   "4 learning: ppo_long - strongest non-RL controller (the non-RL controller with the highest mean development AUC in that regime, fixed before held-out), and ppo_long - ppo_myopic (gamma 0.99 vs 0, same interface)"
+  ],
+  "practical_threshold_pp": 1.0,
+  "uncertainty": "paired over the 12 held-out seed/trace pairs, 95% Student-t; rounds and clients are not replications",
+  "untuned_weights": "DEFAULT_W for every non-RL scheduler",
+  "ppo": {
+   "iterations": 100,
+   "episodes_per_iteration": 12,
+   "gamma_long": 0.99,
+   "gamma_myopic": 0.0,
+   "deployed": "argmax policy",
+   "trained_per_regime": true
+  },
+  "fallbacks": "no feasible proposal -> empty round, 1 s idle tick charged; solver without incumbent -> greedy fallback (counted); repairs by the common checker are counted per run",
+  "missing_rule": "a held-out pair missing for either arm of a contrast is dropped from that contrast and reported; no replacement seeds"
+ },
+ "track_b": {
+  "cfg": {
+   "deadline_s": 2.0,
+   "time_budget_s": 60.0,
+   "byte_cap": 1000000000000.0,
+   "max_rounds": 60
+  },
+  "scheduler_family": "Greedy with measured estimates; theta = (w_b, w_r, w_d, q8, q4, margin)",
+  "dev_bundle": [
+   [
+    200,
+    200
+   ],
+   [
+    201,
+    201
+   ],
+   [
+    202,
+    202
+   ]
+  ],
+  "expensive_evaluation": "one theta on the 3-run development bundle",
+  "n_init": 12,
+  "n_max": 60,
+  "optimizer_seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "methods": [
+   "random",
+   "ga_nsga2",
+   "pso_mopso",
+   "mobo_gp_parego"
+  ],
+  "shared_initial_design": "same Latin hypercube per optimizer seed for all methods",
+  "objectives": "maximise AUC, minimise transmitted bytes; normalisation AUC in [0.50, 0.85], bytes in [0, 80 MB]; hypervolume reference = (AUC 0.50, 80 MB)",
+  "anchor": "untuned DEFAULT_W",
+  "finalist_rule": "per optimizer run, from development values only: max AUC; knee (largest sum of normalised objectives); fewest bytes with AUC >= anchor development AUC - 0.01",
+  "heldout": "finalists and the anchor re-evaluated on the 12 held-out pairs (test split); held-out hypervolume of each run's finalist set; optimizer runs (5 per method) are the replications of search",
+  "mobo_note": "GP-based ParEGO-type MOBO written from scratch; BoTorch (qLogNEHVI) is not installed and installation is not authorised"
+ },
+ "code": {
+  "aopt/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "aopt/build_table.py": "6c1be9d1ddba1d7233bfb8ec0f9ce98513e9f913804832c68d71b487c9e0e5c4",
+  "aopt/codec.py": "f827e58df56652a387e86ceda534a76fb5b5a1db6f76f779add1fd75b3789f98",
+  "aopt/controllers.py": "d7dc2e8a95eb3efa0887c251fd3cf25e552295c491cce1b5cf445418f31ffaf1",
+  "aopt/deadline_validation.py": "bcd28c03a61bdc6443fe5d75a55215becfbe6176879460fc1f5b9072190b2e33",
+  "aopt/devrun.py": "23fa3a742a5107296f2c198fc9d7868048c05638fdf46f9cc3e8e13c0044ab4c",
+  "aopt/ppo.py": "79ff97d5f45e4f89ef6140d12b13b271f1a4c9c5b21575471eb94bd5f4ff7cb7",
+  "aopt/prof.py": "35c6826f168865fa269229ddc87e7797a9a35e6b36c2846e9d83577b9f41da95",
+  "aopt/profile_hw.py": "c71fd9e60dabe04c1f022058b0e2f2bb57347ab0d3d80e8fa89c0b6c188fc7e6",
+  "aopt/search.py": "0989492a1e4aea9547142f6a1d14781d16e97175c11e8952a320b04b545e4960",
+  "aopt/tradeoff_probe.py": "447e8c731579ac142b4b13481b5bac51daf03dc984fa8cc7fdf8d4acef5e75d2",
+  "aopt/world.py": "5cdc869ff66babbb063b339397d4ff2d59f24959e2fc2fd57896d2049e4482b6"
+ },
+ "cost_table_sha256": "6e87d5ae018d91d9b13b4e61ef9fc6f6797805481045e22ffdaa8cc10ff49dd3"
+}

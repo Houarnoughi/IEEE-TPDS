@@ -1,0 +1,16 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 est:meas:50:cf5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 est:meas:50:cf5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 est:meas:50:cf10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 est:meas:50:cf10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 est:meas:50:cf20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 est:meas:50:cf20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 est:meas:50:cf40
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 est:meas:50:cf40
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9800 9809 est:meas:50:cf5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9810 9819 est:meas:50:cf5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9800 9809 est:meas:50:cf10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9810 9819 est:meas:50:cf10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9800 9809 est:meas:50:cf20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9810 9819 est:meas:50:cf20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9800 9809 est:meas:50:cf40
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_tierskew {G} 9810 9819 est:meas:50:cf40

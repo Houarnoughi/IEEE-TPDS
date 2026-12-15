@@ -1,0 +1,122 @@
+{
+ "id": "pass4_regimes_v1",
+ "base": {
+  "model": "cnn",
+  "deadline_s": 4.0,
+  "time_budget_s": 120.0,
+  "byte_cap": 12000000.0,
+  "round_bytes": 1500000.0,
+  "K": 6
+ },
+ "regimes": {
+  "ordinary": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none"
+  },
+  "skew": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "none"
+  },
+  "quality80": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "uniform",
+   "defect_rate": 0.8
+  },
+  "skew_quality80": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "uniform",
+   "defect_rate": 0.8
+  },
+  "noise30": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "uniform",
+   "defect_rate": 0.3
+  },
+  "skew_noise30": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "uniform",
+   "defect_rate": 0.3
+  },
+  "classdep40": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "classdep",
+   "defect_rate": 0.4
+  },
+  "skew_classdep40": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "classdep",
+   "defect_rate": 0.4
+  },
+  "featcorr": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "feat",
+   "feat_sigma": 2.0
+  },
+  "skew_featcorr": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "feat",
+   "feat_sigma": 2.0
+  }
+ },
+ "note": "All regimes: CNN, 24 clients, deadline 4 s, 120 s budget, 12 MB cap (pass-3 setting). Defective clients: one third of clients. uniform = that share of a defective client's labels replaced by uniform random labels (0.8 = pass-3 'quality'; 0.3 = subtler). classdep = 40% of a defective client's labels flipped to a fixed confusable class. feat = additive Gaussian noise (sigma 2 in normalised pixel units) on every image of a defective client, labels correct. skew = 2 label shards per client. Defect parameters were fixed before any pass-4 run."
+}

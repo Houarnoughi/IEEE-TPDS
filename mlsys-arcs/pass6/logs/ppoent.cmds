@@ -1,0 +1,12 @@
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9200 9209 ppo_ent
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9210 9219 ppo_ent
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9200 9209 ppo_long
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9210 9219 ppo_long
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9200 9209 greedy_measured
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py duty_A {G} 9210 9219 greedy_measured
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9200 9209 ppo_ent
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9210 9219 ppo_ent
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9200 9209 ppo_long
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9210 9219 ppo_long
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9200 9209 greedy_measured
+env ARCS_RUNDIR=heldoutA_ppoent $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v3/run6a.py cnn_ordinary {G} 9210 9219 greedy_measured

@@ -1,0 +1,57 @@
+{
+ "regime": "quality80",
+ "deadline_s": 4.0,
+ "seeds": [
+  9800,
+  9819
+ ],
+ "rounds_per_seed": 40,
+ "tiers": {
+  "pi5": {
+   "slots": 4800,
+   "available": 0.8566666666666667,
+   "FP32": 0.8245833333333333,
+   "INT8": 0.8566666666666667,
+   "INT4": 0.8566666666666667,
+   "int4_completion_median_s": 0.7841593485898364,
+   "int4_completion_p10_s": 0.5785446937691434
+  },
+  "pi4": {
+   "slots": 6400,
+   "available": 0.84125,
+   "FP32": 0.481875,
+   "INT8": 0.823125,
+   "INT4": 0.8371875,
+   "int4_completion_median_s": 2.115381167598222,
+   "int4_completion_p10_s": 1.5858688518551989
+  },
+  "pi3": {
+   "slots": 4800,
+   "available": 0.8308333333333333,
+   "FP32": 0.023541666666666666,
+   "INT8": 0.29229166666666667,
+   "INT4": 0.41833333333333333,
+   "int4_completion_median_s": 3.991820138965082,
+   "int4_completion_p10_s": 3.003009251148742
+  },
+  "ws_cpu": {
+   "slots": 1600,
+   "available": 0.83125,
+   "FP32": 0.83125,
+   "INT8": 0.83125,
+   "INT4": 0.83125,
+   "int4_completion_median_s": 0.15759578099940114,
+   "int4_completion_p10_s": 0.13954547141382465
+  },
+  "ws_gpu": {
+   "slots": 1600,
+   "available": 0.815,
+   "FP32": 0.815,
+   "INT8": 0.815,
+   "INT4": 0.815,
+   "int4_completion_median_s": 0.1252836200452978,
+   "int4_completion_p10_s": 0.10896035179718054
+  }
+ },
+ "degenerate_tiers": []
+}

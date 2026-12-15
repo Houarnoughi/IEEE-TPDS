@@ -1,0 +1,64 @@
+{
+ "measured": {
+  "rounds": 77,
+  "throttled_rounds": {
+   "pi5": 27,
+   "pi4": 3,
+   "pi3": 45
+  },
+  "throttled_share": {
+   "pi5": 35.064935064935064,
+   "pi4": 3.896103896103896,
+   "pi3": 58.44155844155844
+  },
+  "any_board_share": 71.42857142857143,
+  "miss_all": 3.5143769968051117,
+  "miss_unthrottled_jobs": 3.5460992907801416,
+  "jobs_unthrottled": 282,
+  "miss_throttled_jobs": 3.225806451612903,
+  "jobs_throttled": 31,
+  "miss_unthrottled_rounds": 5.319148936170213,
+  "jobs_unthrottled_rounds": 94,
+  "per_ep_cool": [
+   0.0,
+   3.6363636363636362,
+   3.6363636363636362,
+   3.7735849056603774,
+   7.142857142857143
+  ]
+ },
+ "nominal": {
+  "rounds": 67,
+  "throttled_rounds": {
+   "pi5": 22,
+   "pi4": 0,
+   "pi3": 59
+  },
+  "throttled_share": {
+   "pi5": 32.83582089552239,
+   "pi4": 0.0,
+   "pi3": 88.05970149253731
+  },
+  "any_board_share": 88.05970149253731,
+  "miss_all": 10.749185667752442,
+  "miss_unthrottled_jobs": 2.766798418972332,
+  "jobs_unthrottled": 253,
+  "miss_throttled_jobs": 48.148148148148145,
+  "jobs_throttled": 54,
+  "miss_unthrottled_rounds": 15.0,
+  "jobs_unthrottled_rounds": 40,
+  "per_ep_cool": [
+   3.508771929824561,
+   2.0833333333333335,
+   4.0,
+   3.9215686274509802,
+   0.0
+  ]
+ },
+ "miss_reduction_unthrottled_jobs": {
+  "mean": 0.9350990861271835,
+  "lo": -3.9346095577246096,
+  "hi": 5.804807729978977,
+  "n": 5
+ }
+}

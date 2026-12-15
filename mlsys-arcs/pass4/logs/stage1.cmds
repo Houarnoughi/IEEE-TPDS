@@ -1,0 +1,25 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect ordinary {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect quality80 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect classdep40 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py collect featcorr {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom ordinary {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms ordinary {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom quality80 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms quality80 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew_quality80 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew_quality80 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms noise30 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew_noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew_noise30 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom classdep40 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms classdep40 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew_classdep40 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew_classdep40 {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom featcorr {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms featcorr {G} learned3
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py headroom skew_featcorr {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt4/dev4.py arms skew_featcorr {G} learned3

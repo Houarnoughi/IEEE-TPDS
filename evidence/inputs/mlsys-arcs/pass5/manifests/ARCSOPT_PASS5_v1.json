@@ -1,0 +1,155 @@
+{
+ "id": "arcsopt_pass5_v1",
+ "frozen_at": "2026-11-24T08:15:04+0400",
+ "frozen_before_any_heldout_replay_run_and_any_physical_episode": true,
+ "passes_1_4": "read-only; pass-4 environment, controllers and value models imported unchanged",
+ "evidence_layers": {
+  "physical": "out/phys/physical_*.json",
+  "calibrated_replay": "out/runs/dev, out/runs/heldout, out/phys/replay_*",
+  "synthetic": "traces, Fashion-MNIST partitions, every client defect (also the defects added to FEMNIST); FEMNIST writer heterogeneity is natural"
+ },
+ "regimes": "manifests/REGIMES_v1.json",
+ "heldout_pairs": [
+  [
+   9800,
+   9800
+  ],
+  [
+   9801,
+   9801
+  ],
+  [
+   9802,
+   9802
+  ],
+  [
+   9803,
+   9803
+  ],
+  [
+   9804,
+   9804
+  ],
+  [
+   9805,
+   9805
+  ],
+  [
+   9806,
+   9806
+  ],
+  [
+   9807,
+   9807
+  ],
+  [
+   9808,
+   9808
+  ],
+  [
+   9809,
+   9809
+  ],
+  [
+   9810,
+   9810
+  ],
+  [
+   9811,
+   9811
+  ],
+  [
+   9812,
+   9812
+  ],
+  [
+   9813,
+   9813
+  ],
+  [
+   9814,
+   9814
+  ],
+  [
+   9815,
+   9815
+  ],
+  [
+   9816,
+   9816
+  ],
+  [
+   9817,
+   9817
+  ],
+  [
+   9818,
+   9818
+  ],
+  [
+   9819,
+   9819
+  ]
+ ],
+ "heldout_note": "fresh pairs, never used in passes 1-4 or in any pass-5 development step; oracle on pairs 9800-9809 only (cost)",
+ "validation_set": "DEFAULT IN PASS 5: development-pool positions 4800-4999 (training-file images never given to clients; for FEMNIST, images of writers that are neither clients nor test writers), in development AND held-out runs. '@pool' = pass-4 behaviour (test-file positions 4800-4999 on held-out). '@mis25' = 25% of V labels replaced by a wrong class. '@shift' = V contains classes 0-4 only.",
+ "arms": {
+  "main": "lcval+div = frozen pass-4 value model (sha256 d171e9f193b5c6262f4ae80230fbafb18c99b789f9d102293d9d3a659f4e7251) with the clean validation set",
+  "rule": "rule:excl:2.0+div: selected as the best of four development settings by mean gain over the ten pass-4 regimes (+4.66 pp; lcval+div +6.08 on the same seeds); the same setting was also best on the three FEMNIST development regimes",
+  "all14": "m:all14+div: lcval features, pass-4 fitting procedure, fitted on all 14 Fashion-MNIST regimes (in-family reference)",
+  "lofo": {
+   "uniform": "m:lofo_uniform+div: same fit without the regimes ['quality80', 'skew_quality80', 'noise30', 'skew_noise30']; evaluated only on those regimes",
+   "classdep": "m:lofo_classdep+div: same fit without the regimes ['classdep40', 'skew_classdep40']; evaluated only on those regimes",
+   "feat": "m:lofo_feat+div: same fit without the regimes ['featperm', 'skew_featperm']; evaluated only on those regimes",
+   "dup": "m:lofo_dup+div: same fit without the regimes ['dup', 'skew_dup']; evaluated only on those regimes",
+   "remap": "m:lofo_remap+div: same fit without the regimes ['remap', 'skew_remap']; evaluated only on those regimes"
+  },
+  "prior_work": {
+   "fltrust_agg": "proxy@fltrust: FLTrust aggregation (ReLU-cosine trust score to the server's update on V, norm rescaling, trust-weighted average) with proxy selection",
+   "fltrust_sel": "fltrust: EMA of the FLTrust trust score as the selection signal through the common decoder, FedAvg aggregation",
+   "clipfl": "proxy@clipfl:0.33: ClipFL-style: for 10 rounds the received client models are ranked by accuracy on V, the top half is aggregated, the others collect a noise-candidacy count; then the share 0.33 of clients with the highest candidacy rate is pruned once (0.33 was the better of two development settings)",
+   "no_tuning_note": "FLTrust has no parameter beyond the root dataset; it was not run on development seeds"
+  },
+  "femnist": "lcval+div (frozen Fashion-MNIST model, transfer), m:fem+div (same procedure fitted on FEMNIST development fitting episodes; better on FEMNIST dev: mean +5.37 vs +4.36), the rule, proxy, proxy@nominal; CP-SAT: cpsat:m:fem against Greedy m:fem (no coverage step in either)"
+ },
+ "defect_choice": "'dup' (16 distinct images repeated) is the defect that does not raise local loss (fitting seeds: defective clients have LOWER loss, P(defective higher) = 0.08). 'remap' raises local loss (0.85) and is kept as an additional family never seen by the frozen model.",
+ "contrast_families": {
+  "F1_rival": "lcval+div minus rule in each of the 14 Fashion-MNIST regimes (Holm over 14); explained share = (rule - proxy)/(lcval+div - proxy), ratio of means pooled over the ten pass-4 regimes, and per regime",
+  "F2_lofo": "per left-out regime (12): m:lofo+div minus proxy (Holm over 12) and m:lofo+div minus m:all14+div; retained share per family = (lofo - proxy)/(all14 - proxy) over the family's regimes",
+  "F3_provenance": "lcval+div (clean V) minus lcval+div@pool, pooled over the ten pass-4 regimes: equivalent if the pooled 95% interval lies inside +-1.0 pp; mis25 and shift versus clean V pooled over ordinary, skew, quality80, noise30, classdep40",
+  "F4_prior": "lcval+div minus each prior-work arm in the ten pass-4 regimes and dup, skew_dup (Holm over 36); each prior-work arm minus proxy",
+  "F5_femnist": "proxy minus proxy@nominal (fem_natural); lcval+div, m:fem+div and rule minus proxy in three regimes (Holm over 9); cpsat:m:fem minus m:fem in three regimes",
+  "verdict": "as pass 4, on the difference to the proxy: HELPS if mean >= +1.0 pp and the unadjusted 95% interval is above zero; HURTS if the interval is below zero; otherwise no clear effect. Statements that two arms differ additionally require a Holm-adjusted p < 0.05 within the family.",
+  "pass4_comparison": "lcval+div minus proxy per pass-4 regime is compared with the pass-4 held-out values (different pairs, clean V)"
+ },
+ "physical": "manifests/PHYSICAL_v1.json (sha256 80091090056a02248f8994c923e1e85cbcd3b1e8e13cf47ef573f1fac879161d)",
+ "dev_table": "out/DEV_TABLE.txt (sha256 c2b1442b06d2fb1f2c0c34e4e7baaf983a3982ed71bb66873278cd85371b8a94)",
+ "known_limits": [
+  "episodes are not bitwise reproducible on GPU",
+  "FEMNIST workload is the digit subset (10 classes), one writer per client with about 115 images",
+  "prior-work methods are adaptations to this scheduler setting, not the authors' code"
+ ],
+ "code": {
+  "aopt5/controllers5.py": "ba0aa15f45ebf857c11eb0e74a1fa301e54239eb13eff5b0c8bb2a96a4f1a602",
+  "aopt5/devtable5.py": "5fe091483880503b8953a086abbcff33b0f6fb633e075dd6f9b63d6abadbaf04",
+  "aopt5/fit5.py": "0f441b91eade2a93a8a898bfe8dd9aa4b60ce028169b1f2c36e295facff074d2",
+  "aopt5/get_femnist.py": "5a332100467e0c94ce7f5bdfb47c9ecf11714e7e1e99af7562b36991828522c1",
+  "aopt5/lib5.py": "5a3e73d5b07770b7e8b61e7ce18a23c5905d5d99509bf263ad01da39ebf51731",
+  "aopt5/phys5.py": "6b6d6368e218281ddbba8158fee2036fd2ba29dacde616a13b66eca1cfc7f32d",
+  "aopt5/prep_femnist.py": "f79f032055a81e3f67bd3d0dc7dde8f5330026223ce61d7809b413f3961ae4eb",
+  "aopt5/run5.py": "ff41641a0e37cf440a2f89b236395353fd938930fd345bcce3632a3b128bd0f0",
+  "aopt5/world5.py": "421777c362fa5471356e7e2a8d1b8379c39c70d82096623c6e71ad779a7856d3"
+ },
+ "models": {
+  "out/value_model_all14.pt": "db5f694b98bd128c98aaa1a543eb3594df729817edd0c16a06efc61c8a019624",
+  "out/value_model_fem.pt": "7aa3878c1cab749dae616c2023dbde2557a8f91a435a49af978c7ecaa9409caf",
+  "out/value_model_lofo_classdep.pt": "3d0416837aabecd3ed4c50520973bc69f8bac3bab2dd3a159d7fc4c97d8f15fb",
+  "out/value_model_lofo_dup.pt": "09efe91236d4eb4e8e364293775415d5aa07b040e07479292516df5c1e0cdf87",
+  "out/value_model_lofo_feat.pt": "25a6400b75f0ac36a5938203874f7d222ad6827ce75cc28c47c273dfb9161429",
+  "out/value_model_lofo_remap.pt": "0cae36ff21a22d6c11417e572ee5bac8b817e94e3e277f69a43211da3721fc6e",
+  "out/value_model_lofo_uniform.pt": "db2c5bbf2c4303ca2ac3fb4ba07c93d303525b70eaad5956c78b328bc14a887a"
+ },
+ "regimes_sha256": "c2e05e4621d74d555f87f56f2f67adfcb92fea68d1c5eab9776d21b6c7d989ce",
+ "femnist_npz_sha256": "70f87fce8f0a8fcc50a82f20669e998321e6a7cd1e8c2c38f8711bc2e717f177",
+ "femnist_parquet_sha256": "cdb389c8d41d5facab79a4a8d452724c30d9c629a1c1e0b1e9ae9de2c633522b"
+}

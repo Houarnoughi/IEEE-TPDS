@@ -1,0 +1,202 @@
+{
+ "arms": {
+  "measured": "est:meas:50",
+  "profiled": "est:prof:50",
+  "profile_ewma": "est:pewma:50:a0.7"
+ },
+ "tuned_margin_in_frozen_file": {
+  "measured": 50,
+  "profiled": 50,
+  "profile_ewma": 50
+ },
+ "seeds": [
+  10200,
+  10219
+ ],
+ "partition": "normal (cifarp_ordinary at load levels 0, 1, 2); the correlated stress-test partition is NOT covered by these runs",
+ "cells": {
+  "measured|L0": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2140,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "measured|L1": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2137,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "measured|L2": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2124,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profiled|L0": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2138,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profiled|L1": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2134,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profiled|L2": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2108,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profile_ewma|L0": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2139,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profile_ewma|L1": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2134,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  },
+  "profile_ewma|L2": {
+   "episodes": 20,
+   "selections_pi4": 0,
+   "selections_pi3": 0,
+   "completed_updates_pi4": 0,
+   "completed_updates_pi3": 0,
+   "episodes_with_zero_selections_of_both": 20,
+   "all_selections": 2130,
+   "tiers_with_selections": [
+    "pi5",
+    "ws_cpu",
+    "ws_gpu"
+   ],
+   "data_on_never_selected_clients_pct_mean": 61.319854040468876,
+   "data_pct_min": 51.38291487446234,
+   "data_pct_max": 69.27751519243755,
+   "clients_never_selected_pct_mean": 58.333333333333336,
+   "clients": 24,
+   "clients_pi4_pi3": 14
+  }
+ },
+ "verified_zero_selections": true,
+ "definition": "never selected = zero selections (n_part + n_fail = 0, i.e. no job was assigned, on time or late) in the whole episode; this implies zero completed updates",
+ "denominator": "share of all training samples (sum of n_samples over the 24 clients) that sit on clients with zero selections in the episode; mean over the 20 episodes"
+}

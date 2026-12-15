@@ -1,0 +1,239 @@
+{
+ "id": "arcsopt_pass3_v1",
+ "frozen_at": "2026-11-23T06:56:02+0400",
+ "frozen_before_any_heldout_replay_run": true,
+ "passes_1_2": "read-only; pass-2 environment, controllers and search code are imported unchanged",
+ "evidence_layers": {
+  "physical": "out/phys/physical_*.json (preregistered in manifests/PHYSICAL_v2.json; smoke episode on the smoke seed only)",
+  "calibrated_replay": "everything else",
+  "synthetic": "traces, duty/cooldown coupling, label-noise clients, label-skew partitions"
+ },
+ "regimes": {
+  "ordinary": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "data_regime": "dir03"
+  },
+  "skew": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "data_regime": "skew"
+  },
+  "quality": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "data_regime": "quality"
+  },
+  "skew_quality": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "data_regime": "skew_quality"
+  }
+ },
+ "gates": "manifests/GATES_v1.json (minimum headroom; best-signal rule; planning/RL gate: NOT met on development seeds, so planning and RL are not evaluated on held-out data)",
+ "value_model": {
+  "file": "out/value_model.pt",
+  "sha256": "08c5a033ef8453540ccad5205c082c14c4f96657129ad469fd56ce319275b9e9",
+  "fitted_on": "development episodes, seeds 300-303 (validation 304-305), evaluation half A of the development set; never on held-out seeds or the test set",
+  "info": {
+   "n_train": 11248,
+   "n_val": 5914,
+   "train_seeds": [
+    300,
+    301,
+    302,
+    303
+   ],
+   "val_seeds": [
+    304,
+    305
+   ],
+   "spearman_train": 0.6048632811111889,
+   "spearman_val": 0.36879793718521486,
+   "baseline_spearman_val": {
+    "last_loss": -0.4014233442507977,
+    "sqrt_n": 0.10829806736424705,
+    "age": -0.3006613038791866,
+    "seen": 0.14502538983634902,
+    "agree": -0.10095106548294194,
+    "unorm": -0.08601858400721131,
+    "n_part": 0.2631391106751853,
+    "acc": -0.07498633378000905,
+    "loss_x_agree": -0.02135564863623839
+   },
+   "by_regime_val": {
+    "ordinary": 0.03664467700883049,
+    "quality": 0.3842204572220703,
+    "skew": 0.05876685806853734,
+    "skew_quality": 0.5380797123391572
+   },
+   "mean_target_good": 0.15905611217021942,
+   "mean_target_bad": -0.3889048099517822,
+   "mean_solo_gain_good": -1.2605639896976082,
+   "mean_solo_gain_bad": -0.6513258276781004
+  }
+ },
+ "scoring": "every controller and the oracle are scored on evaluation half B; the oracle selects with half A. Held-out runs use the official test set (halves A/B of its first 10,000 images).",
+ "seeds": {
+  "dev_eval": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ],
+  "value_model_fit": [
+   300,
+   301,
+   302,
+   303,
+   304,
+   305
+  ],
+  "heldout": [
+   [
+    9300,
+    9300
+   ],
+   [
+    9301,
+    9301
+   ],
+   [
+    9302,
+    9302
+   ],
+   [
+    9303,
+    9303
+   ],
+   [
+    9304,
+    9304
+   ],
+   [
+    9305,
+    9305
+   ],
+   [
+    9306,
+    9306
+   ],
+   [
+    9307,
+    9307
+   ],
+   [
+    9308,
+    9308
+   ],
+   [
+    9309,
+    9309
+   ],
+   [
+    9310,
+    9310
+   ],
+   [
+    9311,
+    9311
+   ],
+   [
+    9312,
+    9312
+   ],
+   [
+    9313,
+    9313
+   ],
+   [
+    9314,
+    9314
+   ],
+   [
+    9315,
+    9315
+   ],
+   [
+    9316,
+    9316
+   ],
+   [
+    9317,
+    9317
+   ],
+   [
+    9318,
+    9318
+   ],
+   [
+    9319,
+    9319
+   ]
+  ],
+  "note": "new held-out pairs; none used in passes 1-2"
+ },
+ "track_a": {
+  "arms": [
+   "random_feasible",
+   "greedy_proxy",
+   "greedy_oort",
+   "greedy_agree",
+   "greedy_learned",
+   "cpsat_proxy",
+   "cpsat_learned",
+   "oracle_value"
+  ],
+  "primary": "greedy_learned minus greedy_proxy in the 'quality' regime, AUC on held-out pairs (practical threshold 1.0 pp)",
+  "secondary": [
+   "the same contrast in ordinary, skew and skew_quality",
+   "share of the held-out oracle headroom recovered by each signal: (signal - proxy) / (oracle - proxy)",
+   "search once the signal improves: cpsat_learned - greedy_learned and cpsat_proxy - greedy_proxy, every regime",
+   "greedy_proxy - random_feasible"
+  ],
+  "uncertainty": "paired over 20 held-out pairs, 95% Student-t",
+  "missing_rule": "pair dropped from a contrast if an arm is missing; reported"
+ },
+ "track_b": "manifests/TRACKB_v1.json",
+ "physical": "manifests/PHYSICAL_v2.json",
+ "code": {
+  "aopt3/codec.py": "f827e58df56652a387e86ceda534a76fb5b5a1db6f76f779add1fd75b3789f98",
+  "aopt3/controllers3.py": "2ccfcba13e92fa65052e5f96f951080edc81e997d8c52294e75dbbf61003b67c",
+  "aopt3/fit_value.py": "b08d39771cd1990cba9ee6214d0ce5d8880fe388fa099ea3eec6ee13aed32d41",
+  "aopt3/gate3.py": "136f4204a80c97ac9aa4aacdf5f2984e0545449fd1df98854f74e74f865a89fc",
+  "aopt3/headroom.py": "05cd42c78d5531d7a8bc6c5a0cd787a92683d26667b19697a5edeb06163185f9",
+  "aopt3/phys_client.py": "563a7a442c35814ee13c51ec691ed4c998f7c3508ebbdb37777c18ab438012e7",
+  "aopt3/phys_run.py": "e31d2b714522a65de515e205d8af2bee059e267bffd643c24096900f990fdfd8",
+  "aopt3/signals_dev.py": "5efb2331959d954d332ae8263689a2f7ac37c7f9aa32fd5fac1974715ad4a37f",
+  "aopt3/trackb3.py": "fd14433d6d538d7ca2748dbcdf34ef61de7da4a3405955386970d67b61701af8",
+  "aopt3/world3.py": "885be3c897fd5a95d6a7bdb82a599daa2cb7f7091f477e3b45b2fcca9c465a09"
+ },
+ "imported_pass2": {
+  "../pass2/aopt2/world2.py": "72c6b351a81828842655dd1bed0fb6bf2693f6be71c3106fa85fabb2ccb92e1a",
+  "../pass2/aopt2/controllers2.py": "53059b889cd93676a4c56112ee7362e713890bbe924f7605f1b294d577641035",
+  "../pass2/aopt2/search2.py": "06457490f4dd133da1d3a36e283c251d282dbae62418340e72f760e2e218a370"
+ },
+ "cost_table_sha256": "8c7dbbea6f37f384f29c06b6edc64fa5849aa3ad942c34a1da83f02349e761a6"
+}

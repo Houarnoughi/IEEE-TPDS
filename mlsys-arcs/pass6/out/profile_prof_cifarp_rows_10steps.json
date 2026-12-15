@@ -1,0 +1,156 @@
+[
+ {
+  "device": "pi5",
+  "profile": "INT4",
+  "rate_mbps": 8.0,
+  "completion_s": 31.641728796996176,
+  "train_s": 17.804557769093663,
+  "encode_s": 0.104574,
+  "frame_bytes": 5587220,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.10498046875
+ },
+ {
+  "device": "pi5",
+  "profile": "INT4",
+  "rate_mbps": 8.0,
+  "completion_s": 30.263947756029665,
+  "train_s": 18.690851035993546,
+  "encode_s": 0.108252,
+  "frame_bytes": 5587225,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.173828125
+ },
+ {
+  "device": "pi5",
+  "profile": "INT8",
+  "rate_mbps": 8.0,
+  "completion_s": 36.22151853097603,
+  "train_s": 18.841325188986957,
+  "encode_s": 0.087324,
+  "frame_bytes": 11173252,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.16796875
+ },
+ {
+  "device": "pi5",
+  "profile": "INT4",
+  "rate_mbps": 4.0,
+  "completion_s": 36.50197460921481,
+  "train_s": 18.876204719999805,
+  "encode_s": 0.106144,
+  "frame_bytes": 5587218,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.1513671875
+ },
+ {
+  "device": "pi5",
+  "profile": "INT8",
+  "rate_mbps": 4.0,
+  "completion_s": 47.63418025197461,
+  "train_s": 19.173981874948367,
+  "encode_s": 0.079411,
+  "frame_bytes": 11173242,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.1064453125
+ },
+ {
+  "device": "pi5",
+  "profile": "FP32",
+  "rate_mbps": null,
+  "completion_s": 29.10727919312194,
+  "train_s": 19.046129218069836,
+  "encode_s": 0.066954,
+  "frame_bytes": 44688880,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.2939453125
+ },
+ {
+  "device": "pi4",
+  "profile": "INT4",
+  "rate_mbps": 8.0,
+  "completion_s": 87.23401962779462,
+  "train_s": 75.59147802507505,
+  "encode_s": 0.294093,
+  "frame_bytes": 5587217,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.7861328125
+ },
+ {
+  "device": "pi4",
+  "profile": "INT4",
+  "rate_mbps": 8.0,
+  "completion_s": 90.23303948668763,
+  "train_s": 75.49732412607409,
+  "encode_s": 0.28205,
+  "frame_bytes": 5587207,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.95556640625
+ },
+ {
+  "device": "pi4",
+  "profile": "INT8",
+  "rate_mbps": 8.0,
+  "completion_s": 93.38906798418611,
+  "train_s": 75.71477573504671,
+  "encode_s": 0.262369,
+  "frame_bytes": 11173250,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.8017578125
+ },
+ {
+  "device": "pi4",
+  "profile": "INT4",
+  "rate_mbps": 4.0,
+  "completion_s": 94.21219946304336,
+  "train_s": 75.75023073912598,
+  "encode_s": 0.282353,
+  "frame_bytes": 5587212,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.958984375
+ },
+ {
+  "device": "pi4",
+  "profile": "INT8",
+  "rate_mbps": 4.0,
+  "completion_s": 106.23110471991822,
+  "train_s": 75.72584296995774,
+  "encode_s": 0.279607,
+  "frame_bytes": 11173242,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.900390625
+ },
+ {
+  "device": "pi4",
+  "profile": "FP32",
+  "rate_mbps": null,
+  "completion_s": 88.38898467086256,
+  "train_s": 75.61089282808825,
+  "encode_s": 0.457119,
+  "frame_bytes": 44688879,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.224609375
+ },
+ {
+  "device": "pi3",
+  "profile": "INT4",
+  "rate_mbps": 8.0,
+  "completion_s": 145.368143518921,
+  "train_s": 126.63148009800352,
+  "encode_s": 0.622963,
+  "frame_bytes": 5587224,
+  "governor": "performance performance performance performance",
+  "loadavg": 9.1923828125
+ },
+ {
+  "device": "pi3",
+  "profile": "INT4",
+  "rate_mbps": 4.0,
+  "completion_s": 148.6878963103518,
+  "train_s": 129.325423064176,
+  "encode_s": 0.787101,
+  "frame_bytes": 5587216,
+  "governor": "performance performance performance performance",
+  "loadavg": 8.587890625
+ }
+]

@@ -1,0 +1,146 @@
+{
+ "id": "REGIMES_posthoc_load",
+ "note": "POST HOC load dose-response (2026-11-25): the regimes 'ordinary' and 'cifarp_ordinary' of REGIMES_v1 with the background-load process scaled by 0, 0.5, 1.5, 2 (scale 1 = the frozen regimes)",
+ "regimes": {
+  "ordinary_L0": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "load_scale": 0.0
+  },
+  "ordinary_L05": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "load_scale": 0.5
+  },
+  "ordinary_L15": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "load_scale": 1.5
+  },
+  "ordinary_L20": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "load_scale": 2.0
+  },
+  "cifarp_ordinary_L0": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "load_scale": 0.0
+  },
+  "cifarp_ordinary_L05": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "load_scale": 0.5
+  },
+  "cifarp_ordinary_L15": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "load_scale": 1.5
+  },
+  "cifarp_ordinary_L20": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "load_scale": 2.0
+  }
+ }
+}

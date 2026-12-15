@@ -1,0 +1,57 @@
+{
+ "regime": "cifarp_ordinary",
+ "deadline_s": 90.0,
+ "seeds": [
+  10200,
+  10219
+ ],
+ "rounds_per_seed": 40,
+ "tiers": {
+  "pi3": {
+   "slots": 4800,
+   "available": 0.8325,
+   "FP32": 0.0,
+   "INT8": 0.01125,
+   "INT4": 0.050625,
+   "int4_completion_median_s": 120.53900228966208,
+   "int4_completion_p10_s": 93.77039024429361
+  },
+  "pi5": {
+   "slots": 4800,
+   "available": 0.8302083333333333,
+   "FP32": 0.6170833333333333,
+   "INT8": 0.8285416666666666,
+   "INT4": 0.8302083333333333,
+   "int4_completion_median_s": 25.990586936062897,
+   "int4_completion_p10_s": 20.474891575851032
+  },
+  "ws_gpu": {
+   "slots": 1600,
+   "available": 0.82625,
+   "FP32": 0.82625,
+   "INT8": 0.82625,
+   "INT4": 0.82625,
+   "int4_completion_median_s": 1.6821795002594575,
+   "int4_completion_p10_s": 1.472263612757623
+  },
+  "pi4": {
+   "slots": 6400,
+   "available": 0.8115625,
+   "FP32": 0.02546875,
+   "INT8": 0.39546875,
+   "INT4": 0.59765625,
+   "int4_completion_median_s": 77.61661901755019,
+   "int4_completion_p10_s": 59.26517953918173
+  },
+  "ws_cpu": {
+   "slots": 1600,
+   "available": 0.820625,
+   "FP32": 0.820625,
+   "INT8": 0.820625,
+   "INT4": 0.820625,
+   "int4_completion_median_s": 3.846928075506616,
+   "int4_completion_p10_s": 3.5435697788835103
+  }
+ },
+ "degenerate_tiers": []
+}

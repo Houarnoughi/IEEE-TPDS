@@ -1,0 +1,6 @@
+{"id": "pass3_regimes_v1", "base": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 120.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "K": 6},
+ "regimes": {"ordinary": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 120.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "K": 6, "data_regime": "dir03"},
+             "skew": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 120.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "K": 6, "data_regime": "skew"},
+             "quality": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 120.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "K": 6, "data_regime": "quality"},
+             "skew_quality": {"model": "cnn", "deadline_s": 4.0, "time_budget_s": 120.0, "byte_cap": 12e6, "round_bytes": 1.5e6, "K": 6, "data_regime": "skew_quality"}},
+ "note": "ordinary = pass-2 CNN regime (Dirichlet 0.3). skew = 2 label shards per client. quality = Dirichlet 0.3 with one third of clients having 80% random labels. skew_quality = both."}

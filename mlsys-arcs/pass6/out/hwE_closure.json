@@ -1,0 +1,97 @@
+{
+ "id": "hwE_closure",
+ "addendum": "manifests/PHYSICAL_addendum_E_tight3.json (unchanged)",
+ "addendum_sha256": "a078d46463e7356867ade1ae4de7cbf7574b832ac0ed2b2ab6fd39bc26747a9f",
+ "status": "CLOSED AS INCOMPLETE under the addendum's failure rule (user decision, 2026-11-27): not resumed, not retried, the single completed seed is not pooled with any other run and no effect is inferred from it",
+ "completed_episodes": [
+  {
+   "file": "out/phys/physical_tight3_est_bench_5_ep0.json",
+   "arm": "est:bench:5",
+   "seed": 20601,
+   "taa": 37.82922277306024,
+   "failures": 7,
+   "successes": 53,
+   "rounds": 13
+  },
+  {
+   "file": "out/phys/physical_tight3_est_meas_50_ep0.json",
+   "arm": "est:meas:50",
+   "seed": 20601,
+   "taa": 60.0503522713933,
+   "failures": 0,
+   "successes": 107,
+   "rounds": 60
+  },
+  {
+   "file": "out/phys/physical_tight3_est_pewma_50_a0.7_ep0.json",
+   "arm": "est:pewma:50:a0.7",
+   "seed": 20601,
+   "taa": 57.40306496936102,
+   "failures": 0,
+   "successes": 107,
+   "rounds": 60
+  }
+ ],
+ "completed_seeds": 1,
+ "planned_seeds": 8,
+ "interrupted_episode": {
+  "arm": "est:bench:5",
+  "episode": 1,
+  "partial_log": "out/phys_partial/physical_tight3_est_bench_5_ep1_1795714843.jsonl",
+  "rounds_logged": 9,
+  "stopped_at": "2026-11-26T21:56 +04",
+  "error": "ssh to pi4 timed out during the per-round tc call; no ping afterwards"
+ },
+ "pi4_last_telemetry_observations": [
+  {
+   "round": 6,
+   "temp_c": 69.1,
+   "arm_clock_hz": 1500345728,
+   "throttled": "0x80000",
+   "cpu0_khz": 1500000,
+   "loadavg_1m": 2.56,
+   "loadavg_5m": 2.9,
+   "mem_available_mb": 913.0078125,
+   "swap_used_mb": 5.515625,
+   "busy_loop_processes": 4
+  },
+  {
+   "round": 7,
+   "temp_c": 80.8,
+   "arm_clock_hz": 1500345728,
+   "throttled": "0x80000",
+   "cpu0_khz": 1500000,
+   "loadavg_1m": 5.35,
+   "loadavg_5m": 3.91,
+   "mem_available_mb": 908.20703125,
+   "swap_used_mb": 5.515625,
+   "busy_loop_processes": 4
+  },
+  {
+   "round": 8,
+   "temp_c": 81.8,
+   "arm_clock_hz": 1500345728,
+   "throttled": "0x80000",
+   "cpu0_khz": 1500000,
+   "loadavg_1m": 5.96,
+   "loadavg_5m": 4.75,
+   "mem_available_mb": 897.71875,
+   "swap_used_mb": 5.515625,
+   "busy_loop_processes": 4
+  }
+ ],
+ "pi4_cause": "unknown (not determined; the observations above are not a diagnosis)",
+ "partial_logs": [
+  "out/phys_partial/physical_tight3_est_bench_5_ep0_1795712410.jsonl",
+  "out/phys_partial/physical_tight3_est_bench_5_ep1_1795714843.jsonl",
+  "out/phys_partial/physical_tight3_est_meas_50_ep0_1795711351.jsonl",
+  "out/phys_partial/physical_tight3_est_pewma_50_a0.7_ep0_1795713752.jsonl"
+ ],
+ "log": "logs/hwE.log",
+ "restore_status": {
+  "pi5": "restored and verified 2026-11-26 21:58 and 22:40: qdisc, governor, sysctl match; no load processes; power save on",
+  "pi3": "restored and verified 2026-11-26 22:40: qdisc, governor, sysctl match; no load processes; power save on",
+  "pi4": "RESTORED AND VERIFIED 2026-11-27 12:52 +04 after an onsite power cycle: reachable (uptime 10 min); 0 load processes (stale hog.pid file removed); restore_verify.py: qdisc, governor, sysctl match the saved state; Wi-Fi power save on. Before that: unreachable from 2026-11-26 21:56."
+ },
+ "written": "2026-11-27T00:21:59+04:00"
+}

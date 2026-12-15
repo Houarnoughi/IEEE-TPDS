@@ -1,0 +1,34 @@
+# Python build and tool caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Virtual environments
+.venv/
+venv/
+# Editors and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+# Run outputs, scratch runs and data that are not part of the release
+mlsys-arcs/*/out/runs/
+mlsys-arcs/*/out/rl/
+mlsys-arcs/pass6/out/runs/dryrun_*/
+mlsys-arcs/pass6/out/runs/detcheck_*/
+mlsys-arcs/pass5/data/
+mlsys-arcs/pass6/external/
+*.pth
+*.pt
+*.npz
+# Regeneration outputs
+arcs_regen*/
+# Machine logs (keep the command lists and the one calibration log the evidence path documents)
+mlsys-arcs/*/logs/*.log
+!mlsys-arcs/pass6/logs/postphys.log

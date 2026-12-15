@@ -1,0 +1,65 @@
+{
+ "id": "arcsopt_pass6_v1_partA",
+ "frozen_at": "2026-11-24T16:30:23+0400",
+ "frozen_before_any_run_listed_here": true,
+ "passes_1_5": "read-only; no frozen result is changed. New numbers are reported next to the frozen ones.",
+ "rules": "paired differences over held-out pairs, 95% Student-t intervals, Holm correction inside each family, verdict rule of passes 4-5 (HELPS: mean >= +1.0 pp and interval above zero; HURTS: interval below zero)",
+ "family_A": {
+  "question": "do the receding-horizon planner, the oracle planner and PPO add anything on HELD-OUT pairs (passes 2-3 tested them on development seeds only, because the frozen gate failed)?",
+  "environment": "pass-2 environment and controllers, imported unchanged (aopt6/run6a.py); pass-2 held-out pairs 9200-9219, whose Greedy and CP-SAT outcomes were already seen in pass 2; planner, oracle planner and PPO have never been run on them",
+  "regimes": [
+   "cnn_ordinary",
+   "duty_A",
+   "duty_B",
+   "duty_C"
+  ],
+  "arms_all": [
+   "static_tier",
+   "random_feasible",
+   "greedy_simple",
+   "greedy_measured",
+   "cpsat_1round",
+   "planner_H6",
+   "oracle_planner_H6"
+  ],
+  "arms_ppo": {
+   "regimes": [
+    "duty_A",
+    "cnn_ordinary"
+   ],
+   "arms": [
+    "ppo_long",
+    "ppo_myopic"
+   ],
+   "note": "frozen pass-2 policies trained in duty_A (30,000 steps each); cnn_ordinary is a transfer test"
+  },
+  "contrasts": "planner_H6, oracle_planner_H6 and cpsat_1round minus greedy_measured in 4 regimes (12), ppo_long and ppo_myopic minus greedy_measured in 2 regimes (4): Holm over 16",
+  "expectation_written_before_running": "development gates predict no gain; any HELPS verdict would overturn the paper's claim for that layer",
+  "also": "these instrumented reruns provide the systems metrics of the pass-2 layers (round time, miss rate, wasted bytes, time to 70% accuracy, decision time)"
+ },
+ "headroom_20": {
+  "what": "hindsight oracle (frozen pass-4 / pass-5 code) on the 10 held-out pairs per regime that passes 4-5 skipped (9610-9619 in the ten pass-4 regimes; 9810-9819 in dup, skew_dup, remap, skew_remap and the three FEMNIST regimes)",
+  "reported": "headroom and recovered shares on all 20 pairs next to the frozen 10-pair values; share = mean(arm - proxy) / mean(oracle - proxy) on the same pairs"
+ },
+ "family_F": {
+  "question": "how much headroom does a signal recover that needs no server validation set and no inspection of individual updates?",
+  "signal": "rule:excl:2.0 WITHOUT the class-coverage step: it uses only the mean local loss each client reports (the coverage step is excluded because it infers label distributions from individual updates). No parameter is tuned in pass 6: the setting is the frozen pass-5 one.",
+  "pairs": "pass-5 held-out pairs 9800-9819, all 14 Fashion-MNIST regimes and the 3 FEMNIST regimes; the proxy is rerun in the pass-6 environment for pairing and compared with the frozen pass-5 proxy runs as a consistency check",
+  "contrasts": "rule minus proxy per regime (Holm over 17), pooled over the ten pass-4 regimes; share of the 20-pair headroom; difference to the frozen pass-5 rule+coverage and lcval+div results on the same pairs"
+ },
+ "systems_reruns": {
+  "what": "instrumented reruns (same seeds, same frozen controllers) of random, rule:excl:2.0+div, fltrust and lcval+div in ordinary, noise30 and quality80 on pairs 9800-9819, only to obtain per-round systems metrics; accuracy claims keep the frozen pass-5 values"
+ },
+ "not_in_this_part": "families B (Oort with safeguards), C (scale), D (CIFAR-10 / ResNet-18) and E (physical) are frozen in part B after their development runs",
+ "code": {
+  "aopt6/bench_board.py": "c5b5f2d0104ae17021f57ecd7459058e988b82f0cfd0d87251f99589fe8f2ea5",
+  "aopt6/controllers6.py": "a2b650f72f9d8435a0629eae06bf450a445a51256eae255d8f488fd656f35811",
+  "aopt6/lib6.py": "c31a017ae951734ad16301dac29fe4739b1326ea28518f74b0d4bdb1b334b128",
+  "aopt6/nets6.py": "5f24298951f2328004e5748327924821d027e3ec4f80020a56359a30b59b3a20",
+  "aopt6/run6.py": "539454e940bdfd492b1b50b8b9964ae3bbc648f3900d7527975248b52b046589",
+  "aopt6/run6a.py": "551837524d0b643ebb8aba555a4260157fb5e31e467cfb45dfe6c72d86e5483a",
+  "aopt6/run6h.py": "13adb1c77abdbccd18405b0369887037819999ca828480af59bfff6d9673a335",
+  "aopt6/world6.py": "8938df2ff3eebd6729b47208d220f8ac9abf8634a90b4fcb29811e8230f8e8b8"
+ },
+ "regimes_sha256": "8459a583097ee1734aaf7bea7c642caf10d8c2f36b8878909dd9c003b3985c72"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "REGIMES_posthoc_skew",
+ "note": "POST HOC speed-data correlation (2026-11-26): regime 'ordinary' where 90% of the samples of two classes (chosen per seed) held by the other clients are moved to the RPi 3B+-class clients; cifarp_tierskew: the same for the ResNet-18 regime (added 2026-11-26)",
+ "regimes": {
+  "ordinary_tierskew": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "speed_skew": 0.9
+  },
+  "ordinary_tierskew_L0": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none",
+   "target": 0.7,
+   "speed_skew": 0.9,
+   "load_scale": 0.0
+  },
+  "cifarp_tierskew": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "speed_skew": 0.9
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "schema": "values recorded from experiment code and from one calibration log; no source line and no log line is stored",
+ "recorded": "2026-11-30",
+ "verification": "each value below was extracted from the original file with the generator's own regular expression (research tree, read-only); the generator copy rebuilds a minimal text from these values and applies the same expressions; the regenerated outputs are byte-identical to experiments@a9600d7",
+ "entries": {
+  "pass2/aopt2/controllers2.py": {
+   "source_sha256": "53059b889cd93676a4c56112ee7362e713890bbe924f7605f1b294d577641035",
+   "what": "default value weights and profile discounts (DEFAULT_W)",
+   "pairs": [
+    [
+     "w_b",
+     "0.0"
+    ],
+    [
+     "w_r",
+     "0.30"
+    ],
+    [
+     "w_d",
+     "0.50"
+    ],
+    [
+     "q8",
+     "0.97"
+    ],
+    [
+     "q4",
+     "0.70"
+    ],
+    [
+     "w_leave",
+     "0.0"
+    ]
+   ],
+   "used_by": [
+    "make_numbers_lit.py:48",
+    "make_numbers_rev.py:79",
+    "make_numbers_rev.py:177"
+   ]
+  },
+  "pass1/aopt/world.py": {
+   "source_sha256": "5b021d3066d7a2976df07fd429639582db4b77230c1d00f1e209b8a00b6aa279",
+   "what": "numeric defaults of the simulator configuration (DEFAULT), in source order, as captured by the generator; background-load model constants",
+   "pairs": [
+    [
+     "n_clients",
+     "24"
+    ],
+    [
+     "ws_gpu",
+     "2"
+    ],
+    [
+     "ws_cpu",
+     "2"
+    ],
+    [
+     "pi5",
+     "6"
+    ],
+    [
+     "pi4",
+     "8"
+    ],
+    [
+     "pi3",
+     "6"
+    ],
+    [
+     "K",
+     "6"
+    ],
+    [
+     "deadline_s",
+     "5.0"
+    ],
+    [
+     "round_bytes",
+     "3.0e6"
+    ],
+    [
+     "time_budget_s",
+     "100.0"
+    ],
+    [
+     "byte_cap",
+     "25.0e6"
+    ],
+    [
+     "max_rounds",
+     "60"
+    ],
+    [
+     "idle_tick_s",
+     "1.0"
+    ],
+    [
+     "local_steps",
+     "50"
+    ],
+    [
+     "batch",
+     "32"
+    ],
+    [
+     "lr",
+     "0.05"
+    ],
+    [
+     "dirichlet",
+     "0.3"
+    ],
+    [
+     "overhead_ratio",
+     "1.044"
+    ],
+    [
+     "ws_gpu",
+     "20.0"
+    ],
+    [
+     "ws_cpu",
+     "20.0"
+    ],
+    [
+     "pi5",
+     "3.0"
+    ],
+    [
+     "pi4",
+     "2.0"
+    ],
+    [
+     "pi3",
+     "1.2"
+    ],
+    [
+     "bw_rho",
+     "0.8"
+    ],
+    [
+     "bw_sigma",
+     "0.6"
+    ],
+    [
+     "load_rho",
+     "0.8"
+    ],
+    [
+     "load_sigma",
+     "0.35"
+    ],
+    [
+     "p_on_on",
+     "0.92"
+    ],
+    [
+     "p_off_off",
+     "0.6"
+    ],
+    [
+     "compute_noise",
+     "0.05"
+    ],
+    [
+     "telemetry_noise",
+     "0.10"
+    ],
+    [
+     "token_cap",
+     "2"
+    ],
+    [
+     "token_regen",
+     "5"
+    ],
+    [
+     "eval_n",
+     "10000"
+    ]
+   ],
+   "used_by": [
+    "make_numbers_rev.py:177",
+    "make_numbers_rev.py:84"
+   ],
+   "load_sigma_first": "0.35",
+   "load_rho_first": "0.8",
+   "load_scale_edge": "2.0",
+   "load_scale_server": "0.3"
+  },
+  "pass2/aopt2/world2.py": {
+   "source_sha256": "72c6b351a81828842655dd1bed0fb6bf2693f6be71c3106fa85fabb2ccb92e1a",
+   "what": "numeric defaults of the simulator configuration (DEFAULT), in source order, as captured by the generator",
+   "pairs": [
+    [
+     "n_clients",
+     "24"
+    ],
+    [
+     "ws_gpu",
+     "2"
+    ],
+    [
+     "ws_cpu",
+     "2"
+    ],
+    [
+     "pi5",
+     "6"
+    ],
+    [
+     "pi4",
+     "8"
+    ],
+    [
+     "pi3",
+     "6"
+    ],
+    [
+     "K",
+     "6"
+    ],
+    [
+     "deadline_s",
+     "3.0"
+    ],
+    [
+     "round_bytes",
+     "1.5e6"
+    ],
+    [
+     "time_budget_s",
+     "90.0"
+    ],
+    [
+     "byte_cap",
+     "12.0e6"
+    ],
+    [
+     "max_rounds",
+     "60"
+    ],
+    [
+     "idle_tick_s",
+     "1.0"
+    ],
+    [
+     "batch",
+     "32"
+    ],
+    [
+     "lr",
+     "0.05"
+    ],
+    [
+     "dirichlet",
+     "0.3"
+    ],
+    [
+     "ws_gpu",
+     "20.0"
+    ],
+    [
+     "ws_cpu",
+     "20.0"
+    ],
+    [
+     "pi5",
+     "3.0"
+    ],
+    [
+     "pi4",
+     "2.0"
+    ],
+    [
+     "pi3",
+     "1.2"
+    ],
+    [
+     "bw_rho",
+     "0.8"
+    ],
+    [
+     "bw_sigma",
+     "0.6"
+    ],
+    [
+     "load_rho",
+     "0.8"
+    ],
+    [
+     "load_sigma",
+     "0.35"
+    ],
+    [
+     "p_on_on",
+     "0.92"
+    ],
+    [
+     "p_off_off",
+     "0.6"
+    ],
+    [
+     "compute_noise",
+     "0.05"
+    ],
+    [
+     "telemetry_noise",
+     "0.10"
+    ],
+    [
+     "eval_n",
+     "10000"
+    ],
+    [
+     "cooldown",
+     "4"
+    ],
+    [
+     "duty_dropout",
+     "0.05"
+    ],
+    [
+     "target_acc",
+     "0.75"
+    ]
+   ],
+   "used_by": [
+    "make_numbers_rev.py:177",
+    "make_numbers_lit.py:51"
+   ],
+   "dirichlet_first": "0.3"
+  },
+  "pass1/run_ppo.sh": {
+   "source_sha256": "002f571f96acb55828a931e4ef512348415090b4a0871326fe22d382d4f65453",
+   "what": "PPO discount passed on the launch line",
+   "ppo_gamma": "0.99",
+   "used_by": [
+    "make_numbers_lit.py:52"
+   ]
+  },
+  "pass5/aopt5/controllers5.py": {
+   "source_sha256": "ba0aa15f45ebf857c11eb0e74a1fa301e54239eb13eff5b0c8bb2a96a4f1a602",
+   "what": "multiplier the loss rule applies to flagged clients",
+   "rule_multiplier": "0.05",
+   "first_alternative_matches": false,
+   "used_by": [
+    "make_numbers_lit.py:55"
+   ]
+  },
+  "pass6/aopt6/controllers6.py": {
+   "source_sha256": "23d3e19f9cc8c2f5800eb095d4ab6c937f09e5d0089d4c76f183b72176340a83",
+   "what": "Oort over-commit factor (default argument of Oort.__init__, line 20; stored line 21; used line 41); same in all six withheld copies",
+   "overcommit": "1.3",
+   "used_by": [
+    "make_numbers_lit.py:53"
+   ]
+  },
+  "pass6/logs/postphys.log": {
+   "source_sha256": "4ef6b69301ad347aee23cf02ab3859e4f2bd51621e164330b8a86279db8e28f2",
+   "what": "training time (s) of the CNN calibration job on RPi 5 and RPi 4B under the performance governor (first value) and the ondemand governor (second value); the generator uses the first two matches per board",
+   "matches_in_log": {
+    "pi5": 2,
+    "pi4": 2
+   },
+   "order_of_first_match": [
+    "pi5",
+    "pi4"
+   ],
+   "first_two_train_s": {
+    "pi5": [
+     "0.396",
+     "0.400"
+    ],
+    "pi4": [
+     "1.209",
+     "1.225"
+    ]
+   },
+   "used_by": [
+    "make_numbers_lit.py:94-97"
+   ]
+  }
+ }
+}

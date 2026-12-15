@@ -1,0 +1,78 @@
+{
+ "id": "REGIMES_posthoc_cifar10n",
+ "note": "POST HOC regimes (2026-11-25): CIFAR-10N human annotation noise with the cifarp_ordinary setup of REGIMES_v1; not part of the frozen manifests",
+ "regimes": {
+  "cifarn_aggre": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "human_labels": "aggre",
+   "human_scope": "all"
+  },
+  "cifarn_worst": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "human_labels": "worse",
+   "human_scope": "all"
+  },
+  "cifarn_worst3": {
+   "model": "resnet18p",
+   "lr": 0.01,
+   "deadline_s": 90.0,
+   "time_budget_s": 1200.0,
+   "byte_cap": 600000000.0,
+   "round_bytes": 40000000.0,
+   "K": 6,
+   "max_rounds": 60,
+   "partition": "dir03",
+   "bw_median": {
+    "ws_gpu": 100.0,
+    "ws_cpu": 100.0,
+    "pi5": 8.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "oracle_pool": 12,
+   "oracle_n": 1000,
+   "target": 0.6,
+   "defect": "none",
+   "human_labels": "worse",
+   "human_scope": "third"
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "PHYSICAL_v1_completion",
+ "frozen_at": "2026-11-25T12:25:23+04:00",
+ "purpose": "Completion of the preregistered experiment cifar_cost of PHYSICAL_v1 (measured minus nominal cost estimates, CIFAR-10 / pretrained ResNet-18, 4 paired seeds). Requested by the user on 2026-11-25 after the Pi 3B+ was power-cycled and passed a memory test. Frozen before any of the episodes below is run.",
+ "parent": {
+  "file": "manifests/PHYSICAL_v1.json",
+  "sha256": "f6fcc21a4c78e224290910b428b6f8cba7bbb8696976103ad6b5522b7a70f1c1"
+ },
+ "unchanged": "experiment definition, setup ctl_cifar (all three uplinks shaped from the preregistered schedule, governor performance, server-host clients pinned), episode seeds 10161-10164, arms, metric, contrast and analysis: exactly as in PHYSICAL_v1",
+ "episodes_to_run": [
+  [
+   "physical",
+   "cifar_cost",
+   "proxy@nominal",
+   2
+  ],
+  [
+   "physical",
+   "cifar_cost",
+   "proxy@nominal",
+   3
+  ],
+  [
+   "physical",
+   "cifar_cost",
+   "proxy",
+   3
+  ]
+ ],
+ "order": "episode 2: proxy@nominal (its partner 'proxy' episode 2 completed on 2026-11-25 03:44 and is kept); episode 3: proxy@nominal then proxy, the preregistered alternation",
+ "already_completed": [
+  "proxy ep0",
+  "proxy@nominal ep0",
+  "proxy@nominal ep1",
+  "proxy ep1",
+  "proxy ep2"
+ ],
+ "differences_from_the_first_run": [
+  "runner aopt6/phys6.py now appends a record after every round to out/phys_partial/*.jsonl (no change to scheduling, shaping or scoring); tested with one small-model smoke episode",
+  "world6.py and controllers6.py gained default-off options since the first run (mini-batch redraw index; post hoc cost estimators); the code path of the two arms is unchanged",
+  "the Pi 3B+ was power-cycled; its persistent journal is now enabled (by the user)",
+  "episode 2 pairs a 'proxy' episode of the night of 2026-11-25 with a 'proxy@nominal' episode run about 9 hours later",
+  "concurrent replay jobs are confined to cores 0,1,4,5 and GPU 1, as preregistered, but they are different jobs (post hoc redraw and factorial runs)"
+ ],
+ "wifi_power_save": "on on all three boards, as in every pass",
+ "failure_rule": "If a board stops answering: keep the partial per-round records, stop the episode, check the boards by ping; retry that episode at most once, and only if every board answers; otherwise stop and report. No more than one retry in the whole run.",
+ "reporting": "The contrast is reported on the completed pairs with the number of pairs; if fewer than 4 pairs complete it stays 'partial'. The replay predictions of the four pairs are the frozen files of the first run.",
+ "code_sha256": {
+  "aopt6/phys6.py": "bc21ba7bee3ec9f7fc60a2cb25103788d81c6f305e3fc1bc435949ff6c489408",
+  "aopt6/phys_client6.py": "2ffea036ac626a02476b692ac9350b11d39157c75330f495a833d9ba12672a79",
+  "aopt6/world6.py": "18bfa0c7423a1d566463d0d111bafd297b8840aeece124f17baece5ebda48d9d",
+  "aopt6/controllers6.py": "4f529a3a91de21ca04b2da099b79d67bc24afa3021d6441c6814b376836390b9",
+  "aopt6/nets6.py": "d37067307934be0451f6d3b64088088da6b5db0579854e9f4e02dc553a16e879",
+  "aopt6/board.py": "6db22925f3fa7a79eb3971c428e829abe925aea2ef32fcdf4050353da645ab7a",
+  "out/cost_table6.json": "47358753913eebe566ce78d7c290ba3432451da5e6084819819304aa962d46a1",
+  "out/phys_cal_ctl_cifar.json": "aef2399ef30cae5af491899d1cd01dc7e12e666f0efb2a897295f0d93ac2decf"
+ }
+}

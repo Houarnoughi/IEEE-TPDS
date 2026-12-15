@@ -1,0 +1,320 @@
+{
+ "id": "PHYSICAL_tight_dev",
+ "note": "development candidates (replay only) for the deadline-tight hardware check; not a preregistration",
+ "setups": {
+  "tight_d90_s1": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 90.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0,
+   "load": {
+    "boards": [
+     "pi5",
+     "pi4",
+     "pi3"
+    ],
+    "levels": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "sigma": 0.35,
+    "rho": 0.8,
+    "scale": 1.0
+   }
+  },
+  "tight_d90_s2": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 90.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0,
+   "load": {
+    "boards": [
+     "pi5",
+     "pi4",
+     "pi3"
+    ],
+    "levels": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "sigma": 0.35,
+    "rho": 0.8,
+    "scale": 2.0
+   }
+  },
+  "tight_d105_s1": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 105.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0,
+   "load": {
+    "boards": [
+     "pi5",
+     "pi4",
+     "pi3"
+    ],
+    "levels": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "sigma": 0.35,
+    "rho": 0.8,
+    "scale": 1.0
+   }
+  },
+  "tight_d105_s2": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 105.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0,
+   "load": {
+    "boards": [
+     "pi5",
+     "pi4",
+     "pi3"
+    ],
+    "levels": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "sigma": 0.35,
+    "rho": 0.8,
+    "scale": 2.0
+   }
+  }
+ },
+ "experiments": {
+  "dev_tight_d90_s1": {
+   "setup": "tight_d90_s1",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    20201,
+    20202,
+    20203,
+    20204,
+    20205,
+    20206
+   ],
+   "primary": "DEVELOPMENT candidates for the deadline-tight hardware check (replay only)"
+  },
+  "dev_tight_d90_s2": {
+   "setup": "tight_d90_s2",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    20201,
+    20202,
+    20203,
+    20204,
+    20205,
+    20206
+   ],
+   "primary": "DEVELOPMENT candidates for the deadline-tight hardware check (replay only)"
+  },
+  "dev_tight_d105_s1": {
+   "setup": "tight_d105_s1",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    20201,
+    20202,
+    20203,
+    20204,
+    20205,
+    20206
+   ],
+   "primary": "DEVELOPMENT candidates for the deadline-tight hardware check (replay only)"
+  },
+  "dev_tight_d105_s2": {
+   "setup": "tight_d105_s2",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    20201,
+    20202,
+    20203,
+    20204,
+    20205,
+    20206
+   ],
+   "primary": "DEVELOPMENT candidates for the deadline-tight hardware check (replay only)"
+  }
+ }
+}

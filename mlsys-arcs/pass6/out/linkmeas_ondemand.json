@@ -1,0 +1,227 @@
+{
+ "pi5": {
+  "unshaped": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.023,
+    "rtt_avg_ms": 9.769,
+    "rtt_max_ms": 74.154,
+    "rtt_mdev_ms": 11.823
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.271,
+    "rtt_avg_ms": 8.601,
+    "rtt_max_ms": 84.319,
+    "rtt_mdev_ms": 10.25
+   },
+   "ssh_setup_s": 0.6038414128124714,
+   "goodput_mbps": [
+    43.58,
+    3200.0,
+    3200.0,
+    374.02
+   ],
+   "qdisc": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+  },
+  "tbf_1mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 2.877,
+    "rtt_avg_ms": 9.586,
+    "rtt_max_ms": 112.4,
+    "rtt_mdev_ms": 13.799
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.138,
+    "rtt_avg_ms": 51.191,
+    "rtt_max_ms": 125.148,
+    "rtt_mdev_ms": 26.601
+   },
+   "ssh_setup_s": 0.3139814338646829,
+   "goodput_mbps": [
+    0.88,
+    0.93,
+    0.95,
+    0.96
+   ],
+   "qdisc": "qdisc tbf 80d0: root refcnt 2 rate 1Mbit burst 3000b lat 500ms"
+  },
+  "tbf_4mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.135,
+    "rtt_avg_ms": 8.896,
+    "rtt_max_ms": 91.871,
+    "rtt_mdev_ms": 10.578
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.628,
+    "rtt_avg_ms": 14.926,
+    "rtt_max_ms": 81.258,
+    "rtt_mdev_ms": 15.388
+   },
+   "ssh_setup_s": 0.5237264563329518,
+   "goodput_mbps": [
+    2.81,
+    5.02,
+    4.97,
+    4.14
+   ],
+   "qdisc": "qdisc tbf 80d0: root refcnt 2 rate 4Mbit burst 10000b lat 500ms"
+  },
+  "after": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+ },
+ "pi4": {
+  "unshaped": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.336,
+    "rtt_avg_ms": 7.76,
+    "rtt_max_ms": 13.818,
+    "rtt_mdev_ms": 2.377
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.369,
+    "rtt_avg_ms": 11.594,
+    "rtt_max_ms": 94.453,
+    "rtt_mdev_ms": 16.12
+   },
+   "ssh_setup_s": 0.7404339648783207,
+   "goodput_mbps": [
+    7.92,
+    3200.0,
+    3200.0,
+    3200.0
+   ],
+   "qdisc": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+  },
+  "tbf_1mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.464,
+    "rtt_avg_ms": 8.682,
+    "rtt_max_ms": 128.556,
+    "rtt_mdev_ms": 12.445
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 4.154,
+    "rtt_avg_ms": 48.879,
+    "rtt_max_ms": 132.806,
+    "rtt_mdev_ms": 25.474
+   },
+   "ssh_setup_s": 0.41816306626424193,
+   "goodput_mbps": [
+    0.81,
+    0.95,
+    0.95,
+    0.95
+   ],
+   "qdisc": "qdisc tbf 8001: root refcnt 2 rate 1Mbit burst 3000b lat 500ms"
+  },
+  "tbf_4mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.282,
+    "rtt_avg_ms": 6.949,
+    "rtt_max_ms": 19.315,
+    "rtt_mdev_ms": 2.536
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.356,
+    "rtt_avg_ms": 15.443,
+    "rtt_max_ms": 58.093,
+    "rtt_mdev_ms": 14.07
+   },
+   "ssh_setup_s": 0.6350852730683982,
+   "goodput_mbps": [
+    2.6,
+    4.23,
+    5.16,
+    4.67
+   ],
+   "qdisc": "qdisc tbf 8001: root refcnt 2 rate 4Mbit burst 10000b lat 500ms"
+  },
+  "after": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+ },
+ "pi3": {
+  "unshaped": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.291,
+    "rtt_avg_ms": 28.127,
+    "rtt_max_ms": 216.706,
+    "rtt_mdev_ms": 44.564
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.467,
+    "rtt_avg_ms": 7.501,
+    "rtt_max_ms": 50.134,
+    "rtt_mdev_ms": 6.324
+   },
+   "ssh_setup_s": 0.8124121110886335,
+   "goodput_mbps": [
+    4.22,
+    50.72,
+    3200.0,
+    3200.0
+   ],
+   "qdisc": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+  },
+  "tbf_1mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.35,
+    "rtt_avg_ms": 6.853,
+    "rtt_max_ms": 18.709,
+    "rtt_mdev_ms": 2.688
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.259,
+    "rtt_avg_ms": 42.874,
+    "rtt_max_ms": 143.179,
+    "rtt_mdev_ms": 27.565
+   },
+   "ssh_setup_s": 0.4608851890079677,
+   "goodput_mbps": [
+    0.68,
+    0.93,
+    0.94,
+    0.94
+   ],
+   "qdisc": "qdisc tbf 80d0: root refcnt 2 rate 1Mbit burst 3000b lat 500ms"
+  },
+  "tbf_4mbit": {
+   "idle": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.439,
+    "rtt_avg_ms": 9.751,
+    "rtt_max_ms": 102.943,
+    "rtt_mdev_ms": 13.351
+   },
+   "during_upload": {
+    "loss_pct": 0.0,
+    "rtt_min_ms": 3.482,
+    "rtt_avg_ms": 23.042,
+    "rtt_max_ms": 203.491,
+    "rtt_mdev_ms": 37.295
+   },
+   "ssh_setup_s": 0.6415768661536276,
+   "goodput_mbps": [
+    1.67,
+    4.33,
+    4.47,
+    4.84
+   ],
+   "qdisc": "qdisc tbf 80d0: root refcnt 2 rate 4Mbit burst 10000b lat 500ms"
+  },
+  "after": "qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64"
+ }
+}

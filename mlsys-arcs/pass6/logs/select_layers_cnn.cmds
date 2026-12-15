@@ -1,0 +1,238 @@
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M10-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M10-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M10-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M10-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M10-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout quality80 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_quality80 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout noise30 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_noise30 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout classdep40 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_classdep40 {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout featperm {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M50-proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M50-oort:c0.95:b10
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M50-rule:excl:2.0+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M50-lcval+div
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9800 9809 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout skew_featperm {G} 9810 9819 M50-fltrust
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M10-cpsat:proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M10-cpsat:proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9800 9809 M50-cpsat:proxy
+env ARCS_RUNDIR=heldout_v5 $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout ordinary {G} 9810 9819 M50-cpsat:proxy
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 greedy_measured
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 greedy_measured
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 cpsat_1round
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 cpsat_1round
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_bo
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_bo
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_nsga
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_nsga
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_pso
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_pso
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 greedy_simple
+env ARCS_MARGIN=10 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 greedy_simple
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 greedy_measured
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 greedy_measured
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 cpsat_1round
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 cpsat_1round
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_bo
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_bo
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_nsga
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_nsga
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_pso
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_pso
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 greedy_simple
+env ARCS_MARGIN=50 ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 greedy_simple
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 greedy_measured
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 greedy_measured
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 cpsat_1round
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 cpsat_1round
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_bo
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_bo
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_nsga
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_nsga
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9200 9209 tuned_pso
+env ARCS_RUNDIR=heldoutA_v5 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6_v5/run6a.py cnn_ordinary {G} 9210 9219 tuned_pso

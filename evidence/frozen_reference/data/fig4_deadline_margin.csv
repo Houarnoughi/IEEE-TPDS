@@ -1,0 +1,8 @@
+mult,late_nomargin,missed_nomargin,late_margin,missed_margin,src
+0.9,0,0,0,0,deadline_validation2.txt:3
+0.95,0,0.2315,0,0.2315,deadline_validation2.txt:4
+1,31.02,0,0,68.98,deadline_validation2.txt:5
+1.02,5.093,0,0,94.91,deadline_validation2.txt:6
+1.05,0.6944,0,0.6944,0,deadline_validation2.txt:7
+1.1,0,0,0,0,deadline_validation2.txt:8
+1.2,0,0,0,0,deadline_validation2.txt:9

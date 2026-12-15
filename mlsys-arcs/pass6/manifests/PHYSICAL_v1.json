@@ -1,0 +1,604 @@
+{
+ "id": "pass6_physical_v1",
+ "frozen": true,
+ "pinning": {
+  "ws_gpu": "2,6",
+  "ws_cpu": "3,7",
+  "server": "0,1,4,5"
+ },
+ "smoke_seed": 10999,
+ "calibration_regime": {
+  "fmnist": "ordinary",
+  "cifar": "cifarp_ordinary"
+ },
+ "setups": {
+  "ctl_fm": {
+   "workload": "fmnist",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "cnn",
+    "lr": 0.05,
+    "deadline_s": 3.0,
+    "time_budget_s": 100.0,
+    "byte_cap": 12000000.0,
+    "round_bytes": 1500000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 30.0,
+     "ws_cpu": 30.0,
+     "pi5": 1.0,
+     "pi4": 1.0,
+     "pi3": 1.0
+    }
+   },
+   "pinned": true,
+   "background_jobs": 0,
+   "calibration_profiles": {
+    "default": [
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4"
+    ]
+   },
+   "shaped_median_mbps": {
+    "pi5": 1.0,
+    "pi4": 1.0,
+    "pi3": 1.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.15,
+    8.0
+   ],
+   "unshaped_mbps": 30.0,
+   "governor": "performance"
+  },
+  "cont_fm": {
+   "workload": "fmnist",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "cnn",
+    "lr": 0.05,
+    "deadline_s": 3.0,
+    "time_budget_s": 100.0,
+    "byte_cap": 12000000.0,
+    "round_bytes": 1500000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 30.0,
+     "ws_cpu": 30.0,
+     "pi5": 1.0,
+     "pi4": 1.0,
+     "pi3": 1.0
+    }
+   },
+   "pinned": false,
+   "background_jobs": 4,
+   "calibration_profiles": {
+    "default": [
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4"
+    ]
+   },
+   "shaped_median_mbps": {
+    "pi5": 1.0,
+    "pi4": 1.0,
+    "pi3": 1.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.15,
+    8.0
+   ],
+   "unshaped_mbps": 30.0,
+   "governor": "performance"
+  },
+  "nopi4_fm": {
+   "workload": "fmnist",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "cnn",
+    "lr": 0.05,
+    "deadline_s": 3.0,
+    "time_budget_s": 100.0,
+    "byte_cap": 12000000.0,
+    "round_bytes": 1500000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 30.0,
+     "ws_cpu": 30.0,
+     "pi5": 1.0,
+     "pi4": 1.0,
+     "pi3": 1.0
+    }
+   },
+   "pinned": true,
+   "background_jobs": 0,
+   "calibration_profiles": {
+    "default": [
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT4"
+    ]
+   },
+   "shaped_median_mbps": {
+    "pi5": 1.0,
+    "pi4": 1.0,
+    "pi3": 1.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.15,
+    8.0
+   ],
+   "unshaped_mbps": 30.0,
+   "governor": "performance"
+  },
+  "prof_cifar_scratch": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18",
+    "lr": 0.05,
+    "deadline_s": 150.0,
+    "time_budget_s": 1500.0,
+    "byte_cap": 4000000000.0,
+    "round_bytes": 1000000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 30.0,
+     "ws_cpu": 30.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "pinned": true,
+   "background_jobs": 0,
+   "calibration_profiles": {
+    "default": [
+     "INT4",
+     "INT4",
+     "INT4",
+     "INT8",
+     "FP32"
+    ],
+    "pi3": [
+     "INT4",
+     "INT4"
+    ]
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 30.0,
+   "governor": "performance"
+  },
+  "prof_cifarp": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 90.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 4000000000.0,
+    "round_bytes": 1000000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "pinned": true,
+   "background_jobs": 0,
+   "profile_cal_rate_mbps": 8.0,
+   "profile_jobs": {
+    "default": [
+     [
+      "INT4",
+      8.0
+     ],
+     [
+      "INT4",
+      8.0
+     ],
+     [
+      "INT4",
+      8.0
+     ],
+     [
+      "INT8",
+      8.0
+     ],
+     [
+      "INT4",
+      4.0
+     ],
+     [
+      "INT8",
+      4.0
+     ],
+     [
+      "FP32",
+      null
+     ]
+    ],
+    "pi3": [
+     [
+      "INT4",
+      8.0
+     ],
+     [
+      "INT4",
+      8.0
+     ],
+     [
+      "INT4",
+      4.0
+     ]
+    ]
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance"
+  },
+  "ctl_cifar": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 90.0,
+    "time_budget_s": 1200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0
+  },
+  "smoke_cifar": {
+   "workload": "cifar",
+   "devices": [
+    "ws_gpu",
+    "ws_cpu",
+    "pi5",
+    "pi4",
+    "pi3"
+   ],
+   "cfg": {
+    "model": "resnet18p",
+    "lr": 0.01,
+    "deadline_s": 90.0,
+    "time_budget_s": 200.0,
+    "byte_cap": 600000000.0,
+    "round_bytes": 40000000.0,
+    "max_rounds": 60,
+    "pacing": true,
+    "bw_rho": 0.8,
+    "bw_sigma": 0.6,
+    "telemetry_noise": 0.0,
+    "bw_median": {
+     "ws_gpu": 1000.0,
+     "ws_cpu": 1000.0,
+     "pi5": 4.0,
+     "pi4": 4.0,
+     "pi3": 4.0
+    }
+   },
+   "shaped_median_mbps": {
+    "pi5": 4.0,
+    "pi4": 4.0,
+    "pi3": 4.0
+   },
+   "shape_sigma": 0.6,
+   "shape_rho": 0.8,
+   "shape_clip": [
+    0.6,
+    32.0
+   ],
+   "unshaped_mbps": 1000.0,
+   "governor": "performance",
+   "pinned": true,
+   "background_jobs": 0
+  }
+ },
+ "experiments": {
+  "smoke_fm": {
+   "setup": "ctl_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy"
+   ],
+   "episode_seeds": []
+  },
+  "smoke_cont": {
+   "setup": "cont_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy"
+   ],
+   "episode_seeds": []
+  },
+  "smoke_nopi4": {
+   "setup": "nopi4_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy"
+   ],
+   "episode_seeds": []
+  },
+  "smoke_cifar": {
+   "setup": "smoke_cifar",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy"
+   ],
+   "episode_seeds": []
+  },
+  "ctl_cost": {
+   "setup": "ctl_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    10101,
+    10102,
+    10103,
+    10104,
+    10105,
+    10106,
+    10107,
+    10108,
+    10109,
+    10110,
+    10111,
+    10112
+   ],
+   "primary": "measured minus nominal cost estimates (proxy signal)"
+  },
+  "cont_cost": {
+   "setup": "cont_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    10101,
+    10102,
+    10103,
+    10104,
+    10105,
+    10106,
+    10107,
+    10108
+   ],
+   "primary": "same contrast, same seeds as ctl_cost episodes 0-7, with the server-host clients NOT pinned and 4 background replay jobs (the condition of passes 3-5)"
+  },
+  "nopi4_cost": {
+   "setup": "nopi4_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    10101,
+    10102,
+    10103,
+    10104,
+    10105,
+    10106,
+    10107,
+    10108
+   ],
+   "primary": "same contrast without the Pi 4 (16 logical clients on 4 devices)"
+  },
+  "ctl_signal": {
+   "setup": "ctl_fm",
+   "regime": "quality80",
+   "arms": [
+    "lcval+div",
+    "rule:excl:2.0+div",
+    "proxy"
+   ],
+   "episode_seeds": [
+    10121,
+    10122,
+    10123,
+    10124,
+    10125,
+    10126,
+    10127,
+    10128,
+    10129,
+    10130,
+    10131,
+    10132
+   ],
+   "primary": "lcval+div minus proxy",
+   "secondary": [
+    "rule minus proxy",
+    "lcval+div minus rule"
+   ]
+  },
+  "ctl_skew": {
+   "setup": "ctl_fm",
+   "regime": "skew",
+   "arms": [
+    "learned3",
+    "proxy"
+   ],
+   "episode_seeds": [
+    10141,
+    10142,
+    10143,
+    10144,
+    10145,
+    10146,
+    10147,
+    10148,
+    10149,
+    10150,
+    10151,
+    10152,
+    10153,
+    10154,
+    10155,
+    10156
+   ],
+   "primary": "pass-3 signal minus proxy under plain label skew: the contrast on which physical (-2.24 pp) and replay (-0.15 pp) disagreed in pass 4"
+  },
+  "cifar_cost": {
+   "setup": "ctl_cifar",
+   "regime": "cifarp_ordinary",
+   "arms": [
+    "proxy",
+    "proxy@nominal"
+   ],
+   "episode_seeds": [
+    10161,
+    10162,
+    10163,
+    10164
+   ],
+   "primary": "measured minus nominal cost estimates on CIFAR-10 / pretrained ResNet-18 (5 local steps); each episode lasts about 20 minutes, so only 4 paired seeds"
+  }
+ },
+ "frozen_at": "2026-11-24T18:37:49+0400",
+ "preregistered_before_any_physical_episode_listed": true,
+ "what_ran_before_freeze": "link measurements, device cost profiling for the two ResNet variants, calibration jobs for ctl_fm and cont_fm, and four smoke episodes on the smoke seed 10999 (one per setup; the CIFAR one with a 200 s budget). No episode on any preregistered seed.",
+ "testbed_as_found": "all three Raspberry Pi boards and the server machine are on the same Wi-Fi network (wlan0; the boards' Ethernet ports are down). Shaping = token bucket on each board's wlan0 egress, changed every round from a schedule seeded by the episode seed, drawn independently per board from one distribution (log-AR(1), sigma 0.6, rho 0.8, median 1.0 Mbit/s for the CNN and 4.0 Mbit/s for ResNet-18). Governor 'performance' on all four cores of every board. Controlled setups pin the GPU client process to logical CPUs 2,6 and the CPU client process to 3,7 (two physical cores) and the server to 0,1,4,5; replay jobs running in parallel are confined to 0,1,4,5 and the second GPU.",
+ "order": "ctl_cost, cont_cost, nopi4_cost, ctl_signal, ctl_skew, cifar_cost; within an experiment the arms of one seed run back to back with the arm order rotated by episode index; each episode is also run in calibrated replay (same seed, schedule, calibrated cost table of its own setup)",
+ "metric": "time-averaged accuracy (TAA; called AUC in passes 1-5) on evaluation half B over the time budget of measured round time, under the byte cap; deadline failures; per-attempt observed/predicted completion; host load average and per-CPU utilisation per episode",
+ "analysis": {
+  "contrasts": "paired differences over episode seeds, 95% Student-t intervals; agreement with replay = same sign and replay mean inside the physical interval",
+  "contention": "cont_cost versus ctl_cost on the same 8 seeds: difference of the paired contrast, of the TAA level per arm, of deadline failures, and of observed/predicted completion per device; host load reported for both",
+  "pi4": "nopi4_cost versus ctl_cost on the same 8 seeds (contrast and level); all ctl results are with all three Pi links shaped, to be compared with the pass-4 results where the Pi 4 link was unshaped (different seeds; descriptive)",
+  "skew": "the pass-4 disagreement counts as REPRODUCED if the replay mean of learned3 minus proxy again lies outside the physical 95% interval; a post hoc replicate study of the pass-4 episodes (replay with resampled local mini-batches) is reported separately and labelled post hoc",
+  "episode_counts": "12 paired seeds for cost and signal (pass-4 physical SDs 1.8 and 3.6 pp give expected half-widths of about 1.2 and 2.3 pp), 16 for skew (SD about 3 pp, half-width about 1.6 pp), 8 for the two condition checks, 4 for CIFAR (runtime). A crashed episode is rerun once with the same seed and reported."
+ }
+}

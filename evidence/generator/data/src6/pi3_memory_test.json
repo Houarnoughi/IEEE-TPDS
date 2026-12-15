@@ -1,0 +1,190 @@
+{
+ "jobs": [
+  [
+   85.9,
+   73.5
+  ],
+  [
+   78.2,
+   66.5
+  ]
+ ],
+ "samples": [
+  {
+   "used": 150,
+   "avail": 754,
+   "swap_used": 0,
+   "temp": 47.2,
+   "throttled": "0x0",
+   "rss_mb": 6.27734375
+  },
+  {
+   "used": 198,
+   "avail": 706,
+   "swap_used": 0,
+   "temp": 48.3,
+   "throttled": "0x0",
+   "rss_mb": 97.68359375
+  },
+  {
+   "used": 265,
+   "avail": 639,
+   "swap_used": 0,
+   "temp": 48.9,
+   "throttled": "0x0",
+   "rss_mb": 190.65625
+  },
+  {
+   "used": 419,
+   "avail": 485,
+   "swap_used": 0,
+   "temp": 49.4,
+   "throttled": "0x0",
+   "rss_mb": 328.24609375
+  },
+  {
+   "used": 611,
+   "avail": 293,
+   "swap_used": 0,
+   "temp": 48.9,
+   "throttled": "0x0",
+   "rss_mb": 536.6015625
+  },
+  {
+   "used": 661,
+   "avail": 243,
+   "swap_used": 0,
+   "temp": 55.8,
+   "throttled": "0x0",
+   "rss_mb": 611.66796875
+  },
+  {
+   "used": 721,
+   "avail": 183,
+   "swap_used": 0,
+   "temp": 60.1,
+   "throttled": "0x80008",
+   "rss_mb": 660.59375
+  },
+  {
+   "used": 765,
+   "avail": 139,
+   "swap_used": 3,
+   "temp": 59.6,
+   "throttled": "0x80000",
+   "rss_mb": 672.9765625
+  },
+  {
+   "used": 713,
+   "avail": 191,
+   "swap_used": 109,
+   "temp": 59.1,
+   "throttled": "0x80008",
+   "rss_mb": 588.2265625
+  },
+  {
+   "used": 694,
+   "avail": 210,
+   "swap_used": 128,
+   "temp": 60.1,
+   "throttled": "0x80008",
+   "rss_mb": 568.54296875
+  },
+  {
+   "used": 695,
+   "avail": 209,
+   "swap_used": 147,
+   "temp": 60.7,
+   "throttled": "0x80008",
+   "rss_mb": 550.203125
+  },
+  {
+   "used": 699,
+   "avail": 205,
+   "swap_used": 172,
+   "temp": 61.8,
+   "throttled": "0x80008",
+   "rss_mb": 537.69921875
+  },
+  {
+   "used": 691,
+   "avail": 213,
+   "swap_used": 220,
+   "temp": 61.2,
+   "throttled": "0x80008",
+   "rss_mb": 493.0859375
+  },
+  {
+   "used": 721,
+   "avail": 182,
+   "swap_used": 217,
+   "temp": 57.5,
+   "throttled": "0x80000",
+   "rss_mb": 486.3984375
+  },
+  {
+   "used": 729,
+   "avail": 175,
+   "swap_used": 213,
+   "temp": 58.0,
+   "throttled": "0x80000",
+   "rss_mb": 498.81640625
+  },
+  {
+   "used": 749,
+   "avail": 155,
+   "swap_used": 212,
+   "temp": 60.7,
+   "throttled": "0x80008",
+   "rss_mb": 503.625
+  },
+  {
+   "used": 759,
+   "avail": 145,
+   "swap_used": 211,
+   "temp": 62.3,
+   "throttled": "0x80008",
+   "rss_mb": 513.0703125
+  },
+  {
+   "used": 745,
+   "avail": 159,
+   "swap_used": 207,
+   "temp": 62.8,
+   "throttled": "0x80008",
+   "rss_mb": 516.3203125
+  },
+  {
+   "used": 744,
+   "avail": 160,
+   "swap_used": 207,
+   "temp": 62.3,
+   "throttled": "0x80008",
+   "rss_mb": 516.3203125
+  },
+  {
+   "used": 759,
+   "avail": 145,
+   "swap_used": 207,
+   "temp": 62.8,
+   "throttled": "0x80008",
+   "rss_mb": 516.578125
+  },
+  {
+   "used": 744,
+   "avail": 160,
+   "swap_used": 206,
+   "temp": 63.4,
+   "throttled": "0x80008",
+   "rss_mb": 517.02734375
+  },
+  {
+   "used": 749,
+   "avail": 155,
+   "swap_used": 206,
+   "temp": 63.4,
+   "throttled": "0x80008",
+   "rss_mb": 535.17578125
+  }
+ ]
+}

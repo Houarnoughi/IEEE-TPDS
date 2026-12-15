@@ -1,0 +1,9 @@
+{
+ "aggre_label": 9.01,
+ "worse_label": 40.208,
+ "random_label1": 17.233999999999998,
+ "random_label2": 18.122,
+ "random_label3": 17.64,
+ "n": 50000,
+ "source": "external/cifar10n/CIFAR-10_human.pt (UCSC-REAL/cifar-10-100n, CC BY-NC 4.0)"
+}

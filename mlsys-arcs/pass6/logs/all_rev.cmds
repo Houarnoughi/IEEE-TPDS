@@ -1,0 +1,166 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10410 10419 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst {G} 10400 10409 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10410 10419 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_aggre {G} 10400 10409 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 random
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 fltrust
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 rule:excl:2.0+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 oort:c0.95:b10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10410 10419 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarn_worst3 {G} 10400 10409 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@fac111
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@fac011
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@fac001
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@fac010
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@prof20B
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@prof20L
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@prof20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 5 4 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 4 4 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 3 4 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10019 proxy,proxy@nominal 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10219 proxy,proxy@nominal 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 4
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 greedy_measured,greedy_simple 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 5 3 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 4 3 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 3 3 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10019 proxy,proxy@nominal 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10219 proxy,proxy@nominal 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 3
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 greedy_measured,greedy_simple 3
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 5 2 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 4 2 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 3 2 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10019 proxy,proxy@nominal 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10219 proxy,proxy@nominal 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 2
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 greedy_measured,greedy_simple 2
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 5 1 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 4 1 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/replay_redraw.py 3 1 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10019 proxy,proxy@nominal 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10219 proxy,proxy@nominal 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout featperm {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout classdep40 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 proxy,oort:c0.95:b10,rule:excl:2.0+div,fltrust,lcval+div 1
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 greedy_measured,greedy_simple 1

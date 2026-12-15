@@ -1,0 +1,45 @@
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 greedy_measured,cpsat_1round,planner_H6,oracle_planner_H6
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9219 static_tier,random_feasible,greedy_simple,ppo_long,ppo_myopic
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_A {G} 9200 9219 greedy_measured,cpsat_1round,planner_H6,oracle_planner_H6
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_A {G} 9200 9219 static_tier,random_feasible,greedy_simple,ppo_long,ppo_myopic
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_B {G} 9200 9219 greedy_measured,cpsat_1round,planner_H6,oracle_planner_H6
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_B {G} 9200 9219 static_tier,random_feasible,greedy_simple
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_C {G} 9200 9219 greedy_measured,cpsat_1round,planner_H6,oracle_planner_H6
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py duty_C {G} 9200 9219 static_tier,random_feasible,greedy_simple
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_quality80 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_noise30 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout classdep40 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_classdep40 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout featperm {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_featperm {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout dup {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_dup {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout remap {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout skew_remap {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_noise30 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_classdep40 {G} 9800 9819 proxy,rule:excl:2.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9819 random,rule:excl:2.0+div,fltrust,lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout noise30 {G} 9800 9819 random,rule:excl:2.0+div,fltrust,lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout quality80 {G} 9800 9819 random,rule:excl:2.0+div,fltrust,lcval+div
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 ordinary {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 skew {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 quality80 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 skew_quality80 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 skew_noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 classdep40 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 skew_classdep40 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 featperm {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 4 skew_featperm {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 dup {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 skew_dup {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 remap {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 skew_remap {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 fem_natural {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 fem_noise30 {G}
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6h.py 5 fem_classdep40 {G}

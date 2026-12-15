@@ -1,0 +1,298 @@
+{
+ "setup": "np3_load",
+ "extra_fixed_s": {
+  "ws_gpu": 0.006382726415592634,
+  "ws_cpu": 0.010330433799286498,
+  "pi5": 0.09424904818334319,
+  "pi4": 0.07543952864736103
+ },
+ "train_s": {
+  "ws_gpu": 0.08392721521002906,
+  "ws_cpu": 0.2283852550068072,
+  "pi5": 0.3987795155761497,
+  "pi4": 1.219828869016575
+ },
+ "encode_s": {
+  "ws_gpu": {
+   "INT4": 0.0012282857142857145
+  },
+  "ws_cpu": {
+   "INT4": 0.001239857142857143
+  },
+  "pi5": {
+   "INT4": 0.0016287142857142856
+  },
+  "pi4": {
+   "INT4": 0.005431571428571429
+  }
+ },
+ "completion_s": {
+  "ws_gpu": 0.09888371366209217,
+  "ws_cpu": 0.24183862789400987,
+  "pi5": 0.48503841845584766,
+  "pi4": 1.3299413385268832
+ },
+ "rows": [
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.0525777661241591,
+   "train_s": 0.03842776408419013,
+   "encode_s": 0.001124,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.23888649884611368,
+   "train_s": 0.22426300309598446,
+   "encode_s": 0.001198,
+   "frame_bytes": 53449
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.18065292667597532,
+   "train_s": 0.16281904187053442,
+   "encode_s": 0.00129,
+   "frame_bytes": 53449
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.05499931611120701,
+   "train_s": 0.039664519019424915,
+   "encode_s": 0.00126,
+   "frame_bytes": 53449
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.0530204689130187,
+   "train_s": 0.038349039386957884,
+   "encode_s": 0.001227,
+   "frame_bytes": 53451
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.05321905203163624,
+   "train_s": 0.038661956787109375,
+   "encode_s": 0.001198,
+   "frame_bytes": 53448
+  },
+  {
+   "device": "ws_gpu",
+   "profile": "INT4",
+   "completion_s": 0.05882996693253517,
+   "train_s": 0.045305182226002216,
+   "encode_s": 0.001301,
+   "frame_bytes": 53451
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.24403556110337377,
+   "train_s": 0.22869723988696933,
+   "encode_s": 0.00125,
+   "frame_bytes": 53447
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.24302727170288563,
+   "train_s": 0.22915139980614185,
+   "encode_s": 0.001257,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.24001343408599496,
+   "train_s": 0.22708992892876267,
+   "encode_s": 0.001225,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.23798643611371517,
+   "train_s": 0.22586196288466454,
+   "encode_s": 0.001222,
+   "frame_bytes": 53447
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.24435944156721234,
+   "train_s": 0.233352517709136,
+   "encode_s": 0.00124,
+   "frame_bytes": 53442
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.2424711799249053,
+   "train_s": 0.22695994609966874,
+   "encode_s": 0.001239,
+   "frame_bytes": 53445
+  },
+  {
+   "device": "ws_cpu",
+   "profile": "INT4",
+   "completion_s": 0.24097707075998187,
+   "train_s": 0.2275837897323072,
+   "encode_s": 0.001246,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.5115758548490703,
+   "train_s": 0.39686562516726553,
+   "encode_s": 0.001648,
+   "frame_bytes": 53444
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.4788463073782623,
+   "train_s": 0.39957908005453646,
+   "encode_s": 0.001608,
+   "frame_bytes": 53447
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.4740615268237889,
+   "train_s": 0.3987322188913822,
+   "encode_s": 0.001614,
+   "frame_bytes": 53447
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.47401419980451465,
+   "train_s": 0.3987865340895951,
+   "encode_s": 0.001647,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.4828424439765513,
+   "train_s": 0.39892316493205726,
+   "encode_s": 0.001648,
+   "frame_bytes": 53448
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.48087771935388446,
+   "train_s": 0.39943400397896767,
+   "encode_s": 0.001628,
+   "frame_bytes": 53447
+  },
+  {
+   "device": "pi5",
+   "profile": "INT4",
+   "completion_s": 0.49305087700486183,
+   "train_s": 0.39913598191924393,
+   "encode_s": 0.001608,
+   "frame_bytes": 53451
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.3497038520872593,
+   "train_s": 1.2459049420431256,
+   "encode_s": 0.005329,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.3328388202935457,
+   "train_s": 1.212696990929544,
+   "encode_s": 0.005399,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.3188032861799002,
+   "train_s": 1.2164519219659269,
+   "encode_s": 0.005324,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.328716937918216,
+   "train_s": 1.2202892401255667,
+   "encode_s": 0.005356,
+   "frame_bytes": 53445
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.3168800077401102,
+   "train_s": 1.2076299940235913,
+   "encode_s": 0.005418,
+   "frame_bytes": 53446
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.338850213214755,
+   "train_s": 1.2249742390122265,
+   "encode_s": 0.005295,
+   "frame_bytes": 53445
+  },
+  {
+   "device": "pi4",
+   "profile": "INT4",
+   "completion_s": 1.3237962522543967,
+   "train_s": 1.2108547550160438,
+   "encode_s": 0.0059,
+   "frame_bytes": 53444
+  }
+ ],
+ "frame_bytes": {
+  "INT4": 53444
+ },
+ "governor": {
+  "pi5": "performance performance performance performance",
+  "pi4": "performance performance performance performance"
+ },
+ "loadavg": [
+  2.8828125,
+  2.8828125,
+  2.8828125,
+  2.8828125,
+  2.8828125,
+  2.8828125,
+  2.8828125,
+  3.29296875,
+  3.29296875,
+  3.29296875,
+  3.29296875,
+  3.29296875,
+  3.29296875,
+  3.29296875,
+  3.349609375,
+  3.349609375,
+  3.349609375,
+  3.349609375,
+  3.349609375,
+  3.349609375,
+  3.56201171875,
+  3.67724609375,
+  3.783203125,
+  3.783203125,
+  3.783203125,
+  3.783203125,
+  3.880859375,
+  3.880859375
+ ]
+}

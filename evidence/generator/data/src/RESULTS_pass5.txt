@@ -1,0 +1,161 @@
+=== F1. Rival explanation: simple loss rule + coverage (rule:excl:2.0+div) versus lcval+div; AUC pp, 20 held-out pairs; Holm over 14 regimes
+  ordinary         lcval+div-proxy  +0.84 [ +0.04, +1.65] n20 no clear effect | rule-proxy  -1.07 [ -1.79, -0.35] n20 HURTS           | lcval+div-rule  +1.92 [ +0.85, +2.98] n20 Holm p 0.012 | rule explains   n/a | pass-4 held-out +1.10
+  skew             lcval+div-proxy  +0.91 [ -0.35, +2.17] n20 no clear effect | rule-proxy  +1.26 [ -0.10, +2.63] n20 no clear effect | lcval+div-rule  -0.35 [ -1.22, +0.52] n20 Holm p 1.000 | rule explains   n/a | pass-4 held-out +0.59
+  quality80        lcval+div-proxy  +7.39 [ +6.16, +8.63] n20 HELPS           | rule-proxy  +5.25 [ +3.91, +6.60] n20 HELPS           | lcval+div-rule  +2.14 [ +1.29, +2.99] n20 Holm p 0.001 | rule explains   71% | pass-4 held-out +7.64
+  skew_quality80   lcval+div-proxy  +7.36 [ +5.57, +9.16] n20 HELPS           | rule-proxy  +7.43 [ +5.53, +9.33] n20 HELPS           | lcval+div-rule  -0.07 [ -1.35, +1.22] n20 Holm p 1.000 | rule explains  101% | pass-4 held-out +7.61
+  noise30          lcval+div-proxy  +2.35 [ +1.25, +3.44] n20 HELPS           | rule-proxy  +0.55 [ -0.47, +1.57] n20 no clear effect | lcval+div-rule  +1.79 [ +0.98, +2.61] n20 Holm p 0.002 | rule explains   23% | pass-4 held-out +2.66
+  skew_noise30     lcval+div-proxy  +6.94 [ +4.83, +9.05] n20 HELPS           | rule-proxy  +8.11 [ +6.54, +9.67] n20 HELPS           | lcval+div-rule  -1.17 [ -2.53, +0.19] n20 Holm p 0.533 | rule explains  117% | pass-4 held-out +8.55
+  classdep40       lcval+div-proxy  +9.00 [ +7.82,+10.19] n20 HELPS           | rule-proxy  +5.88 [ +4.58, +7.17] n20 HELPS           | lcval+div-rule  +3.13 [ +1.79, +4.46] n20 Holm p 0.001 | rule explains   65% | pass-4 held-out +8.32
+  skew_classdep40  lcval+div-proxy +14.85 [+12.33,+17.37] n20 HELPS           | rule-proxy +17.11 [+14.94,+19.27] n20 HELPS           | lcval+div-rule  -2.26 [ -3.54, -0.98] n20 Holm p 0.012 | rule explains  115% | pass-4 held-out +14.69
+  featperm         lcval+div-proxy  +4.67 [ +3.72, +5.63] n20 HELPS           | rule-proxy  +1.71 [ +0.68, +2.74] n20 HELPS           | lcval+div-rule  +2.96 [ +1.93, +4.00] n20 Holm p 0.000 | rule explains   37% | pass-4 held-out +4.82
+  skew_featperm    lcval+div-proxy  +6.81 [ +4.42, +9.20] n20 HELPS           | rule-proxy  +6.59 [ +3.98, +9.19] n20 HELPS           | lcval+div-rule  +0.23 [ -1.50, +1.96] n20 Holm p 1.000 | rule explains   97% | pass-4 held-out +3.02
+  dup              lcval+div-proxy  -0.04 [ -0.74, +0.67] n20 no clear effect | rule-proxy  -1.83 [ -2.69, -0.97] n20 HURTS           | lcval+div-rule  +1.80 [ +0.79, +2.81] n20 Holm p 0.012 | rule explains   n/a
+  skew_dup         lcval+div-proxy  +1.29 [ -0.30, +2.89] n20 no clear effect | rule-proxy  +1.03 [ -0.28, +2.34] n20 no clear effect | lcval+div-rule  +0.26 [ -0.64, +1.17] n20 Holm p 1.000 | rule explains   80%
+  remap            lcval+div-proxy +23.15 [+19.18,+27.12] n20 HELPS           | rule-proxy  +8.71 [ +3.55,+13.87] n20 HELPS           | lcval+div-rule +14.44 [ +9.99,+18.89] n20 Holm p 0.000 | rule explains   38%
+  skew_remap       lcval+div-proxy  +7.53 [ +4.51,+10.55] n20 HELPS           | rule-proxy  +5.72 [ +2.31, +9.13] n20 HELPS           | lcval+div-rule  +1.81 [ -0.73, +4.34] n20 Holm p 0.761 | rule explains   76%
+  POOLED ten pass-4 regimes: lcval+div-proxy  +6.11 [ +5.30, +6.93] n20 | rule-proxy  +5.28 [ +4.62, +5.94] n20 | lcval+div-rule  +0.83 [ +0.25, +1.42] n20 | rule explains 86% of the gain (pass-4 held-out mean +5.90)
+  dup              headroom oracle-proxy  +4.96 [ +3.51, +6.40] n10 | proxy-random  +2.98 [ +2.33, +3.62] n20
+  skew_dup         headroom oracle-proxy  +6.96 [ +5.53, +8.40] n10 | proxy-random  +2.58 [ +1.25, +3.91] n20
+  remap            headroom oracle-proxy +28.18 [+21.67,+34.69] n10 | proxy-random  -9.81 [-13.66, -5.95] n20
+  skew_remap       headroom oracle-proxy +29.09 [+25.49,+32.69] n10 | proxy-random  -2.04 [ -4.24, +0.17] n20
+
+=== F2. Leave-one-defect-family-out (lcval features, pass-4 fitting procedure); in-family reference = fit on all 14 regimes; Holm over 12
+  quality80        left out: lofo-proxy  +7.10 [ +5.81, +8.38] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +7.24 [ +6.02, +8.47] n20 | lofo-all14  -0.15 [ -0.84, +0.54] n20
+  skew_quality80   left out: lofo-proxy  +6.42 [ +4.61, +8.22] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +7.07 [ +5.22, +8.92] n20 | lofo-all14  -0.66 [ -1.28, -0.03] n20
+  noise30          left out: lofo-proxy  +2.15 [ +1.17, +3.13] n20 HELPS           Holm p 0.001 | in-family all14-proxy  +2.16 [ +1.15, +3.17] n20 | lofo-all14  -0.01 [ -0.62, +0.60] n20
+  skew_noise30     left out: lofo-proxy  +7.71 [ +5.65, +9.76] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +7.21 [ +4.96, +9.46] n20 | lofo-all14  +0.50 [ -0.48, +1.48] n20
+  classdep40       left out: lofo-proxy  +8.68 [ +7.55, +9.81] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +8.62 [ +7.50, +9.75] n20 | lofo-all14  +0.06 [ -0.35, +0.46] n20
+  skew_classdep40  left out: lofo-proxy +14.14 [+11.48,+16.80] n20 HELPS           Holm p 0.000 | in-family all14-proxy +15.49 [+12.75,+18.22] n20 | lofo-all14  -1.35 [ -3.04, +0.35] n20
+  featperm         left out: lofo-proxy  +4.70 [ +3.62, +5.78] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +4.44 [ +3.48, +5.40] n20 | lofo-all14  +0.26 [ -0.43, +0.94] n20
+  skew_featperm    left out: lofo-proxy  +6.89 [ +4.50, +9.27] n20 HELPS           Holm p 0.000 | in-family all14-proxy  +7.38 [ +4.61,+10.15] n20 | lofo-all14  -0.49 [ -2.03, +1.04] n20
+  dup              left out: lofo-proxy  +0.40 [ -0.48, +1.28] n20 no clear effect Holm p 0.356 | in-family all14-proxy  +0.20 [ -0.54, +0.93] n20 | lofo-all14  +0.20 [ -0.39, +0.79] n20
+  skew_dup         left out: lofo-proxy  +2.16 [ +1.07, +3.25] n20 HELPS           Holm p 0.001 | in-family all14-proxy  +1.58 [ +0.14, +3.02] n20 | lofo-all14  +0.59 [ -0.26, +1.44] n20
+  remap            left out: lofo-proxy +21.37 [+17.73,+25.00] n20 HELPS           Holm p 0.000 | in-family all14-proxy +24.51 [+20.93,+28.09] n20 | lofo-all14  -3.14 [ -4.31, -1.97] n20
+  skew_remap       left out: lofo-proxy  +5.87 [ +3.14, +8.60] n20 HELPS           Holm p 0.001 | in-family all14-proxy +15.29 [+12.71,+17.87] n20 | lofo-all14  -9.42 [-11.97, -6.87] n20
+  family uniform  : left-out  +5.84 [ +4.77, +6.91] n20 | in-family  +5.92 [ +4.83, +7.01] n20 | retained 99%
+  family classdep : left-out +11.41 [+10.01,+12.81] n20 | in-family +12.06 [+10.68,+13.43] n20 | retained 95%
+  family feat     : left-out  +5.79 [ +4.43, +7.16] n20 | in-family  +5.91 [ +4.46, +7.36] n20 | retained 98%
+  family dup      : left-out  +1.28 [ +0.71, +1.85] n20 | in-family  +0.89 [ +0.15, +1.62] n20 | retained 144% | headroom 5.96: recovered left-out 21% vs in-family 15%
+  family remap    : left-out +13.62 [+11.41,+15.82] n20 | in-family +19.90 [+17.82,+21.98] n20 | retained 68% | headroom 28.63: recovered left-out 48% vs in-family 70%
+  all-14 fit minus frozen pass-4 model, per regime: {'ordinary': 0.05, 'skew': 0.12, 'quality80': -0.15, 'skew_quality80': -0.29, 'noise30': -0.19, 'skew_noise30': 0.27, 'classdep40': -0.38, 'skew_classdep40': 0.64, 'featperm': -0.23, 'skew_featperm': 0.57, 'dup': 0.23, 'skew_dup': 0.28, 'remap': 1.36, 'skew_remap': 7.76}
+
+=== F3. Validation-set provenance: clean V (training-file images never given to clients) versus pass-4 V (test-file positions 4800-4999)
+  ordinary         clean-V minus test-file-V  -0.24 [ -0.57, +0.09] n20
+  skew             clean-V minus test-file-V  -0.06 [ -0.53, +0.42] n20
+  quality80        clean-V minus test-file-V  +0.08 [ -0.18, +0.34] n20
+  skew_quality80   clean-V minus test-file-V  +0.45 [ -0.16, +1.06] n20
+  noise30          clean-V minus test-file-V  -0.03 [ -0.28, +0.23] n20
+  skew_noise30     clean-V minus test-file-V  -0.66 [ -1.41, +0.09] n20
+  classdep40       clean-V minus test-file-V  +0.20 [ -0.09, +0.49] n20
+  skew_classdep40  clean-V minus test-file-V  -0.54 [ -1.36, +0.28] n20
+  featperm         clean-V minus test-file-V  +0.31 [ -0.07, +0.68] n20
+  skew_featperm    clean-V minus test-file-V  -0.25 [ -1.13, +0.64] n20
+  POOLED ten regimes:  -0.07 [ -0.25, +0.10] n20 -> EQUIVALENT within +-1.0 pp
+  ordinary         mis25: lcval+div@mis25 - proxy  +0.67 [ -0.15, +1.48] n20 no clear effect | minus clean-V lcval+div  -0.18 [ -0.53, +0.18] n20
+  skew             mis25: lcval+div@mis25 - proxy  +1.47 [ +0.28, +2.67] n20 HELPS           | minus clean-V lcval+div  +0.56 [ +0.11, +1.01] n20
+  quality80        mis25: lcval+div@mis25 - proxy  +7.03 [ +5.83, +8.24] n20 HELPS           | minus clean-V lcval+div  -0.36 [ -0.76, +0.03] n20
+  noise30          mis25: lcval+div@mis25 - proxy  +1.74 [ +0.72, +2.77] n20 HELPS           | minus clean-V lcval+div  -0.60 [ -0.99, -0.21] n20
+  classdep40       mis25: lcval+div@mis25 - proxy  +7.52 [ +6.59, +8.45] n20 HELPS           | minus clean-V lcval+div  -1.48 [ -1.90, -1.06] n20
+  POOLED five regimes, mis25: minus clean V  -0.41 [ -0.64, -0.18] n20 | gain over proxy  +3.69 [ +3.01, +4.36] n20 (clean V +4.10)
+  ordinary         shift: lcval+div@shift - proxy  +0.03 [ -0.71, +0.77] n20 no clear effect | minus clean-V lcval+div  -0.81 [ -1.40, -0.22] n20
+  skew             shift: lcval+div@shift - proxy  +1.74 [ +0.34, +3.13] n20 HELPS           | minus clean-V lcval+div  +0.83 [ -0.27, +1.93] n20
+  quality80        shift: lcval+div@shift - proxy  +6.71 [ +5.58, +7.84] n20 HELPS           | minus clean-V lcval+div  -0.68 [ -1.38, +0.02] n20
+  noise30          shift: lcval+div@shift - proxy  +1.27 [ +0.32, +2.22] n20 HELPS           | minus clean-V lcval+div  -1.08 [ -1.68, -0.48] n20
+  classdep40       shift: lcval+div@shift - proxy  +7.58 [ +6.42, +8.73] n20 HELPS           | minus clean-V lcval+div  -1.43 [ -2.12, -0.73] n20
+  POOLED five regimes, shift: minus clean V  -0.63 [ -1.17, -0.10] n20 | gain over proxy  +3.47 [ +2.84, +4.10] n20 (clean V +4.10)
+
+=== F4. Prior-work server-side trust methods (same decoder, budget and clean V); Holm over 36 for lcval+div minus prior
+  FLTrust aggregation        ordinary         prior-proxy  -0.44 [ -0.90, +0.02] n20 no clear effect | lcval+div-prior  +1.28 [ +0.68, +1.89] n20 Holm p 0.005
+  FLTrust aggregation        skew             prior-proxy  -2.99 [ -3.77, -2.21] n20 HURTS           | lcval+div-prior  +3.90 [ +2.84, +4.97] n20 Holm p 0.000
+  FLTrust aggregation        quality80        prior-proxy  -0.36 [ -1.48, +0.76] n20 no clear effect | lcval+div-prior  +7.75 [ +6.54, +8.96] n20 Holm p 0.000
+  FLTrust aggregation        skew_quality80   prior-proxy -12.63 [-14.25,-11.02] n20 HURTS           | lcval+div-prior +20.00 [+18.34,+21.66] n20 Holm p 0.000
+  FLTrust aggregation        noise30          prior-proxy  -2.55 [ -3.12, -1.99] n20 HURTS           | lcval+div-prior  +4.90 [ +4.02, +5.78] n20 Holm p 0.000
+  FLTrust aggregation        skew_noise30     prior-proxy  -6.00 [ -7.00, -5.01] n20 HURTS           | lcval+div-prior +12.94 [+11.03,+14.85] n20 Holm p 0.000
+  FLTrust aggregation        classdep40       prior-proxy  +0.45 [ -0.56, +1.47] n20 no clear effect | lcval+div-prior  +8.55 [ +7.32, +9.78] n20 Holm p 0.000
+  FLTrust aggregation        skew_classdep40  prior-proxy  -1.19 [ -2.67, +0.29] n20 no clear effect | lcval+div-prior +16.04 [+14.29,+17.79] n20 Holm p 0.000
+  FLTrust aggregation        featperm         prior-proxy  -0.69 [ -1.80, +0.41] n20 no clear effect | lcval+div-prior  +5.37 [ +4.31, +6.43] n20 Holm p 0.000
+  FLTrust aggregation        skew_featperm    prior-proxy  -1.55 [ -2.96, -0.13] n20 HURTS           | lcval+div-prior  +8.36 [ +6.57,+10.14] n20 Holm p 0.000
+  FLTrust aggregation        dup              prior-proxy  -0.37 [ -0.90, +0.15] n20 no clear effect | lcval+div-prior  +0.34 [ -0.35, +1.02] n20 Holm p 1.000
+  FLTrust aggregation        skew_dup         prior-proxy  -3.10 [ -4.12, -2.07] n20 HURTS           | lcval+div-prior  +4.39 [ +3.26, +5.52] n20 Holm p 0.000
+  FLTrust score as selection ordinary         prior-proxy  +0.22 [ -0.30, +0.74] n20 no clear effect | lcval+div-prior  +0.62 [ +0.08, +1.17] n20 Holm p 0.271
+  FLTrust score as selection skew             prior-proxy  +0.33 [ -0.68, +1.34] n20 no clear effect | lcval+div-prior  +0.58 [ -0.36, +1.52] n20 Holm p 1.000
+  FLTrust score as selection quality80        prior-proxy  +6.34 [ +5.32, +7.36] n20 HELPS           | lcval+div-prior  +1.06 [ +0.48, +1.63] n20 Holm p 0.018
+  FLTrust score as selection skew_quality80   prior-proxy  +5.02 [ +3.05, +6.98] n20 HELPS           | lcval+div-prior  +2.35 [ +1.50, +3.20] n20 Holm p 0.000
+  FLTrust score as selection noise30          prior-proxy  +1.46 [ +0.59, +2.33] n20 HELPS           | lcval+div-prior  +0.88 [ +0.38, +1.39] n20 Holm p 0.026
+  FLTrust score as selection skew_noise30     prior-proxy  +6.34 [ +4.50, +8.18] n20 HELPS           | lcval+div-prior  +0.60 [ -0.34, +1.53] n20 Holm p 1.000
+  FLTrust score as selection classdep40       prior-proxy  +8.12 [ +7.24, +9.00] n20 HELPS           | lcval+div-prior  +0.88 [ +0.29, +1.47] n20 Holm p 0.070
+  FLTrust score as selection skew_classdep40  prior-proxy +15.17 [+12.83,+17.50] n20 HELPS           | lcval+div-prior  -0.32 [ -1.23, +0.59] n20 Holm p 1.000
+  FLTrust score as selection featperm         prior-proxy  +4.05 [ +3.35, +4.74] n20 HELPS           | lcval+div-prior  +0.63 [ -0.06, +1.31] n20 Holm p 0.557
+  FLTrust score as selection skew_featperm    prior-proxy  +7.43 [ +5.88, +8.97] n20 HELPS           | lcval+div-prior  -0.61 [ -2.34, +1.12] n20 Holm p 1.000
+  FLTrust score as selection dup              prior-proxy  -0.26 [ -0.63, +0.12] n20 no clear effect | lcval+div-prior  +0.22 [ -0.31, +0.75] n20 Holm p 1.000
+  FLTrust score as selection skew_dup         prior-proxy  +0.38 [ -0.76, +1.51] n20 no clear effect | lcval+div-prior  +0.92 [ +0.02, +1.81] n20 Holm p 0.407
+  ClipFL-style               ordinary         prior-proxy  +0.21 [ -0.40, +0.81] n20 no clear effect | lcval+div-prior  +0.64 [ +0.11, +1.16] n20 Holm p 0.215
+  ClipFL-style               skew             prior-proxy  -0.93 [ -1.89, +0.04] n20 no clear effect | lcval+div-prior  +1.84 [ +0.52, +3.15] n20 Holm p 0.104
+  ClipFL-style               quality80        prior-proxy  +2.10 [ +0.98, +3.21] n20 HELPS           | lcval+div-prior  +5.30 [ +4.43, +6.17] n20 Holm p 0.000
+  ClipFL-style               skew_quality80   prior-proxy  -2.22 [ -3.20, -1.24] n20 HURTS           | lcval+div-prior  +9.59 [ +8.02,+11.15] n20 Holm p 0.000
+  ClipFL-style               noise30          prior-proxy  +0.04 [ -0.57, +0.66] n20 no clear effect | lcval+div-prior  +2.30 [ +1.37, +3.23] n20 Holm p 0.001
+  ClipFL-style               skew_noise30     prior-proxy  -0.42 [ -1.39, +0.55] n20 no clear effect | lcval+div-prior  +7.36 [ +5.46, +9.26] n20 Holm p 0.000
+  ClipFL-style               classdep40       prior-proxy  +3.86 [ +2.68, +5.03] n20 HELPS           | lcval+div-prior  +5.14 [ +3.73, +6.56] n20 Holm p 0.000
+  ClipFL-style               skew_classdep40  prior-proxy  +1.94 [ +0.02, +3.86] n20 HELPS           | lcval+div-prior +12.91 [+10.03,+15.79] n20 Holm p 0.000
+  ClipFL-style               featperm         prior-proxy  +2.93 [ +1.67, +4.20] n20 HELPS           | lcval+div-prior  +1.74 [ +0.70, +2.79] n20 Holm p 0.034
+  ClipFL-style               skew_featperm    prior-proxy  +2.58 [ +1.10, +4.07] n20 HELPS           | lcval+div-prior  +4.23 [ +1.87, +6.59] n20 Holm p 0.021
+  ClipFL-style               dup              prior-proxy  +0.37 [ -0.15, +0.89] n20 no clear effect | lcval+div-prior  -0.41 [ -1.16, +0.34] n20 Holm p 1.000
+  ClipFL-style               skew_dup         prior-proxy  -2.16 [ -3.23, -1.09] n20 HURTS           | lcval+div-prior  +3.46 [ +1.65, +5.27] n20 Holm p 0.014
+  POOLED ten pass-4 regimes, FLTrust aggregation: prior-proxy  -2.80 [ -3.19, -2.40] n20 | lcval+div-prior  +8.91 [ +8.22, +9.60] n20 | rule-prior  +8.08 [ +7.44, +8.72] n20 | helps/none/hurts over 12 regimes: 0/6/6
+  POOLED ten pass-4 regimes, FLTrust score as selection: prior-proxy  +5.45 [ +4.80, +6.09] n20 | lcval+div-prior  +0.67 [ +0.28, +1.05] n20 | rule-prior  -0.16 [ -0.56, +0.23] n20 | helps/none/hurts over 12 regimes: 8/4/0
+  POOLED ten pass-4 regimes, ClipFL-style: prior-proxy  +1.01 [ +0.63, +1.39] n20 | lcval+div-prior  +5.10 [ +4.26, +5.94] n20 | rule-prior  +4.27 [ +3.45, +5.10] n20 | helps/none/hurts over 12 regimes: 5/5/2
+
+=== F5. FEMNIST digits, writers as clients (replay, 20 held-out pairs); Holm over 9 for the signal arms
+  cost: proxy measured - nominal estimates (fem_natural)  +1.94 [ +1.57, +2.32] n20
+  fem_natural     proxy AUC 87.19 | headroom  +1.38 [ +0.34, +2.42] n10 | proxy-random  +1.92 [ +1.37, +2.47] n20
+      lcval+div          - proxy  -1.40 [ -1.90, -0.90] n20 HURTS           Holm p 0.000 | share of headroom -100%
+      m:fem+div          - proxy  -0.91 [ -1.41, -0.41] n20 HURTS           Holm p 0.001 | share of headroom -65%
+      rule:excl:2.0+div  - proxy  -0.94 [ -1.38, -0.49] n20 HURTS           Holm p 0.001 | share of headroom -84%
+      lcval+div - rule  -0.46 [ -1.01, +0.09] n20 | m:fem+div - rule  +0.03 [ -0.37, +0.42] n20 | CP-SAT - Greedy with m:fem  +0.07 [ -0.16, +0.30] n20 | coverage step: m:fem+div - m:fem  -0.02 [ -0.18, +0.13] n20
+      decision time: CP-SAT 11.1 ms, Greedy 2.8 ms
+  fem_noise30     proxy AUC 80.07 | headroom  +8.27 [ +6.72, +9.81] n10 | proxy-random  -3.13 [ -3.74, -2.53] n20
+      lcval+div          - proxy  +4.76 [ +4.16, +5.36] n20 HELPS           Holm p 0.000 | share of headroom 59%
+      m:fem+div          - proxy  +5.02 [ +4.36, +5.69] n20 HELPS           Holm p 0.000 | share of headroom 61%
+      rule:excl:2.0+div  - proxy  +5.31 [ +4.67, +5.94] n20 HELPS           Holm p 0.000 | share of headroom 62%
+      lcval+div - rule  -0.54 [ -1.04, -0.05] n20 | m:fem+div - rule  -0.28 [ -0.69, +0.13] n20 | CP-SAT - Greedy with m:fem  +0.07 [ -0.22, +0.36] n20 | coverage step: m:fem+div - m:fem  +0.03 [ -0.21, +0.27] n20
+      decision time: CP-SAT 11.6 ms, Greedy 2.7 ms
+  fem_classdep40  proxy AUC 72.27 | headroom +16.32 [+14.15,+18.49] n10 | proxy-random  -9.10 [-10.08, -8.13] n20
+      lcval+div          - proxy +12.11 [+11.04,+13.19] n20 HELPS           Holm p 0.000 | share of headroom 78%
+      m:fem+div          - proxy +12.48 [+11.37,+13.60] n20 HELPS           Holm p 0.000 | share of headroom 80%
+      rule:excl:2.0+div  - proxy +11.69 [+10.71,+12.67] n20 HELPS           Holm p 0.000 | share of headroom 74%
+      lcval+div - rule  +0.42 [ -0.42, +1.27] n20 | m:fem+div - rule  +0.79 [ -0.00, +1.59] n20 | CP-SAT - Greedy with m:fem  -0.05 [ -0.23, +0.14] n20 | coverage step: m:fem+div - m:fem  -0.16 [ -0.32, +0.01] n20
+      decision time: CP-SAT 10.7 ms, Greedy 2.7 ms
+
+=== Physical FEMNIST episodes versus calibrated replay of the same episodes
+--- fem_cost (regime fem_natural, 8 preregistered episode seeds)
+  physical proxy              n 8: AUC 85.28 failures 12.0 successes 172 rounds 39 bad-share 0.00
+  physical proxy@nominal      n 8: AUC 84.21 failures 17.4 successes 156 rounds 35 bad-share 0.00
+  replay   proxy              n 8: AUC 86.07 failures 6.6 successes 184 rounds 41 bad-share 0.00
+  replay   proxy@nominal      n 8: AUC 85.12 failures 11.6 successes 166 rounds 36 bad-share 0.00
+  physical proxy - proxy@nominal: AUC  +1.07 [ +0.07, +2.08] n8 | failures  -5.38 [ -9.00, -1.75] n8
+  replay   proxy - proxy@nominal: AUC  +0.95 [ -0.24, +2.14] n8 | failures  -5.00 [ -7.32, -2.68] n8
+  physical - replay AUC, proxy             :  -0.78 [ -1.41, -0.16] n8
+  physical - replay AUC, proxy@nominal     :  -0.91 [ -1.59, -0.23] n8
+  observed/predicted completion per attempt: {'ws_gpu': '1.99 (n 587)', 'ws_cpu': '2.14 (n 585)', 'pi5': '1.06 (n 584)', 'pi4': '1.08 (n 585)', 'pi3': '1.05 (n 489)'}
+--- fem_signal (regime fem_noise30, 8 preregistered episode seeds)
+  physical lcval+div          n 8: AUC 83.48 failures 7.2 successes 189 rounds 43 bad-share 0.12
+  physical m:fem+div          n 8: AUC 83.76 failures 6.8 successes 194 rounds 47 bad-share 0.13
+  physical rule:excl:2.0+div  n 8: AUC 84.23 failures 8.2 successes 186 rounds 42 bad-share 0.19
+  physical proxy              n 8: AUC 79.72 failures 10.6 successes 177 rounds 40 bad-share 0.64
+  replay   lcval+div          n 8: AUC 83.56 failures 3.6 successes 202 rounds 48 bad-share 0.10
+  replay   m:fem+div          n 8: AUC 84.05 failures 3.5 successes 204 rounds 48 bad-share 0.13
+  replay   rule:excl:2.0+div  n 8: AUC 84.82 failures 4.5 successes 199 rounds 46 bad-share 0.17
+  replay   proxy              n 8: AUC 80.22 failures 4.4 successes 195 rounds 45 bad-share 0.64
+  physical lcval+div - proxy: AUC  +3.75 [ +2.55, +4.96] n8 | failures  -3.38 [ -6.34, -0.41] n8
+  replay   lcval+div - proxy: AUC  +3.33 [ +1.77, +4.89] n8 | failures  -0.75 [ -3.19, +1.69] n8
+  physical m:fem+div - proxy: AUC  +4.04 [ +2.59, +5.49] n8 | failures  -3.88 [ -7.46, -0.29] n8
+  replay   m:fem+div - proxy: AUC  +3.82 [ +1.94, +5.71] n8 | failures  -0.88 [ -3.46, +1.71] n8
+  physical rule:excl:2.0+div - proxy: AUC  +4.51 [ +2.70, +6.32] n8 | failures  -2.38 [ -5.72, +0.97] n8
+  replay   rule:excl:2.0+div - proxy: AUC  +4.60 [ +2.81, +6.39] n8 | failures  +0.12 [ -3.54, +3.79] n8
+  physical lcval+div - rule:excl:2.0+div: AUC  -0.76 [ -2.22, +0.71] n8 | failures  -1.00 [ -2.73, +0.73] n8
+  replay   lcval+div - rule:excl:2.0+div: AUC  -1.27 [ -2.53, -0.01] n8 | failures  -0.88 [ -2.69, +0.94] n8
+  physical - replay AUC, lcval+div         :  -0.08 [ -0.69, +0.53] n8
+  physical - replay AUC, m:fem+div         :  -0.29 [ -1.29, +0.72] n8
+  physical - replay AUC, rule:excl:2.0+div :  -0.59 [ -1.95, +0.76] n8
+  physical - replay AUC, proxy             :  -0.50 [ -1.65, +0.64] n8
+  observed/predicted completion per attempt: {'ws_gpu': '1.86 (n 1352)', 'ws_cpu': '2.17 (n 1351)', 'pi5': '1.07 (n 1347)', 'pi4': '1.07 (n 1363)', 'pi3': '1.04 (n 792)'}

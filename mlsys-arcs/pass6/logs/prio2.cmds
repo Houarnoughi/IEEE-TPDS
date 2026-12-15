@@ -1,0 +1,81 @@
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@bench20 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@bench20 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@bench20 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@bench20 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay tight_cost proxy@bench20 4
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9800 9809 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9810 9819 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L0 {G} 9810 9819 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9800 9809 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9810 9819 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L05 {G} 9810 9819 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9800 9809 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9810 9819 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L15 {G} 9810 9819 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9800 9809 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9810 9819 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary_L20 {G} 9810 9819 proxy@bench20
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 4
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 5
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 6
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 7
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 8
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 9
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 10
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay ctl_cost proxy@bench20 11
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 4
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 5
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 6
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay cont_cost proxy@bench20 7
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 0
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 1
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 2
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 3
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 4
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 5
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 6
+env ARCS_SERVER_DEV=cuda:{G} $HOME/research/arcs-opt/.venv/bin/python aopt6/phys6.py replay nopi4_cost proxy@bench20 7
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10200 10209 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10210 10219 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10200 10209 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10210 10219 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10200 10209 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L0 {G} 10210 10219 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10200 10209 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10210 10219 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10200 10209 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10210 10219 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10200 10209 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L20 {G} 10210 10219 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10200 10209 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10210 10219 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10200 10209 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10210 10219 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10200 10209 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L05 {G} 10210 10219 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10200 10209 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10210 10219 proxy
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10200 10209 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10210 10219 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10200 10209 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary_L15 {G} 10210 10219 proxy@bench20

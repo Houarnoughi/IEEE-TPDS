@@ -1,0 +1,6 @@
+device,order,train_s,src
+RTX PRO 4000,0,0.08533,cost_table2.json:cnn.tiers.ws_gpu.train_s
+Xeon W-2123,1,0.1199,cost_table2.json:cnn.tiers.ws_cpu.train_s
+RPi 5,2,0.4195,cost_table2.json:cnn.tiers.pi5.train_s
+RPi 4B,3,1.24,cost_table2.json:cnn.tiers.pi4.train_s
+RPi 3B+,4,2.405,cost_table2.json:cnn.tiers.pi3.train_s

@@ -1,0 +1,408 @@
+{
+ "id": "arcsopt_pass6_v1_partB",
+ "frozen_at": "2026-11-24T18:47:21+0400",
+ "frozen_before_any_heldout_run_listed_here": true,
+ "part_A": "manifests/ARCSOPT_PASS6_v1_partA.json (sha256 902ed6f5d3dc11c0478fef3054c6a978a1f4a71c3d0a664a5dc7a00481d473b6); its family-A result was seen before this freeze",
+ "rules": "as part A: paired differences, 95% Student-t, Holm inside each family, HELPS = mean >= +1.0 pp and interval above zero, HURTS = interval below zero. The metric is the time-averaged accuracy (TAA), called AUC in passes 1-5.",
+ "code_change_since_part_A": "world6.py and controllers6.py gained the option '@charge:<s>' (server scoring time charged inside the round deadline; default off, so part-A runs are unaffected) and the pretrained ResNet-18 workload; nets6.py gained 'resnet18p'",
+ "family_B": {
+  "question": "how does Oort WITH its published safeguards compare with the loss-seeking utility, the loss rule, FLTrust's score and the learned signal under the same feasibility decoder, and how much of the loss-seeking failure is due to the missing safeguards?",
+  "implementation": "controllers6.Oort: port of the public selector (SymbioticLab/Oort oort/oort.py getTopK, pacer, get_blacklist, get_norm; FedScale default parameters), statistical utility from the client-reported root-mean-square loss, 1.3x over-commit, profiles and feasibility through the common decoder",
+  "development": "four settings on dev seeds 100-109, ten pass-4 regimes, mean gain over the loss-seeking proxy: public defaults (cut-off 0.05, no blacklist) +2.37; cut-off 0.95 +1.96; blacklist 10 +3.48; cut-off 0.95 and blacklist 10 +3.78 (selected by the largest mean). lcval+div and the rule gained +6.08 and +4.66 on these seeds in pass 5.",
+  "arms": {
+   "selected": "oort:c0.95:b10",
+   "public_defaults": "oort",
+   "ablations_of_selected": {
+    "regimes": [
+     "ordinary",
+     "skew",
+     "quality80",
+     "noise30",
+     "classdep40",
+     "featperm"
+    ],
+    "arms": [
+     "oort:c0.95",
+     "oort:c0.95:b10:-clip",
+     "oort:c0.95:b10:-sample",
+     "oort:c0.95:b10:-sys",
+     "oort:c0.95:b10:-explore",
+     "oort:none"
+    ],
+    "meaning": "no blacklist; no utility clipping; deterministic top-k instead of probabilistic sampling; no duration penalty and pacer; no exploration; none of the four safeguards and no blacklist"
+   }
+  },
+  "pairs": "pass-5 held-out pairs 9800-9819 (Oort has never been run on them); 14 Fashion-MNIST regimes and 3 FEMNIST regimes; paired with the pass-6 proxy runs of part A; compared with the frozen pass-5 runs of the rule, FLTrust score and lcval+div on the same pairs",
+  "contrasts": "selected Oort minus proxy per regime (Holm over 17) and pooled over the ten pass-4 regimes; lcval+div, rule and FLTrust score minus selected Oort pooled over the ten regimes (3 tests, Holm) and per regime (descriptive); share of the proxy-to-lcval+div gap closed by Oort = (Oort - proxy)/(lcval+div - proxy), pooled; each ablation minus selected Oort pooled over six regimes (Holm over 6)"
+ },
+ "family_C": {
+  "question": "do the main findings hold at 100 and 200 clients?",
+  "regimes": [
+   "n100k10_ordinary",
+   "n100k10_noise30",
+   "n100k10_classdep40",
+   "n100k20_ordinary",
+   "n100k20_noise30",
+   "n100k20_classdep40",
+   "n200k10_ordinary",
+   "n200k10_noise30",
+   "n200k10_classdep40",
+   "n200k20_ordinary",
+   "n200k20_noise30",
+   "n200k20_classdep40"
+  ],
+  "pairs": [
+   [
+    10000,
+    10000
+   ],
+   [
+    10001,
+    10001
+   ],
+   [
+    10002,
+    10002
+   ],
+   [
+    10003,
+    10003
+   ],
+   [
+    10004,
+    10004
+   ],
+   [
+    10005,
+    10005
+   ],
+   [
+    10006,
+    10006
+   ],
+   [
+    10007,
+    10007
+   ],
+   [
+    10008,
+    10008
+   ],
+   [
+    10009,
+    10009
+   ],
+   [
+    10010,
+    10010
+   ],
+   [
+    10011,
+    10011
+   ],
+   [
+    10012,
+    10012
+   ],
+   [
+    10013,
+    10013
+   ],
+   [
+    10014,
+    10014
+   ],
+   [
+    10015,
+    10015
+   ],
+   [
+    10016,
+    10016
+   ],
+   [
+    10017,
+    10017
+   ],
+   [
+    10018,
+    10018
+   ],
+   [
+    10019,
+    10019
+   ]
+  ],
+  "setting": "see REGIMES_v1.json: tier proportions of pass 2, byte budgets scaled with K, bandwidth dynamics from 40 real 4G/LTE throughput logs (Ghent dataset) rescaled to per-client medians (tier median x lognormal, sigma 0.5), heterogeneous two-state availability (synthetic). Value model: frozen pass-4 lcval (fitted at 24 clients). Rule and Oort settings as frozen. No tuning at scale; five development seeds were run as a sanity check only.",
+  "arms": {
+   "ordinary": [
+    "proxy",
+    "proxy@nominal",
+    "cpsat:proxy",
+    "random"
+   ],
+   "defect": [
+    "proxy",
+    "random",
+    "rule:excl:2.0+div",
+    "fltrust",
+    "lcval+div",
+    "oort:c0.95:b10"
+   ],
+   "noise30_extra": [
+    "cpsat:lcval",
+    "lcval",
+    "oracle"
+   ]
+  },
+  "oracle_note": "hindsight oracle on a sampled pool of 3K truly feasible clients and 2,000 selection images per round: a LOWER bound on the full hindsight headroom; noise30 regimes only (cost)",
+  "contrasts": "F-C1 cost: proxy minus proxy@nominal in the 4 ordinary settings (Holm 4); F-C2 search: cpsat:proxy minus proxy (4 ordinary) and cpsat:lcval minus lcval (4 noise30) (Holm 8); F-C3 quality: lcval+div, rule, fltrust, selected Oort minus proxy in the 8 defect settings (Holm 32) and share of the sampled-pool headroom in noise30",
+  "finding_holds_if": "C1: HELPS in all four settings; C2: no HELPS verdict; C3: at least one quality check HELPS in every defect setting"
+ },
+ "family_D": {
+  "question": "do the core contrasts hold on a larger workload with different compute and upload sizes?",
+  "workload": "CIFAR-10, ImageNet-pretrained ResNet-18 (torchvision weights file sha256 prefix f37072fd) fine-tuned at 64x64 with frozen BatchNorm; 11,172,042 trainable values; frames 44.7 / 11.2 / 5.6 MB; 5 local SGD steps, batch 32, lr 0.01 (lr chosen between 0.01 and 0.03 on one development seed)",
+  "cost_table": "out/cost_table6.json (sha256 47358753913eebe566ce78d7c290ba3432451da5e6084819819304aa962d46a1): measured on the five endpoints with the pass-6 client; held-out validation jobs at another shaping rate: observed/predicted 0.983 (0.939-1.006, n = 5)",
+  "why_not_from_scratch": "a from-scratch CIFAR-stem ResNet-18 (GroupNorm) reached 16% accuracy in 33 rounds on a development seed and needs 30.7 / 97.7 / 169.1 s for 10 local steps on the Pi 5 / Pi 4 / Pi 3B+ (measured); it is reported as infeasible for this study, not used",
+  "regimes": [
+   "cifarp_ordinary",
+   "cifarp_noise30",
+   "cifarp_quality80"
+  ],
+  "pairs": [
+   [
+    10200,
+    10200
+   ],
+   [
+    10201,
+    10201
+   ],
+   [
+    10202,
+    10202
+   ],
+   [
+    10203,
+    10203
+   ],
+   [
+    10204,
+    10204
+   ],
+   [
+    10205,
+    10205
+   ],
+   [
+    10206,
+    10206
+   ],
+   [
+    10207,
+    10207
+   ],
+   [
+    10208,
+    10208
+   ],
+   [
+    10209,
+    10209
+   ],
+   [
+    10210,
+    10210
+   ],
+   [
+    10211,
+    10211
+   ],
+   [
+    10212,
+    10212
+   ],
+   [
+    10213,
+    10213
+   ],
+   [
+    10214,
+    10214
+   ],
+   [
+    10215,
+    10215
+   ],
+   [
+    10216,
+    10216
+   ],
+   [
+    10217,
+    10217
+   ],
+   [
+    10218,
+    10218
+   ],
+   [
+    10219,
+    10219
+   ]
+  ],
+  "arms": {
+   "ordinary": [
+    "proxy",
+    "proxy@nominal",
+    "cpsat:proxy",
+    "random"
+   ],
+   "defect": [
+    "proxy",
+    "random",
+    "rule:excl:2.0+div",
+    "fltrust",
+    "lcval+div",
+    "oort:c0.95:b10",
+    "oracle"
+   ],
+   "noise30_extra": [
+    "cpsat:lcval",
+    "lcval"
+   ]
+  },
+  "notes": "value model, rule and Oort settings transferred unchanged from Fashion-MNIST; one development seed per arm was run as a sanity check; oracle on a sampled pool of 12 candidates and 1,000 selection images, all 20 pairs",
+  "contrasts": "cost: proxy minus proxy@nominal; search: cpsat minus greedy (2 tests); quality: four signals minus proxy in two defect regimes (Holm 8) and recovered share of the sampled-pool headroom"
+ },
+ "family_G": {
+  "question": "what does the learned signal (and FLTrust's score) cost when the measured server scoring time is charged inside the round deadline?",
+  "measured": {
+   "cnn_cpu_K20": {
+    "device": "cpu",
+    "K": 20,
+    "model": "cnn",
+    "fedavg_ms": [
+     12.427309062331915,
+     13.474358292296527
+    ],
+    "with_learned_scoring_ms": [
+     1208.5498226806521,
+     1260.6215618085114
+    ],
+    "learned_scoring_ms": [
+     1196.1225136183202,
+     1247.1472035162149
+    ],
+    "fltrust_score_ms": [
+     166.8438974302262,
+     168.3881841832772
+    ],
+    "threads": 4
+   },
+   "cnn_cpu_K6": {
+    "device": "cpu",
+    "K": 6,
+    "model": "cnn",
+    "fedavg_ms": [
+     3.0373428016901016,
+     3.974723443388937
+    ],
+    "with_learned_scoring_ms": [
+     362.56661964580417,
+     377.34257662668824
+    ],
+    "learned_scoring_ms": [
+     359.52927684411407,
+     373.3678531832993
+    ],
+    "fltrust_score_ms": [
+     167.18270746059716,
+     173.8394292537123
+    ],
+    "threads": 4
+   },
+   "cnn_cuda0_K20": {
+    "device": "cuda:0",
+    "K": 20,
+    "model": "cnn",
+    "fedavg_ms": [
+     3.591502085328102,
+     4.089794214814901
+    ],
+    "with_learned_scoring_ms": [
+     161.63389896973968,
+     190.5964617151767
+    ],
+    "learned_scoring_ms": [
+     158.04239688441157,
+     186.5066675003618
+    ],
+    "fltrust_score_ms": [
+     123.09652543626726,
+     149.80087501462546
+    ],
+    "threads": 4
+   },
+   "cnn_cuda0_K6": {
+    "device": "cuda:0",
+    "K": 6,
+    "model": "cnn",
+    "fedavg_ms": [
+     1.4250362291932106,
+     5.832968512549983
+    ],
+    "with_learned_scoring_ms": [
+     43.44979394227266,
+     75.20806859247386
+    ],
+    "learned_scoring_ms": [
+     42.02475771307945,
+     69.37510007992388
+    ],
+    "fltrust_score_ms": [
+     120.8266553003341,
+     122.86844335030764
+    ],
+    "threads": 4
+   }
+  },
+  "charge": "worst case measured on this server: CPU (4 threads) at K = 6: learned signal 0.360 s, FLTrust score 0.167 s per round (GPU: 0.042 and 0.121 s). Charged = client deadline shortened by that time and every round lengthened by it.",
+  "arms": [
+   "lcval+div",
+   "lcval+div@charge:0.360",
+   "fltrust",
+   "fltrust@charge:0.167"
+  ],
+  "pairs": "9800-9819, ten pass-4 regimes, all four arms run in the pass-6 environment",
+  "contrasts": "charged minus uncharged per arm, pooled over ten regimes (2 tests) and per regime; charged arm minus proxy pooled"
+ },
+ "physical": "manifests/PHYSICAL_v1.json (sha256 f6fcc21a4c78e224290910b428b6f8cba7bbb8696976103ad6b5522b7a70f1c1), frozen and launched before this file",
+ "code": {
+  "aopt6/analyzeA.py": "fb5e0b0d2c0223b25cc2b380e25c28c3152e79b0ba638acdb984ff5b22e791b5",
+  "aopt6/bench_board.py": "c5b5f2d0104ae17021f57ecd7459058e988b82f0cfd0d87251f99589fe8f2ea5",
+  "aopt6/bench_scoring.py": "09de6478f17fff7a061c69a0458d758b9f47f35d47478e60b01d9ed095e76317",
+  "aopt6/bgload.py": "3f18c0ae4515de7f1bad630657c33945074d3efc82f027ceaebd4f49d38bceb4",
+  "aopt6/board.py": "c8d25634b0c21e0e9ea44fb4cca47c259d94b8a9435e53536cede4f985e1e06a",
+  "aopt6/codec.py": "f827e58df56652a387e86ceda534a76fb5b5a1db6f76f779add1fd75b3789f98",
+  "aopt6/controllers6.py": "01723722111b7f4cdee2310975c65af2abd2283cf16ad3293992bd4c77d966ec",
+  "aopt6/lib6.py": "c31a017ae951734ad16301dac29fe4739b1326ea28518f74b0d4bdb1b334b128",
+  "aopt6/linkmeas.py": "42250cf07ab91fd24f5a9aa4c62c6593a962e73ea57cce96a3c0292b16046dcb",
+  "aopt6/nets6.py": "d37067307934be0451f6d3b64088088da6b5db0579854e9f4e02dc553a16e879",
+  "aopt6/phys6.py": "f13371b6fc639e59dee7fb1ff4fae22eefc899386557593d9be0dd528b90b8bb",
+  "aopt6/phys_client6.py": "2ffea036ac626a02476b692ac9350b11d39157c75330f495a833d9ba12672a79",
+  "aopt6/profile6.py": "e268af58a2f5d509a05db76b6055c94f71baa799c95aaa847658142c166d4f73",
+  "aopt6/run6.py": "81b82c8654e47be81b89279a47147975ad1310b2a1106d0a1eee268017415785",
+  "aopt6/run6a.py": "551837524d0b643ebb8aba555a4260157fb5e31e467cfb45dfe6c72d86e5483a",
+  "aopt6/run6h.py": "13adb1c77abdbccd18405b0369887037819999ca828480af59bfff6d9673a335",
+  "aopt6/world6.py": "4b06e8880d295814d9a693503736ca76bbee122344d24586491c4e5cdb744ad1"
+ },
+ "models": {
+  "lcval": "d171e9f193b5c6262f4ae80230fbafb18c99b789f9d102293d9d3a659f4e7251",
+  "resnet18p_init": "7a4a55b670020a11069c7e741e0c23744227844c5112a8f9898d7e145e9fe018"
+ },
+ "regimes_sha256": "9434fb697eb4d9f64e46daf12ce4cf9bd66e0cf594bbd1ef0a4ed00ba6b0418e",
+ "traces": {
+  "ghent_zip_sha256": "1e5a6d0d2720341baaf5843a1e9962e5e5299746e71034255e2ecd2135d09732"
+ }
+}

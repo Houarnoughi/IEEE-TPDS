@@ -1,0 +1,104 @@
+
+=== Track A, ordinary regime, held-out (test split, 12 seed/trace pairs)
+  controller        runs  AUC% (SD)     final%  acc@30s  acc@12.5MB  MB     s    rounds succ  fail  empty jain  t_target(s) [unreached]  repairs  decision ms mean/max
+  static_tier        12  70.89 (3.35)   73.9    73.1     73.2     25.0    29    15    62  22.8   0.2 0.78    12.9 [0]      0.0      0.05/    3.1
+  random_feasible    12  70.30 (1.76)   74.8    75.9     72.9     24.9    37    19    63  41.8   0.2 0.63    15.1 [0]      0.0      0.10/    3.1
+  greedy_simple      12  73.90 (1.85)   80.4    79.9     79.4     19.0    61    31   132  52.1   0.0 0.51    12.3 [0]      0.0      0.63/   17.5
+  greedy_measured    12  76.79 (1.39)   81.1    79.8     79.4     24.9    56    36   205   8.1   0.0 0.52     7.9 [0]      0.0      0.75/    6.7
+  cpsat_1round       12  75.06 (1.96)   78.1    80.1     78.1     24.9    36    21   120   6.9   0.0 0.53     9.0 [0]      0.0     10.20/  481.3
+  planner_H4         12  75.22 (2.18)   78.2    80.7     78.2     24.9    37    22   121   7.3   0.0 0.55     8.7 [0]      0.0     48.20/  745.5
+  ppo_long           12  38.70 (5.65)   78.0    25.5     78.0      9.6    61    46    69  22.2  29.8 0.60    40.7 [0]    208.6     12.53/   41.2
+  ppo_myopic         12  66.68 (8.39)   81.0    77.1     79.6     19.5    61    37   154  18.2   7.9 0.69    18.9 [0]    375.8      1.94/    9.6
+  cpsat_1round solver: solves 257, optimal 257, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 5.0 ms
+  planner_H4 solver: solves 259, optimal 259, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 34.0 ms
+  paired contrasts on AUC (percentage points):
+  1 profiling: greedy_measured - greedy_simple                     +2.89 pp SD  1.53 95% t [ +1.92,  +3.87] pos 12/12
+  2 one-round search: cpsat_1round - greedy_measured               -1.73 pp SD  1.74 95% t [ -2.84,  -0.63] pos 0/12
+  3 planning: planner_H4 - cpsat_1round                            +0.16 pp SD  2.42 95% t [ -1.37,  +1.70] pos 5/12
+  4a learning: ppo_long - greedy_measured (strongest non-RL on dev)  -38.09 pp SD  6.16 95% t [-42.00, -34.17] pos 0/12
+  4b horizon: ppo_long - ppo_myopic                               -27.98 pp SD 10.21 95% t [-34.47, -21.50] pos 0/12
+     ppo_myopic - greedy_measured                                 -10.11 pp SD  8.41 95% t [-15.45,  -4.76] pos 1/12
+     greedy_measured - static_tier                                 +5.90 pp SD  2.75 95% t [ +4.15,  +7.64] pos 12/12
+     greedy_measured - random_feasible                             +6.49 pp SD  2.33 95% t [ +5.00,  +7.97] pos 12/12
+     failures: greedy_measured - greedy_simple (count)            -44.00  SD 10.15 95% t [-50.45, -37.55] pos 0/12
+     final accuracy: cpsat_1round - greedy_measured                -3.01 pp SD  4.57 95% t [ -5.92,  -0.11] pos 4/12
+
+=== Track A, coupled regime, held-out (test split, 12 seed/trace pairs)
+  controller        runs  AUC% (SD)     final%  acc@30s  acc@12.5MB  MB     s    rounds succ  fail  empty jain  t_target(s) [unreached]  repairs  decision ms mean/max
+  static_tier        12  69.82 (3.41)   71.7    71.6     73.2     24.9    30    15    62  23.1   0.3 0.79    12.9 [0]      0.0      0.05/    3.1
+  random_feasible    12  70.86 (2.74)   74.7    73.8     75.1     24.9    39    21    67  40.8   0.8 0.74    14.3 [0]      0.0      0.13/    6.6
+  greedy_simple      12  73.88 (1.44)   82.1    78.7     76.7     19.6    61    34   147  32.9   0.9 0.89    11.0 [0]      0.0      0.33/    6.5
+  greedy_measured    12  74.83 (1.48)   78.7    78.2     76.7     21.2    61    38   173   8.3   1.4 0.90     8.3 [0]      0.0      0.51/    6.4
+  cpsat_1round       12  74.55 (1.76)   79.1    78.5     77.6     24.9    48    29   133   8.5   1.0 0.89     9.2 [0]      0.0      5.79/  548.5
+  planner_H4         12  74.02 (1.55)   76.6    79.5     78.9     25.0    48    29   134   6.4   0.8 0.90     8.8 [0]      0.0     21.46/  573.3
+  ppo_long           12  39.87 (11.55)   78.5    33.8     77.6     11.0    61    48    86  12.4  30.2 0.88    38.8 [0]    142.6     10.03/   35.7
+  ppo_myopic         12  74.88 (1.80)   80.1    79.3     77.1     20.4    61    34   158  24.2   0.8 0.92     9.9 [0]    149.5     16.11/   44.1
+  cpsat_1round solver: solves 339, optimal 339, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 2.4 ms
+  planner_H4 solver: solves 340, optimal 340, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 12.2 ms
+  paired contrasts on AUC (percentage points):
+  1 profiling: greedy_measured - greedy_simple                     +0.95 pp SD  0.64 95% t [ +0.54,  +1.35] pos 12/12
+  2 one-round search: cpsat_1round - greedy_measured               -0.28 pp SD  0.73 95% t [ -0.74,  +0.19] pos 5/12
+  3 planning: planner_H4 - cpsat_1round                            -0.53 pp SD  1.06 95% t [ -1.20,  +0.14] pos 3/12
+  4a learning: ppo_long - greedy_measured (strongest non-RL on dev)  -34.96 pp SD 11.62 95% t [-42.34, -27.57] pos 0/12
+  4b horizon: ppo_long - ppo_myopic                               -35.01 pp SD 11.54 95% t [-42.34, -27.67] pos 0/12
+     ppo_myopic - greedy_measured                                  +0.05 pp SD  0.95 95% t [ -0.55,  +0.65] pos 6/12
+     greedy_measured - static_tier                                 +5.01 pp SD  2.61 95% t [ +3.35,  +6.67] pos 12/12
+     greedy_measured - random_feasible                             +3.96 pp SD  2.45 95% t [ +2.41,  +5.52] pos 12/12
+     failures: greedy_measured - greedy_simple (count)            -24.58  SD  3.65 95% t [-26.91, -22.26] pos 0/12
+     final accuracy: cpsat_1round - greedy_measured                +0.46 pp SD  7.13 95% t [ -4.07,  +5.00] pos 5/12
+
+=== Track A, nocap regime, held-out (test split, 12 seed/trace pairs)
+  controller        runs  AUC% (SD)     final%  acc@30s  acc@12.5MB  MB     s    rounds succ  fail  empty jain  t_target(s) [unreached]  repairs  decision ms mean/max
+  greedy_measured    12  76.88 (1.41)   82.9    79.8     79.4     27.3    61    39   225   8.3   0.0 0.51     7.9 [0]      0.0      0.75/    6.7
+  cpsat_1round       12  76.52 (1.35)   81.3    80.1     78.1     43.8    61    37   210  10.1   0.0 0.51     9.0 [0]      0.0      8.27/  534.5
+  planner_H4         12  76.48 (1.18)   82.8    80.7     78.2     42.5    61    36   206  10.8   0.0 0.53     8.7 [0]      0.0     41.67/  776.4
+  cpsat_1round solver: solves 441, optimal 441, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 4.2 ms
+  planner_H4 solver: solves 434, optimal 434, feasible-only 0, fallbacks 0, max gap 0.0000, mean solve 30.1 ms
+  paired contrasts on AUC (percentage points):
+  2 one-round search: cpsat_1round - greedy_measured               -0.36 pp SD  0.35 95% t [ -0.59,  -0.14] pos 2/12
+  3 planning: planner_H4 - cpsat_1round                            -0.04 pp SD  0.38 95% t [ -0.28,  +0.20] pos 4/12
+     final accuracy: cpsat_1round - greedy_measured                -1.58 pp SD  4.04 95% t [ -4.15,  +0.98] pos 4/12
+
+=== RL training cost (development split, training seeds 1000-1399)
+  ppo_coupled_long.pt          gamma 0.99: warm start {'bc_episodes': 36, 'bc_states': 1367, 'bc_agreement': 0.9653438329696655, 'bc_wall_s': 80.37633085250854}; PPO iterations 60, FL episodes incl. warm start 756, env steps 25817, wall 18.0 min; training-seed AUC first 5 iters 76.34 -> last 5 74.27
+  ppo_coupled_myopic.pt        gamma 0.0: warm start {'bc_episodes': 36, 'bc_states': 1367, 'bc_agreement': 0.9653438329696655, 'bc_wall_s': 75.57728743553162}; PPO iterations 60, FL episodes incl. warm start 756, env steps 25707, wall 18.0 min; training-seed AUC first 5 iters 76.36 -> last 5 76.29
+  ppo_ordinary_long.pt         gamma 0.99: warm start {'bc_episodes': 36, 'bc_states': 1293, 'bc_agreement': 0.9202113747596741, 'bc_wall_s': 73.34317326545715}; PPO iterations 60, FL episodes incl. warm start 756, env steps 24389, wall 17.5 min; training-seed AUC first 5 iters 77.86 -> last 5 76.09
+  ppo_ordinary_myopic.pt       gamma 0.0: warm start {'bc_episodes': 36, 'bc_states': 1293, 'bc_agreement': 0.9202113747596741, 'bc_wall_s': 76.18876719474792}; PPO iterations 60, FL episodes incl. warm start 756, env steps 25165, wall 17.5 min; training-seed AUC first 5 iters 77.84 -> last 5 77.73
+
+=== Track B: search efficiency on the development bundle (20 optimizer runs)
+  hypervolume (normalised; reference AUC 0.50 / 80 MB) after n expensive evaluations, mean (SD) over optimizer seeds
+  random           runs 5: n=12: 0.7263 (0.0082)  n=24: 0.7386 (0.0088)  n=36: 0.7469 (0.0068)  n=48: 0.7517 (0.0036)  n=60: 0.7525 (0.0035) | search wall 3.6 min, optimizer overhead 0.0 s, FL runs 180, unique evals 60.0, duplicates/cache hits 0.0
+  ga_nsga2         runs 5: n=12: 0.7263 (0.0082)  n=24: 0.7298 (0.0089)  n=36: 0.7330 (0.0074)  n=48: 0.7376 (0.0081)  n=60: 0.7396 (0.0080) | search wall 3.4 min, optimizer overhead 0.1 s, FL runs 172, unique evals 57.4, duplicates/cache hits 2.6
+  pso_mopso        runs 5: n=12: 0.7263 (0.0082)  n=24: 0.7390 (0.0069)  n=36: 0.7423 (0.0076)  n=48: 0.7457 (0.0075)  n=60: 0.7480 (0.0082) | search wall 3.6 min, optimizer overhead 0.0 s, FL runs 180, unique evals 60.0, duplicates/cache hits 0.0
+  mobo_gp_parego   runs 5: n=12: 0.7263 (0.0082)  n=24: 0.7473 (0.0044)  n=36: 0.7572 (0.0043)  n=48: 0.7623 (0.0013)  n=60: 0.7642 (0.0020) | search wall 4.2 min, optimizer overhead 19.2 s, FL runs 180, unique evals 60.0, duplicates/cache hits 0.0
+  HV@36: ga_nsga2 - random (paired by optimizer seed, shared initial design)   -1.39 x0.01 SD  1.03 95% t [ -2.67,  -0.11] pos 0/5
+  HV@36: pso_mopso - random (paired by optimizer seed, shared initial design)   -0.45 x0.01 SD  0.31 95% t [ -0.83,  -0.07] pos 0/5
+  HV@36: mobo_gp_parego - random (paired by optimizer seed, shared initial design)   +1.03 x0.01 SD  0.84 95% t [ -0.02,  +2.07] pos 4/5
+  HV@60: ga_nsga2 - random (paired by optimizer seed, shared initial design)   -1.29 x0.01 SD  0.88 95% t [ -2.38,  -0.21] pos 0/5
+  HV@60: pso_mopso - random (paired by optimizer seed, shared initial design)   -0.45 x0.01 SD  0.53 95% t [ -1.11,  +0.21] pos 1/5
+  HV@60: mobo_gp_parego - random (paired by optimizer seed, shared initial design)   +1.17 x0.01 SD  0.40 95% t [ +0.68,  +1.66] pos 5/5
+  HV@60: mobo_gp_parego - ga_nsga2                                 +2.46 x0.01 SD  0.99 95% t [ +1.24,  +3.69] pos 5/5
+  HV@60: mobo_gp_parego - pso_mopso                                +1.62 x0.01 SD  0.81 95% t [ +0.62,  +2.62] pos 5/5
+  HV@60: ga_nsga2 - pso_mopso                                      -0.84 x0.01 SD  1.21 95% t [ -2.35,  +0.67] pos 1/5
+  development objective ranges over all 1200 evaluations: AUC 0.623-0.797, bytes 2.3-70.5 MB; corr(AUC, bytes) +0.85
+
+=== Track B: held-out finalists (test split, 12 pairs). Untuned anchor: dev AUC 77.99 / 25.8 MB; held-out AUC 76.88 / 27.3 MB
+  random           max_auc                      held-out AUC 78.73 (SD over runs 0.20) bytes  40.0 MB | vs anchor: AUC +1.85 pp, bytes +47% | dominates anchor in 0/5 runs
+  random           knee                         held-out AUC 71.99 (SD over runs 1.26) bytes  10.8 MB | vs anchor: AUC -4.89 pp, bytes -61% | dominates anchor in 0/5 runs
+  random           min_bytes_at_anchor_quality  held-out AUC 75.78 (SD over runs 0.29) bytes  22.6 MB | vs anchor: AUC -1.10 pp, bytes -17% | dominates anchor in 0/5 runs
+  random           held-out hypervolume of the 3 finalists: mean 0.6628 (SD 0.0157); anchor alone 0.5059
+  ga_nsga2         max_auc                      held-out AUC 78.25 (SD over runs 0.37) bytes  42.2 MB | vs anchor: AUC +1.37 pp, bytes +55% | dominates anchor in 0/5 runs
+  ga_nsga2         knee                         held-out AUC 71.91 (SD over runs 1.48) bytes  11.7 MB | vs anchor: AUC -4.97 pp, bytes -57% | dominates anchor in 0/5 runs
+  ga_nsga2         min_bytes_at_anchor_quality  held-out AUC 76.35 (SD over runs 0.87) bytes  25.7 MB | vs anchor: AUC -0.53 pp, bytes -6% | dominates anchor in 0/5 runs
+  ga_nsga2         held-out hypervolume of the 3 finalists: mean 0.6429 (SD 0.0262); anchor alone 0.5059
+  pso_mopso        max_auc                      held-out AUC 78.42 (SD over runs 0.27) bytes  44.1 MB | vs anchor: AUC +1.54 pp, bytes +61% | dominates anchor in 0/5 runs
+  pso_mopso        knee                         held-out AUC 71.83 (SD over runs 0.82) bytes  10.4 MB | vs anchor: AUC -5.05 pp, bytes -62% | dominates anchor in 0/5 runs
+  pso_mopso        min_bytes_at_anchor_quality  held-out AUC 76.16 (SD over runs 0.52) bytes  24.6 MB | vs anchor: AUC -0.72 pp, bytes -10% | dominates anchor in 0/5 runs
+  pso_mopso        held-out hypervolume of the 3 finalists: mean 0.6580 (SD 0.0130); anchor alone 0.5059
+  mobo_gp_parego   max_auc                      held-out AUC 78.92 (SD over runs 0.06) bytes  41.9 MB | vs anchor: AUC +2.04 pp, bytes +54% | dominates anchor in 0/5 runs
+  mobo_gp_parego   knee                         held-out AUC 72.02 (SD over runs 1.22) bytes  11.4 MB | vs anchor: AUC -4.86 pp, bytes -58% | dominates anchor in 0/5 runs
+  mobo_gp_parego   min_bytes_at_anchor_quality  held-out AUC 76.09 (SD over runs 0.35) bytes  23.5 MB | vs anchor: AUC -0.79 pp, bytes -14% | dominates anchor in 0/5 runs
+  mobo_gp_parego   held-out hypervolume of the 3 finalists: mean 0.6595 (SD 0.0218); anchor alone 0.5059
+  held-out finalist HV: ga_nsga2 - random (paired by optimizer seed)   -1.99 x0.01 SD  3.69 95% t [ -6.57,  +2.58] pos 1/5
+  held-out finalist HV: pso_mopso - random (paired by optimizer seed)   -0.48 x0.01 SD  2.40 95% t [ -3.46,  +2.50] pos 2/5
+  held-out finalist HV: mobo_gp_parego - random (paired by optimizer seed)   -0.33 x0.01 SD  3.08 95% t [ -4.15,  +3.49] pos 3/5

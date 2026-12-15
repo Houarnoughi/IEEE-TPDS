@@ -1,0 +1,194 @@
+{
+ "id": "pass5_regimes_v1",
+ "base": {
+  "model": "cnn",
+  "deadline_s": 4.0,
+  "time_budget_s": 120.0,
+  "byte_cap": 12000000.0,
+  "round_bytes": 1500000.0,
+  "K": 6
+ },
+ "regimes": {
+  "ordinary": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none"
+  },
+  "skew": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "none"
+  },
+  "quality80": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "uniform",
+   "defect_rate": 0.8
+  },
+  "skew_quality80": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "uniform",
+   "defect_rate": 0.8
+  },
+  "noise30": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "uniform",
+   "defect_rate": 0.3
+  },
+  "skew_noise30": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "uniform",
+   "defect_rate": 0.3
+  },
+  "classdep40": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "classdep",
+   "defect_rate": 0.4
+  },
+  "skew_classdep40": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "classdep",
+   "defect_rate": 0.4
+  },
+  "featperm": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "feat",
+   "feat_mode": "perm"
+  },
+  "skew_featperm": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "feat",
+   "feat_mode": "perm"
+  },
+  "remap": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "remap"
+  },
+  "skew_remap": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "remap"
+  },
+  "dup": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "dup"
+  },
+  "skew_dup": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "skew",
+   "defect": "dup"
+  },
+  "fem_natural": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "none"
+  },
+  "fem_noise30": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "uniform",
+   "defect_rate": 0.3
+  },
+  "fem_classdep40": {
+   "model": "cnn",
+   "deadline_s": 4.0,
+   "time_budget_s": 120.0,
+   "byte_cap": 12000000.0,
+   "round_bytes": 1500000.0,
+   "K": 6,
+   "partition": "dir03",
+   "defect": "classdep",
+   "defect_rate": 0.4
+  }
+ },
+ "note": "The ten pass-4 regimes unchanged, plus candidate defects that need not raise local loss (remap: all labels of a defective client mapped through one fixed derangement of the classes; dup: a defective client trains on 16 distinct images repeated; one of the two is carried forward after a development check), plus the FEMNIST-digits workload (writers as clients; 'partition' is ignored there): natural, with 30% uniform label noise, and with 40% class-dependent flips on one third of the writers."
+}

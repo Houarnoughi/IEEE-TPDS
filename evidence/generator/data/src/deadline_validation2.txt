@@ -1,0 +1,15 @@
+shaped validation runs: 432 (Pi 5 and Pi 3; 1, 2, 4 Mbps; both workloads; 3 profiles); observed/predicted: mean 0.996, sd 0.014, 5th-95th pct 0.973-1.021, max 1.086
+deadline placed at m x prediction (shaped runs): controller without margin | controller with frozen margin 0.05
+  m=0.90: no margin: false feasible 0/0, false infeasible 0/432 | margin: false feasible 0/0, false infeasible 0/432
+  m=0.95: no margin: false feasible 0/0, false infeasible 1/432 | margin: false feasible 0/0, false infeasible 1/432
+  m=1.00: no margin: false feasible 134/432, false infeasible 0/0 | margin: false feasible 0/0, false infeasible 298/432
+  m=1.02: no margin: false feasible 22/432, false infeasible 0/0 | margin: false feasible 0/0, false infeasible 410/432
+  m=1.05: no margin: false feasible 3/432, false infeasible 0/0 | margin: false feasible 3/432, false infeasible 0/0
+  m=1.10: no margin: false feasible 0/432, false infeasible 0/0 | margin: false feasible 0/432, false infeasible 0/0
+  m=1.20: no margin: false feasible 0/432, false infeasible 0/0 | margin: false feasible 0/432, false infeasible 0/0
+frozen regime deadline 4.0 s, cnn: {'no_margin': {'n': 216, 'predicted_feasible': 192, 'false_feasible': 0, 'predicted_infeasible': 24, 'false_infeasible': 0}, 'frozen_margin': {'n': 216, 'predicted_feasible': 180, 'false_feasible': 0, 'predicted_infeasible': 36, 'false_infeasible': 12}}
+frozen regime deadline 2.0 s, mlp: {'no_margin': {'n': 216, 'predicted_feasible': 120, 'false_feasible': 0, 'predicted_infeasible': 96, 'false_infeasible': 0}, 'frozen_margin': {'n': 216, 'predicted_feasible': 120, 'false_feasible': 0, 'predicted_infeasible': 96, 'false_infeasible': 0}}
+unshaped validation runs (5 endpoints): 360; observed/predicted mean 1.067, 5th-95th pct 0.636-1.374
+compute share of completion (train time / completion), shaped validation, mean by workload and endpoint:
+   mlp {'pi5': {'1.0': 0.07, '2.0': 0.13, '4.0': 0.22}, 'pi3': {'1.0': 0.26, '2.0': 0.4, '4.0': 0.53}}
+   cnn {'pi5': {'1.0': 0.31, '2.0': 0.45, '4.0': 0.6}, 'pi3': {'1.0': 0.65, '2.0': 0.77, '4.0': 0.86}}

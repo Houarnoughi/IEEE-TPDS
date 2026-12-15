@@ -1,0 +1,8 @@
+label,order,mean,lo,hi,src
+N=24 (CNN),0,2.74,2.18,3.3,RESULTS_pass2.txt:11
+N=100 K=10,1,2.03,1.69,2.36,summary6.json:C1|n100k10_ordinary
+N=100 K=20,2,1.24,1.0,1.47,summary6.json:C1|n100k20_ordinary
+N=200 K=10,3,2.55,2.28,2.82,summary6.json:C1|n200k10_ordinary
+N=200 K=20,4,1.75,1.45,2.05,summary6.json:C1|n200k20_ordinary
+N=24 (FEMNIST),5,1.94,1.57,2.32,RESULTS_pass5.txt:109
+N=24 (R18),6,14.8,12.18,17.41,summary6.json:D|cost

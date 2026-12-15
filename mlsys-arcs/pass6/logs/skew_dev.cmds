@@ -1,0 +1,12 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:30
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:meas:50
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:5
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:10
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:30
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms dev ordinary_tierskew {G} 600 605 est:bench:50

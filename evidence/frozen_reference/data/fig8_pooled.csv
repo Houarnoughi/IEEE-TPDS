@@ -1,0 +1,6 @@
+method,order,fid,mean,lo,hi,src
+Loss rule,0,4,5.28,4.62,5.94,RESULTS_pass5.txt:16
+Learned signal,1,5,6.11,5.3,6.93,RESULTS_pass5.txt:16
+FLTrust score,2,4,5.45,4.8,6.09,RESULTS_pass5.txt:105
+ClipFL-style,3,7,1.01,0.63,1.39,RESULTS_pass5.txt:106
+FLTrust aggregation,4,7,-2.8,-3.19,-2.4,RESULTS_pass5.txt:104

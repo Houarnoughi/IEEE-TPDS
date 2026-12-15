@@ -1,0 +1,115 @@
+{
+ "id": "SKEW_v1",
+ "frozen_at": "2026-11-26T01:37:47+04:00",
+ "post_hoc": true,
+ "what": "speed-data correlation study requested by the user on 2026-11-26; arms and expectation frozen after development runs and before any held-out run in this regime",
+ "regime": "ordinary_tierskew (and ordinary_tierskew_L0, no load): the Fashion-MNIST CNN regime 'ordinary' in which 90% of the samples of two classes (drawn per seed) held by the other clients are moved to the RPi 3B+-class clients",
+ "development": {
+  "seeds": [
+   600,
+   601,
+   602,
+   603,
+   604,
+   605
+  ],
+  "table": {
+   "meas": {
+    "0": {
+     "taa": 74.03315828606243,
+     "final": 82.50999748706818,
+     "slow_class_acc": 71.488290031751
+    },
+    "5": {
+     "taa": 73.86157145714314,
+     "final": 81.48999909559886,
+     "slow_class_acc": 68.35382704933485
+    },
+    "10": {
+     "taa": 74.0928019195196,
+     "final": 80.14666537443797,
+     "slow_class_acc": 61.02633637686571
+    },
+    "20": {
+     "taa": 73.82585326549828,
+     "final": 83.03999801476796,
+     "slow_class_acc": 65.09851415952048
+    },
+    "30": {
+     "taa": 72.87929979418067,
+     "final": 80.92999855677287,
+     "slow_class_acc": 59.40912766382098
+    },
+    "50": {
+     "taa": 73.59106757693475,
+     "final": 80.77333271503448,
+     "slow_class_acc": 51.52911224092046
+    }
+   },
+   "bench": {
+    "0": {
+     "taa": 72.72705268399488,
+     "final": 81.70999884605408,
+     "slow_class_acc": 76.73295848071575
+    },
+    "5": {
+     "taa": 72.71297913609986,
+     "final": 81.66333138942719,
+     "slow_class_acc": 78.53351682424545
+    },
+    "10": {
+     "taa": 72.78393249076434,
+     "final": 80.4966648419698,
+     "slow_class_acc": 75.93706659972668
+    },
+    "20": {
+     "taa": 72.56064918466488,
+     "final": 81.70666495958965,
+     "slow_class_acc": 76.16711383064589
+    },
+    "30": {
+     "taa": 72.6608793195277,
+     "final": 80.97333014011383,
+     "slow_class_acc": 77.92565003037453
+    },
+    "50": {
+     "taa": 70.93295408844733,
+     "final": 78.40999861558278,
+     "slow_class_acc": 40.721848265578345
+    }
+   }
+  },
+  "retuned_margin": {
+   "meas": 10,
+   "bench": 10
+  }
+ },
+ "arms": {
+  "nominal": "est:nom:5",
+  "measured_5": "est:meas:5",
+  "measured_carried": "est:meas:50",
+  "benchmark_carried": "est:bench:50",
+  "measured_retuned": "est:meas:10",
+  "benchmark_retuned": "est:bench:10",
+  "speed_filter": "est:meas:5:sf0.3",
+  "duration_penalty": "est:meas:5:dp4",
+  "benchmark_speed_filter": "est:bench:5:sf0.3",
+  "benchmark_duration_penalty": "est:bench:5:dp4"
+ },
+ "arms_note": "'carried' = margin tuned WITHOUT the correlation (EST_v1_cnn.json); 're-tuned' = margin maximising development TAA in this regime; speed filter and duration penalty at the settings of EST_v2_cnn.json",
+ "metrics": [
+  "TAA",
+  "final accuracy",
+  "accuracy on the two slow-tier classes (final model)",
+  "share of clients and data never selected",
+  "share of selections per tier"
+ ],
+ "contrasts": "each arm against measured_5; paired 95% t intervals over 20 held-out pairs (9800-9819), Holm over the arms, separately for TAA, final accuracy and slow-class accuracy",
+ "expectation": "Arms that stop selecting the RPi 3B+ class (large margin, speed filter) lose accuracy on the two slow-tier classes and final accuracy relative to measured_5, while their TAA may still be higher; the duration penalty, which still selects that class sometimes, loses less. Reported whichever way it comes out.",
+ "code_sha256": {
+  "aopt6/estimators6.py": "6efa8f5209f5dca0940a1b971ee85eae61102fda25fe8f5290dcced9dbb46e73",
+  "aopt6/controllers6.py": "23d3e19f9cc8c2f5800eb095d4ab6c937f09e5d0089d4c76f183b72176340a83",
+  "aopt6/world6.py": "66ce1784a51e7e3c562993a0dccc60437c7c9734a1436f7304f82d5f4cb510d3",
+  "aopt6/run6.py": "b6d10bc0c3175190574854020fb156cb1a6cd715c7d91e0d6d6712dd61828574"
+ }
+}

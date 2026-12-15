@@ -1,0 +1,21 @@
+label,family,fid,episodes,phys,phys_lo,phys_hi,rep,rep_lo,rep_hi,src_phys,src_rep
+Costs: FMNIST (P3),cost,1,6,0.82,0.1,1.54,0.9,-0.19,1.99,RESULTS_pass3.txt:139,RESULTS_pass3.txt:143
+Costs: FMNIST (P4),cost,1,12,2.55,1.39,3.7,2.5,1.4,3.61,RESULTS_pass4.txt:162,RESULTS_pass4.txt:163
+Costs: FEMNIST (P5),cost,1,8,1.07,0.07,2.08,0.95,-0.24,2.14,RESULTS_pass5.txt:135,RESULTS_pass5.txt:136
+Learned: noise 80pct (P3),signal,2,4,8.56,3.87,13.24,8.98,3.91,14.04,RESULTS_pass3.txt:151,RESULTS_pass3.txt:155
+Learned: noise 80pct (P4),signal,2,12,10.08,7.78,12.38,9.69,7.01,12.38,RESULTS_pass4.txt:117,RESULTS_pass4.txt:118
+P3 signal: noise 80pct (P4),signal,2,12,7.97,4.78,11.16,8.13,4.51,11.75,RESULTS_pass4.txt:119,RESULTS_pass4.txt:120
+Learned: noise 30pct (P4),signal,2,12,1.6,0.62,2.58,1.56,0.41,2.7,RESULTS_pass4.txt:133,RESULTS_pass4.txt:134
+Learned: skew (P4),signal,2,16,2.11,0.43,3.78,3.42,1.87,4.97,RESULTS_pass4.txt:146,RESULTS_pass4.txt:147
+P3 signal: skew (P4),outlier,3,16,-2.24,-3.84,-0.63,-0.15,-2.13,1.84,RESULTS_pass4.txt:148,RESULTS_pass4.txt:149
+Learned: FEMNIST (P5),signal,2,8,3.75,2.55,4.96,3.33,1.77,4.89,RESULTS_pass5.txt:149,RESULTS_pass5.txt:150
+FEMNIST-fitted (P5),signal,2,8,4.04,2.59,5.49,3.82,1.94,5.71,RESULTS_pass5.txt:151,RESULTS_pass5.txt:152
+Loss rule: FEMNIST (P5),signal,2,8,4.51,2.7,6.32,4.6,2.81,6.39,RESULTS_pass5.txt:153,RESULTS_pass5.txt:154
+Learned - rule: FEMNIST (P5),signal,2,8,-0.76,-2.22,0.71,-1.27,-2.53,-0.01,RESULTS_pass5.txt:155,RESULTS_pass5.txt:156
+Costs: controlled (P6),cost,4,12,1.09,0.56,1.62,0.61,0.1,1.13,summaryE.json:ctl_cost|proxy-proxy@nominal,summaryE.json:ctl_cost|proxy-proxy@nominal
+Costs: contended (P6),cost,4,8,2.0,1.17,2.84,2.26,1.08,3.43,summaryE.json:cont_cost|proxy-proxy@nominal,summaryE.json:cont_cost|proxy-proxy@nominal
+Costs: no Pi 4 (P6),cost,4,8,2.94,1.51,4.38,2.6,1.11,4.09,summaryE.json:nopi4_cost|proxy-proxy@nominal,summaryE.json:nopi4_cost|proxy-proxy@nominal
+Learned: noise 80pct (P6),signal,5,12,8.16,5.23,11.09,7.54,4.82,10.25,summaryE.json:ctl_signal|lcval+div-proxy,summaryE.json:ctl_signal|lcval+div-proxy
+Loss rule: noise 80pct (P6),signal,5,12,5.06,2.3,7.82,4.79,2.09,7.5,summaryE.json:ctl_signal|rule:excl:2.0+div-proxy,summaryE.json:ctl_signal|rule:excl:2.0+div-proxy
+Learned - rule (P6),signal,5,12,3.1,0.97,5.23,2.74,0.32,5.16,summaryE.json:ctl_signal|lcval+div-rule:excl:2.0+div,summaryE.json:ctl_signal|lcval+div-rule:excl:2.0+div
+P3 signal: skew (P6),signal,5,16,-1.39,-3.94,1.16,-2.27,-4.47,-0.06,summaryE.json:ctl_skew|learned3-proxy,summaryE.json:ctl_skew|learned3-proxy

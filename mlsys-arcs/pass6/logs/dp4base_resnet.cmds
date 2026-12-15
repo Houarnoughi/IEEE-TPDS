@@ -1,0 +1,4 @@
+env ARCS_RUNDIR=heldout_v5b $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout cifarp_ordinary {G} 10200 10209 est:meas:5:dp4
+env ARCS_RUNDIR=heldout_v5b $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout cifarp_tierskew {G} 10200 10209 est:meas:5:dp4
+env ARCS_RUNDIR=heldout_v5b $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout cifarp_ordinary {G} 10210 10219 est:meas:5:dp4
+env ARCS_RUNDIR=heldout_v5b $HOME/research/arcs-opt/.venv/bin/python aopt6_v5/run6.py arms heldout cifarp_tierskew {G} 10210 10219 est:meas:5:dp4

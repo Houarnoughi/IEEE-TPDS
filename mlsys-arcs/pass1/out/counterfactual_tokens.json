@@ -1,0 +1,1052 @@
+[
+ {
+  "seed": 100,
+  "round": 4,
+  "client": 20,
+  "used_now": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   5,
+   5
+  ],
+  "later_selected": [
+   0,
+   0
+  ]
+ },
+ {
+  "seed": 100,
+  "round": 9,
+  "client": 0,
+  "used_now": {
+   "tokens": [
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   "feasible": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "selected": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   false,
+   false
+  ],
+  "rounds_feasible_next5": [
+   2,
+   2
+  ],
+  "later_selected": [
+   2,
+   2
+  ]
+ },
+ {
+  "seed": 100,
+  "round": 14,
+  "client": 11,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   2,
+   3
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 101,
+  "round": 4,
+  "client": 16,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   2,
+   2
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 101,
+  "round": 9,
+  "client": 5,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   3,
+   3
+  ],
+  "later_selected": [
+   0,
+   0
+  ]
+ },
+ {
+  "seed": 102,
+  "round": 4,
+  "client": 18,
+  "used_now": {
+   "tokens": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   5,
+   5
+  ],
+  "later_selected": [
+   1,
+   1
+  ]
+ },
+ {
+  "seed": 102,
+  "round": 9,
+  "client": 3,
+  "used_now": {
+   "tokens": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   1,
+   2
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 102,
+  "round": 14,
+  "client": 19,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   2,
+   2
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 103,
+  "round": 4,
+  "client": 13,
+  "used_now": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   4,
+   4
+  ],
+  "later_selected": [
+   0,
+   1
+  ]
+ },
+ {
+  "seed": 103,
+  "round": 9,
+  "client": 4,
+  "used_now": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   5,
+   4
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 103,
+  "round": 14,
+  "client": 4,
+  "used_now": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   5,
+   5
+  ],
+  "later_selected": [
+   0,
+   0
+  ]
+ },
+ {
+  "seed": 104,
+  "round": 4,
+  "client": 23,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   5,
+   5
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 104,
+  "round": 9,
+  "client": 20,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "feasible": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "selected": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+   ]
+  },
+  "next_round_feasible": [
+   true,
+   true
+  ],
+  "rounds_feasible_next5": [
+   3,
+   3
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ },
+ {
+  "seed": 104,
+  "round": 14,
+  "client": 3,
+  "used_now": {
+   "tokens": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "feasible": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  "held_back": {
+   "tokens": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "feasible": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "selected": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "next_round_feasible": [
+   false,
+   false
+  ],
+  "rounds_feasible_next5": [
+   1,
+   2
+  ],
+  "later_selected": [
+   1,
+   2
+  ]
+ }
+]

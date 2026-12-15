@@ -1,0 +1,15 @@
+regime,label,order,ypos,mean,lo,hi,holm_p,sig,src
+ordinary,No defect,0,0,1.92,0.85,2.98,0.012,1,RESULTS_pass5.txt:2
+noise30,Label noise 30\%,2,1,1.79,0.98,2.61,0.002,1,RESULTS_pass5.txt:6
+quality80,Label noise 80\%,4,2,2.14,1.29,2.99,0.001,1,RESULTS_pass5.txt:4
+classdep40,Class-dep.\ noise 40\%,6,3,3.13,1.79,4.46,0.001,1,RESULTS_pass5.txt:8
+featperm,Pixel permutation,8,4,2.96,1.93,4,0.000,1,RESULTS_pass5.txt:10
+dup,Repeated images (lower loss),10,5,1.8,0.79,2.81,0.012,1,RESULTS_pass5.txt:12
+remap,Label remap,12,6,14.44,9.99,18.89,0.000,1,RESULTS_pass5.txt:14
+skew,Label skew,1,7.7,-0.35,-1.22,0.52,1.000,0,RESULTS_pass5.txt:3
+skew_noise30,Skew + noise 30\%,3,8.7,-1.17,-2.53,0.19,0.533,0,RESULTS_pass5.txt:7
+skew_quality80,Skew + noise 80\%,5,9.7,-0.07,-1.35,1.22,1.000,0,RESULTS_pass5.txt:5
+skew_classdep40,Skew + class-dep.\ 40\%,7,10.7,-2.26,-3.54,-0.98,0.012,1,RESULTS_pass5.txt:9
+skew_featperm,Skew + pixel perm.,9,11.7,0.23,-1.5,1.96,1.000,0,RESULTS_pass5.txt:11
+skew_dup,Skew + repeated images,11,12.7,0.26,-0.64,1.17,1.000,0,RESULTS_pass5.txt:13
+skew_remap,Skew + label remap,13,13.7,1.81,-0.73,4.34,0.761,0,RESULTS_pass5.txt:15

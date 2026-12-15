@@ -1,0 +1,41 @@
+kind,xpos,label,mean,lo,hi,split,src,ho
+1,0.52,CNN,-0.14,-0.3,0.02,held-out,RESULTS_pass2.txt:12,1
+1,0.5624,MLP,-0.19,-0.33,-0.05,held-out,RESULTS_pass2.txt:28,1
+1,0.6048,ordinary proxy,-0.1,-0.23,0.03,held-out,RESULTS_pass3.txt:31,1
+1,0.6472,ordinary learned,-0.71,-1.27,-0.15,held-out,RESULTS_pass3.txt:32,1
+1,0.6896,skew proxy,-0.7,-1.26,-0.14,held-out,RESULTS_pass3.txt:52,1
+1,0.732,skew learned,0.15,-1.03,1.33,held-out,RESULTS_pass3.txt:53,1
+1,0.7744,quality proxy,-0.73,-1.03,-0.42,held-out,RESULTS_pass3.txt:73,1
+1,0.8168,quality learned,-0.03,-0.34,0.27,held-out,RESULTS_pass3.txt:74,1
+1,0.8592,skew_quality proxy,-1.4,-2.16,-0.64,held-out,RESULTS_pass3.txt:94,1
+1,0.9016,skew_quality learned,-0.19,-1.69,1.31,held-out,RESULTS_pass3.txt:95,1
+1,0.944,fem_natural,0.07,-0.16,0.3,held-out,RESULTS_pass5.txt:114,1
+1,0.9864,fem_noise30,0.07,-0.22,0.36,held-out,RESULTS_pass5.txt:120,1
+1,1.0288,fem_classdep40,-0.05,-0.23,0.14,held-out,RESULTS_pass5.txt:126,1
+2,2.48,duty + quality learned,0.69,-0.61,1.98,development,RESULTS_pass3.txt:13,0
+3,3.23,duty + quality learned,0.98,-0.97,2.94,development,RESULTS_pass3.txt:13,0
+1,1.0712,duty_A cpsat,-0.6,-0.79,-0.42,held-out,familyA.json:duty_A|cpsat_1round,1
+1,1.1136,duty_B cpsat,-0.54,-0.87,-0.2,held-out,familyA.json:duty_B|cpsat_1round,1
+1,1.156,duty_C cpsat,-0.33,-0.64,-0.01,held-out,familyA.json:duty_C|cpsat_1round,1
+1,1.1984,n100k10_ordinary cpsat:proxy-proxy,-0.17,-0.31,-0.04,held-out,summary6.json:C2|n100k10_ordinary cpsat:proxy-proxy,1
+1,1.2408,n100k10_noise30 cpsat:lcval-lcval,-0.04,-0.25,0.17,held-out,summary6.json:C2|n100k10_noise30 cpsat:lcval-lcval,1
+1,1.2832,n100k20_ordinary cpsat:proxy-proxy,-0.1,-0.15,-0.04,held-out,summary6.json:C2|n100k20_ordinary cpsat:proxy-proxy,1
+1,1.3256,n100k20_noise30 cpsat:lcval-lcval,-0.01,-0.19,0.17,held-out,summary6.json:C2|n100k20_noise30 cpsat:lcval-lcval,1
+1,1.368,n200k10_ordinary cpsat:proxy-proxy,-0.47,-0.66,-0.29,held-out,summary6.json:C2|n200k10_ordinary cpsat:proxy-proxy,1
+1,1.4104,n200k10_noise30 cpsat:lcval-lcval,-0.22,-0.82,0.37,held-out,summary6.json:C2|n200k10_noise30 cpsat:lcval-lcval,1
+1,1.4528,n200k20_ordinary cpsat:proxy-proxy,-0.26,-0.44,-0.08,held-out,summary6.json:C2|n200k20_ordinary cpsat:proxy-proxy,1
+1,1.4952,n200k20_noise30 cpsat:lcval-lcval,-1.0,-1.36,-0.64,held-out,summary6.json:C2|n200k20_noise30 cpsat:lcval-lcval,1
+1,1.5376,resnet18 proxy,-0.5,-1.35,0.35,held-out,summary6.json:D|search|proxy,1
+1,1.58,resnet18 lcval,-0.41,-1.24,0.42,held-out,summary6.json:D|search|lcval,1
+2,2.06,cnn_ordinary planner_H6,-0.68,-1.01,-0.34,held-out,familyA.json:cnn_ordinary|planner_H6,1
+2,2.18,duty_A planner_H6,-0.21,-0.66,0.24,held-out,familyA.json:duty_A|planner_H6,1
+2,2.3,duty_B planner_H6,-0.39,-0.96,0.18,held-out,familyA.json:duty_B|planner_H6,1
+2,2.42,duty_C planner_H6,-0.64,-1.21,-0.08,held-out,familyA.json:duty_C|planner_H6,1
+3,2.81,cnn_ordinary oracle_planner_H6,-0.14,-0.4,0.13,held-out,familyA.json:cnn_ordinary|oracle_planner_H6,1
+3,2.93,duty_A oracle_planner_H6,0.38,-0.19,0.95,held-out,familyA.json:duty_A|oracle_planner_H6,1
+3,3.05,duty_B oracle_planner_H6,-0.43,-0.98,0.11,held-out,familyA.json:duty_B|oracle_planner_H6,1
+3,3.17,duty_C oracle_planner_H6,-0.29,-0.99,0.41,held-out,familyA.json:duty_C|oracle_planner_H6,1
+4,3.52,duty_A ppo_long,0.01,-0.11,0.13,held-out,familyA.json:duty_A|ppo_long,1
+4,3.64,cnn_ordinary ppo_long,-0.07,-0.23,0.09,held-out,familyA.json:cnn_ordinary|ppo_long,1
+4,3.76,duty_A ppo_myopic,-0.09,-0.24,0.05,held-out,familyA.json:duty_A|ppo_myopic,1
+4,3.88,cnn_ordinary ppo_myopic,-0.06,-0.18,0.06,held-out,familyA.json:cnn_ordinary|ppo_myopic,1

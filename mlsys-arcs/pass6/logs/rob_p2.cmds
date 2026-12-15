@@ -1,0 +1,18 @@
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 greedy_measured
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 greedy_measured
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 cpsat_1round
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 cpsat_1round
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_bo
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_bo
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_nsga
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_nsga
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_pso
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_pso
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 greedy_simple
+env ARCS_MARGIN=50 $HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 greedy_simple
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_bo
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_bo
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_nsga
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_nsga
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9200 9209 tuned_pso
+$HOME/mlsys-arcs/pass2/.venv/bin/python aopt6/run6a.py cnn_ordinary {G} 9210 9219 tuned_pso

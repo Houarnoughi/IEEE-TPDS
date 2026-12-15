@@ -1,0 +1,209 @@
+{
+ "levels": [
+  0
+ ],
+ "jobs_per_level": 4,
+ "rows": [
+  {
+   "device": "pi5",
+   "hogs": 0,
+   "job": 0,
+   "completion_s": 21.882647055666894,
+   "train_s": 8.242484735092148,
+   "rest_s": 13.640162320574746,
+   "telemetry": {
+    "temp_c": 67.5,
+    "arm_clock_hz": 2400033792,
+    "throttled": "0xe0000",
+    "cpu0_khz": 2400000
+   }
+  },
+  {
+   "device": "pi4",
+   "hogs": 0,
+   "job": 0,
+   "completion_s": 53.37638554768637,
+   "train_s": 38.000370166031644,
+   "rest_s": 15.376015381654724,
+   "telemetry": {
+    "temp_c": 58.4,
+    "arm_clock_hz": 1500345728,
+    "throttled": "0x80000",
+    "cpu0_khz": 1500000
+   }
+  },
+  {
+   "device": "pi3",
+   "hogs": 0,
+   "job": 0,
+   "completion_s": 79.50368005083874,
+   "train_s": 63.50615650799955,
+   "rest_s": 15.99752354283919,
+   "telemetry": {
+    "temp_c": 55.8,
+    "arm_clock_hz": 1400000000,
+    "throttled": "0x80000",
+    "cpu0_khz": 1400000
+   }
+  },
+  {
+   "device": "pi5",
+   "hogs": 0,
+   "job": 1,
+   "completion_s": 21.314040870871395,
+   "train_s": 8.370237232884392,
+   "rest_s": 12.943803637987003,
+   "telemetry": {
+    "temp_c": 69.2,
+    "arm_clock_hz": 2400033792,
+    "throttled": "0xe0000",
+    "cpu0_khz": 2400000
+   }
+  },
+  {
+   "device": "pi4",
+   "hogs": 0,
+   "job": 1,
+   "completion_s": 52.1480467049405,
+   "train_s": 37.7502214119304,
+   "rest_s": 14.3978252930101,
+   "telemetry": {
+    "temp_c": 61.3,
+    "arm_clock_hz": 1500398464,
+    "throttled": "0x80000",
+    "cpu0_khz": 1500000
+   }
+  },
+  {
+   "device": "pi3",
+   "hogs": 0,
+   "job": 1,
+   "completion_s": 77.63136278092861,
+   "train_s": 63.010177746999034,
+   "rest_s": 14.621185033929578,
+   "telemetry": {
+    "temp_c": 62.8,
+    "arm_clock_hz": 1200000000,
+    "throttled": "0x80008",
+    "cpu0_khz": 1400000
+   }
+  },
+  {
+   "device": "pi5",
+   "hogs": 0,
+   "job": 2,
+   "completion_s": 20.983693091198802,
+   "train_s": 8.350176388164982,
+   "rest_s": 12.63351670303382,
+   "telemetry": {
+    "temp_c": 70.3,
+    "arm_clock_hz": 2400020480,
+    "throttled": "0xe0000",
+    "cpu0_khz": 2400000
+   }
+  },
+  {
+   "device": "pi4",
+   "hogs": 0,
+   "job": 2,
+   "completion_s": 51.62767266202718,
+   "train_s": 37.887575071072206,
+   "rest_s": 13.740097590954974,
+   "telemetry": {
+    "temp_c": 62.3,
+    "arm_clock_hz": 1500345728,
+    "throttled": "0x80000",
+    "cpu0_khz": 1500000
+   }
+  },
+  {
+   "device": "pi3",
+   "hogs": 0,
+   "job": 2,
+   "completion_s": 83.84012636821717,
+   "train_s": 64.74253689800025,
+   "rest_s": 19.097589470216917,
+   "telemetry": {
+    "temp_c": 64.5,
+    "arm_clock_hz": 1200000000,
+    "throttled": "0x80008",
+    "cpu0_khz": 1400000
+   }
+  },
+  {
+   "device": "pi5",
+   "hogs": 0,
+   "job": 3,
+   "completion_s": 23.001280738972127,
+   "train_s": 8.320938259828836,
+   "rest_s": 14.680342479143292,
+   "telemetry": {
+    "temp_c": 69.7,
+    "arm_clock_hz": 2400027136,
+    "throttled": "0xe0000",
+    "cpu0_khz": 2400000
+   }
+  },
+  {
+   "device": "pi4",
+   "hogs": 0,
+   "job": 3,
+   "completion_s": 53.29514340497553,
+   "train_s": 37.627450705040246,
+   "rest_s": 15.667692699935287,
+   "telemetry": {
+    "temp_c": 61.3,
+    "arm_clock_hz": 1500398464,
+    "throttled": "0x80000",
+    "cpu0_khz": 1500000
+   }
+  },
+  {
+   "device": "pi3",
+   "hogs": 0,
+   "job": 3,
+   "completion_s": 77.86599240498617,
+   "train_s": 63.51983989099972,
+   "rest_s": 14.346152513986453,
+   "telemetry": {
+    "temp_c": 65.0,
+    "arm_clock_hz": 1200000000,
+    "throttled": "0x80008",
+    "cpu0_khz": 1400000
+   }
+  }
+ ],
+ "train_s": {
+  "pi5": {
+   "0": 8.32095915399259
+  },
+  "pi4": {
+   "0": 37.81640433851862
+  },
+  "pi3": {
+   "0": 63.69467776099964
+  }
+ },
+ "factor": {
+  "pi5": {
+   "0": 1.0
+  },
+  "pi4": {
+   "0": 1.0
+  },
+  "pi3": {
+   "0": 1.0
+  }
+ },
+ "rest_s": {
+  "pi5": {
+   "0": 13.474456285184715
+  },
+  "pi4": {
+   "0": 14.795407741388772
+  },
+  "pi3": {
+   "0": 16.015612640243035
+  }
+ }
+}

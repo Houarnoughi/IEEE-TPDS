@@ -1,0 +1,85 @@
+{
+ "id": "PHYSICAL_addendum_B_idle_margin",
+ "title": "Unloaded small-model margin check on the devices (addendum to PHYSICAL_v1)",
+ "frozen_at": "2026-11-25T20:19:04+04:00",
+ "parent": {
+  "file": "manifests/PHYSICAL_v1.json",
+  "sha256": "f6fcc21a4c78e224290910b428b6f8cba7bbb8696976103ad6b5522b7a70f1c1"
+ },
+ "requested_by": "user, 2026-11-25: benchmark + 20% and measured + 20% against measured (5%), 8 pairs, unloaded boards",
+ "experiments": {
+  "idle_margin": {
+   "setup": "ctl_fm",
+   "regime": "ordinary",
+   "arms": [
+    "proxy",
+    "proxy@bench20",
+    "est:meas:20"
+   ],
+   "episode_seeds": [
+    20401,
+    20402,
+    20403,
+    20404,
+    20405,
+    20406,
+    20407,
+    20408
+   ],
+   "primary": "see endpoints"
+  }
+ },
+ "arms": {
+  "proxy": "the paper's measured estimator: profiled cost table, load and bandwidth observation with forecast, 5% margin (frozen in pass 2)",
+  "proxy@bench20": "one-time per-device benchmark (the CNN's profiled time), median bandwidth, 20% deadline margin, no run-time observation",
+  "est:meas:20": "the measured estimator with the deadline scaled by 0.80 instead of the 5% margin"
+ },
+ "setup": "ctl_fm of PHYSICAL_v1, unchanged: Fashion-MNIST CNN, five devices, one client per device per round, all three uplinks shaped, governor performance, server-host clients pinned, NO background load on the boards; calibration out/phys_cal_ctl_fm.json as in the first run",
+ "motivation": "POST HOC replay of the 54 physical cost episodes of passes 3-6 showed both 20%-margin estimators about 2 pp above the measured estimator (out/idle_split_summary.json). This addendum tests that on the devices with fresh seeds.",
+ "frozen_predictions": {
+  "replay_miss_pct": {
+   "proxy": 3.283173734610123,
+   "proxy@bench20": 0.5635566687539136,
+   "est:meas:20": 0.35949670461354105
+  },
+  "replay_taa": {
+   "proxy": 75.46744463736773,
+   "proxy@bench20": 76.21703719696373,
+   "est:meas:20": 76.57029846032879
+  },
+  "benchmark20_minus_measured5": {
+   "mean": 0.7495925595959942,
+   "lo": -0.21234906210960658,
+   "hi": 1.711534181301595,
+   "sd": 1.1506190776068428,
+   "power_8_pairs": 0.35674145779573174
+  },
+  "measured20_minus_measured5": {
+   "mean": 1.1028538229610483,
+   "lo": 0.14884873975282364,
+   "hi": 2.056858906169273,
+   "sd": 1.1411258480810733,
+   "power_8_pairs": 0.651692502423266
+  }
+ },
+ "endpoints": {
+  "primary_1": "TAA difference benchmark + 20% minus measured (5%), paired over the 8 seeds, 95% Student-t interval; the replay finding is confirmed on hardware if the interval is above zero.",
+  "primary_2": "TAA difference measured + 20% minus measured (5%), same analysis.",
+  "holm": "Holm over the two primary tests.",
+  "agreement": "for each contrast: same sign as the frozen replay prediction and replay mean inside the device interval (the paper's criterion).",
+  "secondary": "miss rates per arm; benchmark + 20% minus measured + 20% (does the benchmark suffice at equal margin); temperature, ARM clock, throttle flags per round"
+ },
+ "order": "per pair the three arms in rotating order: pair k starts with arm (k mod 3)",
+ "conditions": "replay jobs confined to cores 0,1,4,5 and GPU 1; power_save on; no cooling added; runner aopt6/phys6.py with per-round records and telemetry",
+ "failure_rule": "partial records kept; at most one retry in the run, only if all boards answer",
+ "after": "tc and governor restored from board_state_orig and verified; power_save read",
+ "code_sha256": {
+  "aopt6/phys6.py": "95d85c3aaac5943230359b0e820d39a69d5cfb98d658ac533ad29cca9d55b8c2",
+  "aopt6/controllers6.py": "e1eca5ae8e50e670c44583cf11b2433bbbbe0b0f335282ec3399872112751128",
+  "aopt6/world6.py": "69017eeb3d79b73722485172d605160ac129609efa890ca03ee68bd4950887d1",
+  "aopt6/estimators6.py": "54ba71ce37a16c14068afa12786846e398da5f7f30acbeb484133af0bf18c7b9",
+  "aopt6/board.py": "be90ed618ac60b521d9f72ee3cb4983cd245fa21bb704872a49131df38267eb0",
+  "out/phys_cal_ctl_fm.json": "2f382f6ba680d40219da2731a06f6c0f459ea00077ae96d93b8e9aaebb53c510",
+  "out/cost_table6.json": "47358753913eebe566ce78d7c290ba3432451da5e6084819819304aa962d46a1"
+ }
+}

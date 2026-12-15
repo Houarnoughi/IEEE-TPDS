@@ -1,0 +1,34 @@
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9800 9809 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9810 9819 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9800 9809 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9810 9819 proxy@bench
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9800 9809 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout fem_natural {G} 9810 9819 proxy@nominal
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10000 10009 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout n200k20_ordinary {G} 10010 10019 proxy@bench20
+$HOME/research/arcs-opt/.venv/bin/python aopt6/contention_replay.py {G} 0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/contention_replay.py {G} 1
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.40
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.40
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.45
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.45
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.50
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.50
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.70
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.70
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.80
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.80
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.90
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.90
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.95
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.95
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:1.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:1.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9800 9809 proxy@q4:0.993
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout ordinary {G} 9810 9819 proxy@q4:0.993
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@q4:0.45
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@q4:0.45
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@q4:1.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@q4:1.0
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10200 10209 proxy@q4:0.70
+$HOME/research/arcs-opt/.venv/bin/python aopt6/run6.py arms heldout cifarp_ordinary {G} 10210 10219 proxy@q4:0.70
